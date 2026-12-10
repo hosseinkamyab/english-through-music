@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Local private test song data (never commit copyrighted lyrics)
+src/data/localSongs.json
+src/data/localSongs.ts
+*.local
+
+# Environment files
+.env
+.env.local
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
