@@ -16,3 +16,73 @@
   scrollbar-width: thin;
   scrollbar-color: rgba(148, 163, 184, 0.3) transparent;
 }
+
+.learning-video-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-inline: auto;
+}
+
+@media (min-width: 1000px) {
+  .learning-screen-root {
+    max-width: min(100%, 60rem);
+  }
+
+  .learning-content-column {
+    max-width: min(56rem, 75dvh, calc(177.78dvh - 568px));
+  }
+
+  .learning-page-main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    padding-block: 0.25rem;
+  }
+
+  .learning-page-main > div:first-child {
+    gap: 0.25rem;
+  }
+
+  .learning-lyrics-view > div.select-none {
+    margin-top: 0.375rem;
+  }
+
+  .learning-lyrics-view .touch-pan-y {
+    padding: 0.5rem;
+  }
+
+  .learning-lyrics-view .touch-pan-y button.rounded-xl {
+    padding-block: 0.125rem;
+    padding-inline: 0.4rem;
+    font-size: 0.9rem;
+    line-height: 1.25rem;
+  }
+
+  .learning-lyrics-view .h-11 {
+    height: 2rem;
+  }
+
+  .learning-lyrics-view p.font-persian {
+    font-size: 0.8rem;
+    line-height: 1.35;
+  }
+}
+
+@media (max-height: 820px) {
+  .learning-page-main {
+    padding-block: 0.25rem;
+  }
+
+  .learning-page-main > div:first-child {
+    gap: 0.25rem;
+  }
+
+  .learning-lyrics-view .touch-pan-y {
+    padding: 0.625rem;
+  }
+
+  .learning-lyrics-view .h-11 {
+    height: 2.25rem;
+  }
+}

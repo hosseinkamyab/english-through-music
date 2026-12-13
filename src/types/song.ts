@@ -23,6 +23,10 @@ export interface Song {
   title: string;
   artist: string;
   youtubeId: string;
+  /** Optional Arvan player and configuration URLs for testing another host. */
+  arvanPlayerUrl?: string;
+  arvanConfigUrl?: string;
+  arvanHlsUrl?: string;
   level: 'Beginner' | 'Intermediate';
   licenseNote: string;
   isPublicDomainOrAuthorized: boolean;

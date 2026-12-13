@@ -95,6 +95,7 @@ export interface PlayerController {
 
 interface YouTubePlayerProps {
   youtubeId: string;
+  isFullscreen?: boolean;
   onTimeUpdate: (seconds: number) => void;
   onPlayingChange: (isPlaying: boolean) => void;
   onControllerReady: (controller: PlayerController | null) => void;
@@ -104,6 +105,7 @@ interface YouTubePlayerProps {
 
 export function YouTubePlayer({
   youtubeId,
+  isFullscreen = false,
   onTimeUpdate,
   onPlayingChange,
   onControllerReady,
@@ -119,6 +121,7 @@ export function YouTubePlayer({
   const onTimeUpdateRef = useRef(onTimeUpdate);
   const onPlayingChangeRef = useRef(onPlayingChange);
   const onControllerReadyRef = useRef(onControllerReady);
+  const ignoreTimeUpdatesUntilRef = useRef(0);
   onTimeUpdateRef.current = onTimeUpdate;
   onPlayingChangeRef.current = onPlayingChange;
   onControllerReadyRef.current = onControllerReady;
@@ -141,13 +144,15 @@ export function YouTubePlayer({
       }
       if (now - lastReportMs >= 60) {
         lastReportMs = now;
-        try {
-          const current = playerRef.current.getCurrentTime();
-          if (typeof current === 'number' && !Number.isNaN(current)) {
-            onTimeUpdateRef.current(current);
+        if (performance.now() >= ignoreTimeUpdatesUntilRef.current) {
+          try {
+            const current = playerRef.current.getCurrentTime();
+            if (typeof current === 'number' && !Number.isNaN(current)) {
+              onTimeUpdateRef.current(current);
+            }
+          } catch {
+            // Ignore transient read failures while player initializes
           }
-        } catch {
-          // Ignore transient read failures while player initializes
         }
       }
       rafId = window.requestAnimationFrame(pollPlaybackTime);
@@ -169,6 +174,9 @@ export function YouTubePlayer({
           playerVars: {
             playsinline: 1,
             rel: 0,
+            controls: 0,
+            disablekb: 1,
+            fs: 0,
             modestbranding: 1,
             origin: window.location.origin,
           },
@@ -180,6 +188,7 @@ export function YouTubePlayer({
                 play: () => event.target.playVideo(),
                 pause: () => event.target.pauseVideo(),
                 seekTo: (sec: number) => {
+                  ignoreTimeUpdatesUntilRef.current = performance.now() + 350;
                   event.target.seekTo(sec, true);
                   onTimeUpdateRef.current(sec);
                 },
@@ -191,10 +200,12 @@ export function YouTubePlayer({
               isCurrentlyPlaying = playing;
               onPlayingChangeRef.current(playing);
 
-              try {
-                onTimeUpdateRef.current(event.target.getCurrentTime());
-              } catch {
-                // ignore
+              if (performance.now() >= ignoreTimeUpdatesUntilRef.current) {
+                try {
+                  onTimeUpdateRef.current(event.target.getCurrentTime());
+                } catch {
+                  // ignore
+                }
               }
 
               window.cancelAnimationFrame(rafId);
@@ -240,8 +251,14 @@ export function YouTubePlayer({
   const errorInfo = errorCode !== null ? describeYouTubeError(errorCode) : null;
 
   return (
-    <div className="relative w-full aspect-video rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 shadow-xl">
-      <div ref={containerRef} className="w-full h-full" />
+    <div
+      className={`relative overflow-hidden bg-black ${
+        isFullscreen
+          ? 'h-full w-full'
+          : 'learning-video-frame rounded-2xl bg-slate-900 border border-slate-800 shadow-xl'
+      }`}
+    >
+      <div ref={containerRef} className="w-full h-full pointer-events-none" />
 
       {isLoading && !errorInfo && !networkError && (
         <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-slate-900/95 text-slate-300">

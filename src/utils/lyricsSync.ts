@@ -17,7 +17,8 @@ export function normalizeWordKey(word: string): string {
 
 /**
  * Finds the active lyric line and active word index for a given playback time.
- * Keeps the current line selected briefly between words so highlighting feels steady.
+ * Uses half-open intervals [start, end) (inclusive on the final item's end)
+ * and prefers the latest-started match when VTT cues touch or slightly overlap.
  */
 export function findActivePosition(
   lines: LyricLine[],
@@ -27,13 +28,22 @@ export function findActivePosition(
     return { lineIndex: -1, wordIndex: -1 };
   }
 
-  for (let i = 0; i < lines.length; i += 1) {
+  for (let i = lines.length - 1; i >= 0; i -= 1) {
     const line = lines[i];
-    if (currentTime >= line.start && currentTime <= line.end) {
+    const isLastLine = i === lines.length - 1;
+    const withinLine =
+      currentTime >= line.start &&
+      (isLastLine ? currentTime <= line.end : currentTime < line.end);
+
+    if (withinLine) {
       let wordIndex = -1;
-      for (let w = 0; w < line.words.length; w += 1) {
+      for (let w = line.words.length - 1; w >= 0; w -= 1) {
         const word = line.words[w];
-        if (currentTime >= word.start && currentTime <= word.end) {
+        const isLastWord = w === line.words.length - 1;
+        const withinWord =
+          currentTime >= word.start &&
+          (isLastWord ? currentTime <= word.end : currentTime < word.end);
+        if (withinWord) {
           wordIndex = w;
           break;
         }
@@ -43,6 +53,38 @@ export function findActivePosition(
   }
 
   return { lineIndex: -1, wordIndex: -1 };
+}
+
+/**
+ * Returns the line index that should be displayed in the focused card view:
+ * - If a line is currently active, returns it.
+ * - Before the first line starts, returns 0 so the learner can preview/jump in.
+ * - During gaps between lines, keeps the most recently sung line visible.
+ */
+export function findDisplayLineIndex(
+  lines: LyricLine[],
+  currentTime: number
+): number {
+  if (lines.length === 0) {
+    return -1;
+  }
+
+  const active = findActivePosition(lines, currentTime);
+  if (active.lineIndex >= 0) {
+    return active.lineIndex;
+  }
+
+  if (Number.isNaN(currentTime) || currentTime < lines[0].start) {
+    return 0;
+  }
+
+  for (let i = lines.length - 1; i >= 0; i -= 1) {
+    if (currentTime >= lines[i].start) {
+      return i;
+    }
+  }
+
+  return 0;
 }
 
 /**

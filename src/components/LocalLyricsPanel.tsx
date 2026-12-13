@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { FileCode2, Trash2, CheckCircle2 } from 'lucide-react';
+import { FileCode2, Trash2, CheckCircle2, Upload } from 'lucide-react';
 import {
   SAMPLE_CUSTOM_LYRICS_JSON,
-  parseLocalLyricsJson,
+  parseLocalLyricsInput,
   type LocalLyricsPayload,
 } from '../utils/localLyrics';
 
@@ -17,17 +17,25 @@ export function LocalLyricsPanel({
   onLoadLyrics,
   onClearLyrics,
 }: LocalLyricsPanelProps) {
-  const [jsonText, setJsonText] = useState('');
+  const [rawText, setRawText] = useState('');
   const [error, setError] = useState<string | null>(null);
 
-  const handleApply = () => {
+  const applyInput = (text: string) => {
     try {
-      const payload = parseLocalLyricsJson(jsonText);
+      const payload = parseLocalLyricsInput(text);
       setError(null);
       onLoadLyrics(payload);
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Invalid JSON format.');
+      setError(err instanceof Error ? err.message : 'Invalid JSON or VTT/SRT format.');
     }
+  };
+
+  const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const text = await file.text();
+    setRawText(text);
+    applyInput(text);
   };
 
   return (
@@ -36,7 +44,7 @@ export function LocalLyricsPanel({
         <div className="flex items-center gap-2">
           <FileCode2 className="w-4 h-4 text-sky-300 shrink-0" />
           <h3 className="text-sm font-semibold text-white">
-            Local-Only Lyrics Loader
+            Local-Only Lyrics Loader (JSON / VTT / SRT)
           </h3>
         </div>
         {hasCustomLoaded && (
@@ -48,16 +56,17 @@ export function LocalLyricsPanel({
       </div>
 
       <p className="text-xs text-slate-400 leading-relaxed">
-        No lyrics are bundled for this video so copyrighted lyrics stay out of
-        Git. Paste your own authorized local JSON below—it stays only in your
-        browser&apos;s <code className="text-slate-200">localStorage</code>.
+        Paste JSON or a <code className="text-slate-200">.vtt</code> /{' '}
+        <code className="text-slate-200">.srt</code> file below, or choose a
+        file from your device. Data stays only in your browser&apos;s{' '}
+        <code className="text-slate-200">localStorage</code>.
       </p>
 
       <textarea
-        value={jsonText}
-        onChange={(e) => setJsonText(e.target.value)}
-        rows={6}
-        placeholder="Paste lyrics + word timings JSON here..."
+        value={rawText}
+        onChange={(e) => setRawText(e.target.value)}
+        rows={5}
+        placeholder="Paste JSON or WEBVTT subtitles here..."
         className="w-full rounded-xl bg-slate-950 border border-slate-800 focus:border-sky-400 focus:outline-none p-3 font-mono text-xs text-slate-200 placeholder:text-slate-600"
       />
 
@@ -66,26 +75,39 @@ export function LocalLyricsPanel({
       <div className="flex flex-wrap items-center gap-2">
         <button
           type="button"
-          onClick={handleApply}
+          onClick={() => applyInput(rawText)}
           className="rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 px-3.5 py-2 text-xs font-semibold transition cursor-pointer"
         >
-          Load Local Lyrics
+          Load Lyrics
         </button>
+
+        <label className="inline-flex items-center gap-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-2 text-xs font-medium transition cursor-pointer">
+          <Upload className="w-3.5 h-3.5" />
+          <span>Choose File</span>
+          <input
+            type="file"
+            accept=".json,.vtt,.srt,text/vtt,application/json"
+            onChange={handleFileChange}
+            className="hidden"
+          />
+        </label>
+
         <button
           type="button"
           onClick={() => {
-            setJsonText(SAMPLE_CUSTOM_LYRICS_JSON);
+            setRawText(SAMPLE_CUSTOM_LYRICS_JSON);
             setError(null);
           }}
           className="rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-2 text-xs font-medium transition cursor-pointer"
         >
-          Fill Example Format
+          Example JSON
         </button>
+
         {hasCustomLoaded && (
           <button
             type="button"
             onClick={() => {
-              setJsonText('');
+              setRawText('');
               setError(null);
               onClearLyrics();
             }}

@@ -1,0 +1,4372 @@
+{
+  "dictionary": {
+    "the": "این / آن",
+    "club": "کلاب",
+    "isn't": "نیست",
+    "best": "بهترین",
+    "place": "جا / مکان",
+    "to": "برای / به",
+    "find": "پیدا کردن",
+    "a": "یک",
+    "lover": "معشوق",
+    "so": "بنابراین / پس",
+    "bar": "بار",
+    "is": "است",
+    "where": "جایی که",
+    "i": "من",
+    "go": "رفتن",
+    "me": "من / مرا",
+    "and": "و",
+    "my": "من / مال من",
+    "friends": "دوستان",
+    "at": "در",
+    "table": "میز",
+    "doing": "انجام دادن",
+    "shots": "شات‌ها",
+    "drinking": "نوشیدن",
+    "fast": "تند / سریع",
+    "then": "بعد / سپس",
+    "we": "ما",
+    "talk": "صحبت کردن",
+    "slow": "آرام / آهسته",
+    "you": "تو",
+    "come": "آمدن",
+    "over": "اینجا / نزدیک",
+    "start": "شروع کردن",
+    "up": "بالا / آغاز",
+    "conversation": "گفتگو / صحبت",
+    "with": "با",
+    "just": "فقط",
+    "trust": "اعتماد کردن",
+    "i'll": "من خواهم",
+    "give": "دادن",
+    "it": "آن / این",
+    "chance": "فرصت / شانس",
+    "now": "الان / حالا",
+    "take": "گرفتن",
+    "hand": "دست",
+    "stop": "ایستادن / صبر کردن",
+    "put": "گذاشتن",
+    "van": "ون (موریسون)",
+    "man": "مرد",
+    "on": "روی / در",
+    "jukebox": "دستگاه پخش موسیقی (جوک‌باکس)",
+    "dance": "رقصیدن",
+    "i'm": "من هستم",
+    "singing": "در حال خواندن",
+    "like": "مثل / این‌طور",
+    "girl": "دختر",
+    "know": "دانستن",
+    "want": "خواستن",
+    "your": "تو / مال تو",
+    "love": "عشق",
+    "was": "بود",
+    "handmade": "دست‌ساز",
+    "for": "برای",
+    "somebody": "کسی",
+    "follow": "دنبال کردن",
+    "lead": "راه / هدایت",
+    "may": "ممکن است",
+    "be": "بودن",
+    "crazy": "دیوانه",
+    "don't": "نکن / نمی‌کنم",
+    "mind": "اهمیت دادن / توجه کردن",
+    "say": "گفتن",
+    "boy": "پسر",
+    "let's": "بیا",
+    "not": "نه",
+    "too": "زیادی / هم",
+    "much": "زیاد",
+    "grab": "گرفتن",
+    "waist": "کمر",
+    "that": "آن",
+    "body": "بدن",
+    "in": "در",
+    "shape": "شکل / فرم",
+    "of": "از",
+    "push": "هل دادن / راندن",
+    "pull": "کشیدن / جذب کردن",
+    "magnet": "آهنربا",
+    "do": "انجام دادن",
+    "although": "هرچند",
+    "heart": "قلب",
+    "falling": "در حال افتادن / عاشق شدن",
+    "last": "گذشته / آخر",
+    "night": "شب",
+    "were": "بودی",
+    "room": "اتاق",
+    "bedsheets": "ملحفه‌ها",
+    "smell": "بو دادن / بوی چیزی داشتن",
+    "every": "هر",
+    "day": "روز",
+    "discovering": "در حال کشف کردن",
+    "something": "چیزی",
+    "brand": "کاملاً (در ترکیب brand new)",
+    "new": "تازه / جدید",
+    "oh": "اوه",
+    "one": "یک",
+    "week": "هفته",
+    "let": "اجازه دادن",
+    "story": "داستان",
+    "begin": "شروع شدن",
+    "we're": "ما هستیم",
+    "going": "در حال رفتن",
+    "out": "بیرون",
+    "our": "ما / مال ما",
+    "first": "اولین",
+    "date": "قرار عاشقانه",
+    "are": "هستیم",
+    "thrifty": "صرفه‌جو",
+    "all": "همه / تمام",
+    "can": "توانستن",
+    "eat": "خوردن",
+    "fill": "پر کردن",
+    "bag": "کیف",
+    "plate": "بشقاب",
+    "hours": "ساعت‌ها",
+    "about": "درباره",
+    "sweet": "شیرین",
+    "sour": "ترش / تلخ",
+    "how": "چطور",
+    "family": "خانواده",
+    "okay": "خوب",
+    "leave": "ترک کردن",
+    "get": "سوار شدن / گرفتن",
+    "taxi": "تاکسی",
+    "kiss": "بوسیدن",
+    "backseat": "صندلی عقب",
+    "tell": "گفتن",
+    "driver": "راننده",
+    "make": "باعث شدن / روشن کردن",
+    "radio": "رادیو",
+    "play": "پخش کردن",
+    "baby": "عزیز / عشقم"
+  },
+  "lines": [
+    {
+      "id": "line-1",
+      "start": 16,
+      "end": 18.2,
+      "english": "The club isn't the best place to find a lover",
+      "persian": "کلاب بهترین جا برای پیدا کردن یک معشوق نیست",
+      "words": [
+        {
+          "text": "The",
+          "start": 16,
+          "end": 16.189
+        },
+        {
+          "text": "club",
+          "start": 16.189,
+          "end": 16.44
+        },
+        {
+          "text": "isn't",
+          "start": 16.44,
+          "end": 16.691
+        },
+        {
+          "text": "the",
+          "start": 16.691,
+          "end": 16.88
+        },
+        {
+          "text": "best",
+          "start": 16.88,
+          "end": 17.131
+        },
+        {
+          "text": "place",
+          "start": 17.131,
+          "end": 17.446
+        },
+        {
+          "text": "to",
+          "start": 17.446,
+          "end": 17.571
+        },
+        {
+          "text": "find",
+          "start": 17.571,
+          "end": 17.823
+        },
+        {
+          "text": "a",
+          "start": 17.823,
+          "end": 17.886
+        },
+        {
+          "text": "lover",
+          "start": 17.886,
+          "end": 18.2
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "start": 18.4,
+      "end": 20.9,
+      "english": "So the bar is where I go",
+      "persian": "پس بار جایی است که من می‌روم",
+      "words": [
+        {
+          "text": "So",
+          "start": 18.4,
+          "end": 18.678
+        },
+        {
+          "text": "the",
+          "start": 18.678,
+          "end": 19.094
+        },
+        {
+          "text": "bar",
+          "start": 19.094,
+          "end": 19.511
+        },
+        {
+          "text": "is",
+          "start": 19.511,
+          "end": 19.789
+        },
+        {
+          "text": "where",
+          "start": 19.789,
+          "end": 20.483
+        },
+        {
+          "text": "I",
+          "start": 20.483,
+          "end": 20.622
+        },
+        {
+          "text": "go",
+          "start": 20.622,
+          "end": 20.9
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "start": 21.1,
+      "end": 23.2,
+      "english": "Me and my friends at the table doing shots",
+      "persian": "من و دوستانم سر میز در حال نوشیدن شات هستیم",
+      "words": [
+        {
+          "text": "Me",
+          "start": 21.1,
+          "end": 21.224
+        },
+        {
+          "text": "and",
+          "start": 21.224,
+          "end": 21.409
+        },
+        {
+          "text": "my",
+          "start": 21.409,
+          "end": 21.532
+        },
+        {
+          "text": "friends",
+          "start": 21.532,
+          "end": 21.965
+        },
+        {
+          "text": "at",
+          "start": 21.965,
+          "end": 22.088
+        },
+        {
+          "text": "the",
+          "start": 22.088,
+          "end": 22.274
+        },
+        {
+          "text": "table",
+          "start": 22.274,
+          "end": 22.582
+        },
+        {
+          "text": "doing",
+          "start": 22.582,
+          "end": 22.891
+        },
+        {
+          "text": "shots",
+          "start": 22.891,
+          "end": 23.2
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "start": 23.4,
+      "end": 25.8,
+      "english": "Drinking fast and then we talk slow",
+      "persian": "تند می‌نوشیم و بعد آرام صحبت می‌کنیم",
+      "words": [
+        {
+          "text": "Drinking",
+          "start": 23.4,
+          "end": 24.062
+        },
+        {
+          "text": "fast",
+          "start": 24.062,
+          "end": 24.393
+        },
+        {
+          "text": "and",
+          "start": 24.393,
+          "end": 24.641
+        },
+        {
+          "text": "then",
+          "start": 24.641,
+          "end": 24.972
+        },
+        {
+          "text": "we",
+          "start": 24.972,
+          "end": 25.138
+        },
+        {
+          "text": "talk",
+          "start": 25.138,
+          "end": 25.469
+        },
+        {
+          "text": "slow",
+          "start": 25.469,
+          "end": 25.8
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "start": 26,
+      "end": 28.4,
+      "english": "You come over and start up a conversation with just me",
+      "persian": "تو جلو می‌آیی و فقط با من سر صحبت را باز می‌کنی",
+      "words": [
+        {
+          "text": "You",
+          "start": 26,
+          "end": 26.164
+        },
+        {
+          "text": "come",
+          "start": 26.164,
+          "end": 26.382
+        },
+        {
+          "text": "over",
+          "start": 26.382,
+          "end": 26.6
+        },
+        {
+          "text": "and",
+          "start": 26.6,
+          "end": 26.764
+        },
+        {
+          "text": "start",
+          "start": 26.764,
+          "end": 27.036
+        },
+        {
+          "text": "up",
+          "start": 27.036,
+          "end": 27.145
+        },
+        {
+          "text": "a",
+          "start": 27.145,
+          "end": 27.2
+        },
+        {
+          "text": "conversation",
+          "start": 27.2,
+          "end": 27.855
+        },
+        {
+          "text": "with",
+          "start": 27.855,
+          "end": 28.073
+        },
+        {
+          "text": "just",
+          "start": 28.073,
+          "end": 28.291
+        },
+        {
+          "text": "me",
+          "start": 28.291,
+          "end": 28.4
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "start": 28.6,
+      "end": 30.8,
+      "english": "And trust me I'll give it a chance now",
+      "persian": "و به من اعتماد کن، الان بهش یک فرصت می‌دهم",
+      "words": [
+        {
+          "text": "And",
+          "start": 28.6,
+          "end": 28.828
+        },
+        {
+          "text": "trust",
+          "start": 28.828,
+          "end": 29.207
+        },
+        {
+          "text": "me",
+          "start": 29.207,
+          "end": 29.359
+        },
+        {
+          "text": "I'll",
+          "start": 29.359,
+          "end": 29.586
+        },
+        {
+          "text": "give",
+          "start": 29.586,
+          "end": 29.89
+        },
+        {
+          "text": "it",
+          "start": 29.89,
+          "end": 30.041
+        },
+        {
+          "text": "a",
+          "start": 30.041,
+          "end": 30.117
+        },
+        {
+          "text": "chance",
+          "start": 30.117,
+          "end": 30.572
+        },
+        {
+          "text": "now",
+          "start": 30.572,
+          "end": 30.8
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "start": 31,
+      "end": 32,
+      "english": "Take my hand, stop",
+      "persian": "دستم را بگیر، صبر کن",
+      "words": [
+        {
+          "text": "Take",
+          "start": 31,
+          "end": 31.286
+        },
+        {
+          "text": "my",
+          "start": 31.286,
+          "end": 31.429
+        },
+        {
+          "text": "hand,",
+          "start": 31.429,
+          "end": 31.714
+        },
+        {
+          "text": "stop",
+          "start": 31.714,
+          "end": 32
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "start": 32,
+      "end": 33.2,
+      "english": "Put Van The Man on the jukebox",
+      "persian": "آهنگ ون د من را توی جوک‌باکس بگذار",
+      "words": [
+        {
+          "text": "Put",
+          "start": 32,
+          "end": 32.15
+        },
+        {
+          "text": "Van",
+          "start": 32.15,
+          "end": 32.3
+        },
+        {
+          "text": "The",
+          "start": 32.3,
+          "end": 32.45
+        },
+        {
+          "text": "Man",
+          "start": 32.45,
+          "end": 32.6
+        },
+        {
+          "text": "on",
+          "start": 32.6,
+          "end": 32.7
+        },
+        {
+          "text": "the",
+          "start": 32.7,
+          "end": 32.85
+        },
+        {
+          "text": "jukebox",
+          "start": 32.85,
+          "end": 33.2
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "start": 33.4,
+      "end": 35.1,
+      "english": "And then we start to dance",
+      "persian": "و بعد شروع به رقصیدن می‌کنیم",
+      "words": [
+        {
+          "text": "And",
+          "start": 33.4,
+          "end": 33.643
+        },
+        {
+          "text": "then",
+          "start": 33.643,
+          "end": 33.967
+        },
+        {
+          "text": "we",
+          "start": 33.967,
+          "end": 34.129
+        },
+        {
+          "text": "start",
+          "start": 34.129,
+          "end": 34.533
+        },
+        {
+          "text": "to",
+          "start": 34.533,
+          "end": 34.695
+        },
+        {
+          "text": "dance",
+          "start": 34.695,
+          "end": 35.1
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "start": 35.3,
+      "end": 36.3,
+      "english": "And now I'm singing like",
+      "persian": "و الان این‌طور می‌خوانم",
+      "words": [
+        {
+          "text": "And",
+          "start": 35.3,
+          "end": 35.458
+        },
+        {
+          "text": "now",
+          "start": 35.458,
+          "end": 35.616
+        },
+        {
+          "text": "I'm",
+          "start": 35.616,
+          "end": 35.721
+        },
+        {
+          "text": "singing",
+          "start": 35.721,
+          "end": 36.089
+        },
+        {
+          "text": "like",
+          "start": 36.089,
+          "end": 36.3
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "start": 36.2,
+      "end": 38.6,
+      "english": "Girl, you know I want your love",
+      "persian": "دختر، تو می‌دانی که عشقت را می‌خواهم",
+      "words": [
+        {
+          "text": "Girl,",
+          "start": 36.2,
+          "end": 36.6
+        },
+        {
+          "text": "you",
+          "start": 36.6,
+          "end": 36.9
+        },
+        {
+          "text": "know",
+          "start": 36.9,
+          "end": 37.3
+        },
+        {
+          "text": "I",
+          "start": 37.3,
+          "end": 37.4
+        },
+        {
+          "text": "want",
+          "start": 37.4,
+          "end": 37.8
+        },
+        {
+          "text": "your",
+          "start": 37.8,
+          "end": 38.2
+        },
+        {
+          "text": "love",
+          "start": 38.2,
+          "end": 38.6
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "start": 38.8,
+      "end": 41.5,
+      "english": "Your love was handmade for somebody like me",
+      "persian": "عشق تو دست‌ساز برای کسی مثل من بود",
+      "words": [
+        {
+          "text": "Your",
+          "start": 38.8,
+          "end": 39.1
+        },
+        {
+          "text": "love",
+          "start": 39.1,
+          "end": 39.4
+        },
+        {
+          "text": "was",
+          "start": 39.4,
+          "end": 39.625
+        },
+        {
+          "text": "handmade",
+          "start": 39.625,
+          "end": 40.225
+        },
+        {
+          "text": "for",
+          "start": 40.225,
+          "end": 40.45
+        },
+        {
+          "text": "somebody",
+          "start": 40.45,
+          "end": 41.05
+        },
+        {
+          "text": "like",
+          "start": 41.05,
+          "end": 41.35
+        },
+        {
+          "text": "me",
+          "start": 41.35,
+          "end": 41.5
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "start": 41.7,
+      "end": 43.1,
+      "english": "Come on now, follow my lead",
+      "persian": "بیا جلو، دنبال من بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 41.7,
+          "end": 41.967
+        },
+        {
+          "text": "on",
+          "start": 41.967,
+          "end": 42.1
+        },
+        {
+          "text": "now,",
+          "start": 42.1,
+          "end": 42.3
+        },
+        {
+          "text": "follow",
+          "start": 42.3,
+          "end": 42.7
+        },
+        {
+          "text": "my",
+          "start": 42.7,
+          "end": 42.833
+        },
+        {
+          "text": "lead",
+          "start": 42.833,
+          "end": 43.1
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "start": 43.3,
+      "end": 45.7,
+      "english": "I may be crazy, don't mind me",
+      "persian": "شاید دیوانه باشم، به من توجه نکن",
+      "words": [
+        {
+          "text": "I",
+          "start": 43.3,
+          "end": 43.414
+        },
+        {
+          "text": "may",
+          "start": 43.414,
+          "end": 43.757
+        },
+        {
+          "text": "be",
+          "start": 43.757,
+          "end": 43.986
+        },
+        {
+          "text": "crazy,",
+          "start": 43.986,
+          "end": 44.557
+        },
+        {
+          "text": "don't",
+          "start": 44.557,
+          "end": 45.014
+        },
+        {
+          "text": "mind",
+          "start": 45.014,
+          "end": 45.471
+        },
+        {
+          "text": "me",
+          "start": 45.471,
+          "end": 45.7
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "start": 45.9,
+      "end": 48.3,
+      "english": "Say, boy, let's not talk too much",
+      "persian": "بگو، پسر، بیا زیاد حرف نزنیم",
+      "words": [
+        {
+          "text": "Say,",
+          "start": 45.9,
+          "end": 46.2
+        },
+        {
+          "text": "boy,",
+          "start": 46.2,
+          "end": 46.5
+        },
+        {
+          "text": "let's",
+          "start": 46.5,
+          "end": 46.9
+        },
+        {
+          "text": "not",
+          "start": 46.9,
+          "end": 47.2
+        },
+        {
+          "text": "talk",
+          "start": 47.2,
+          "end": 47.6
+        },
+        {
+          "text": "too",
+          "start": 47.6,
+          "end": 47.9
+        },
+        {
+          "text": "much",
+          "start": 47.9,
+          "end": 48.3
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "start": 48.5,
+      "end": 51.4,
+      "english": "Grab on my waist and put that body on me",
+      "persian": "کمرم را بگیر و تنت را به من بچسبان",
+      "words": [
+        {
+          "text": "Grab",
+          "start": 48.5,
+          "end": 48.874
+        },
+        {
+          "text": "on",
+          "start": 48.874,
+          "end": 49.061
+        },
+        {
+          "text": "my",
+          "start": 49.061,
+          "end": 49.248
+        },
+        {
+          "text": "waist",
+          "start": 49.248,
+          "end": 49.716
+        },
+        {
+          "text": "and",
+          "start": 49.716,
+          "end": 49.997
+        },
+        {
+          "text": "put",
+          "start": 49.997,
+          "end": 50.277
+        },
+        {
+          "text": "that",
+          "start": 50.277,
+          "end": 50.652
+        },
+        {
+          "text": "body",
+          "start": 50.652,
+          "end": 51.026
+        },
+        {
+          "text": "on",
+          "start": 51.026,
+          "end": 51.213
+        },
+        {
+          "text": "me",
+          "start": 51.213,
+          "end": 51.4
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "start": 51.6,
+      "end": 53.2,
+      "english": "Come on now, follow my lead",
+      "persian": "بیا جلو، دنبال من بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 51.6,
+          "end": 51.905
+        },
+        {
+          "text": "on",
+          "start": 51.905,
+          "end": 52.057
+        },
+        {
+          "text": "now,",
+          "start": 52.057,
+          "end": 52.286
+        },
+        {
+          "text": "follow",
+          "start": 52.286,
+          "end": 52.743
+        },
+        {
+          "text": "my",
+          "start": 52.743,
+          "end": 52.895
+        },
+        {
+          "text": "lead",
+          "start": 52.895,
+          "end": 53.2
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "start": 53.4,
+      "end": 57.1,
+      "english": "Come, come on now, follow my lead",
+      "persian": "بیا، الان بیا، دنبال من بیا",
+      "words": [
+        {
+          "text": "Come,",
+          "start": 53.4,
+          "end": 53.992
+        },
+        {
+          "text": "come",
+          "start": 53.992,
+          "end": 54.584
+        },
+        {
+          "text": "on",
+          "start": 54.584,
+          "end": 54.88
+        },
+        {
+          "text": "now,",
+          "start": 54.88,
+          "end": 55.324
+        },
+        {
+          "text": "follow",
+          "start": 55.324,
+          "end": 56.212
+        },
+        {
+          "text": "my",
+          "start": 56.212,
+          "end": 56.508
+        },
+        {
+          "text": "lead",
+          "start": 56.508,
+          "end": 57.1
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "start": 57.3,
+      "end": 59.4,
+      "english": "I'm in love with the shape of you",
+      "persian": "من عاشق فرم بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 57.3,
+          "end": 57.468
+        },
+        {
+          "text": "in",
+          "start": 57.468,
+          "end": 57.636
+        },
+        {
+          "text": "love",
+          "start": 57.636,
+          "end": 57.972
+        },
+        {
+          "text": "with",
+          "start": 57.972,
+          "end": 58.308
+        },
+        {
+          "text": "the",
+          "start": 58.308,
+          "end": 58.56
+        },
+        {
+          "text": "shape",
+          "start": 58.56,
+          "end": 58.98
+        },
+        {
+          "text": "of",
+          "start": 58.98,
+          "end": 59.148
+        },
+        {
+          "text": "you",
+          "start": 59.148,
+          "end": 59.4
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "start": 59.6,
+      "end": 61.8,
+      "english": "We push and pull like a magnet do",
+      "persian": "مثل آهنربا هم را جذب و دفع می‌کنیم",
+      "words": [
+        {
+          "text": "We",
+          "start": 59.6,
+          "end": 59.769
+        },
+        {
+          "text": "push",
+          "start": 59.769,
+          "end": 60.108
+        },
+        {
+          "text": "and",
+          "start": 60.108,
+          "end": 60.362
+        },
+        {
+          "text": "pull",
+          "start": 60.362,
+          "end": 60.7
+        },
+        {
+          "text": "like",
+          "start": 60.7,
+          "end": 61.038
+        },
+        {
+          "text": "a",
+          "start": 61.038,
+          "end": 61.123
+        },
+        {
+          "text": "magnet",
+          "start": 61.123,
+          "end": 61.631
+        },
+        {
+          "text": "do",
+          "start": 61.631,
+          "end": 61.8
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "start": 62,
+      "end": 64.3,
+      "english": "Although my heart is falling too",
+      "persian": "هرچند قلبم هم دارد عاشق می‌شود",
+      "words": [
+        {
+          "text": "Although",
+          "start": 62,
+          "end": 62.681
+        },
+        {
+          "text": "my",
+          "start": 62.681,
+          "end": 62.852
+        },
+        {
+          "text": "heart",
+          "start": 62.852,
+          "end": 63.278
+        },
+        {
+          "text": "is",
+          "start": 63.278,
+          "end": 63.448
+        },
+        {
+          "text": "falling",
+          "start": 63.448,
+          "end": 64.044
+        },
+        {
+          "text": "too",
+          "start": 64.044,
+          "end": 64.3
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "start": 64.5,
+      "end": 66.9,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 64.5,
+          "end": 64.74
+        },
+        {
+          "text": "in",
+          "start": 64.74,
+          "end": 64.98
+        },
+        {
+          "text": "love",
+          "start": 64.98,
+          "end": 65.46
+        },
+        {
+          "text": "with",
+          "start": 65.46,
+          "end": 65.94
+        },
+        {
+          "text": "your",
+          "start": 65.94,
+          "end": 66.42
+        },
+        {
+          "text": "body",
+          "start": 66.42,
+          "end": 66.9
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "start": 67.1,
+      "end": 69.3,
+      "english": "And last night you were in my room",
+      "persian": "و دیشب تو در اتاق من بودی",
+      "words": [
+        {
+          "text": "And",
+          "start": 67.1,
+          "end": 67.344
+        },
+        {
+          "text": "last",
+          "start": 67.344,
+          "end": 67.67
+        },
+        {
+          "text": "night",
+          "start": 67.67,
+          "end": 68.078
+        },
+        {
+          "text": "you",
+          "start": 68.078,
+          "end": 68.322
+        },
+        {
+          "text": "were",
+          "start": 68.322,
+          "end": 68.648
+        },
+        {
+          "text": "in",
+          "start": 68.648,
+          "end": 68.811
+        },
+        {
+          "text": "my",
+          "start": 68.811,
+          "end": 68.974
+        },
+        {
+          "text": "room",
+          "start": 68.974,
+          "end": 69.3
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "start": 69.5,
+      "end": 71.6,
+      "english": "And now my bedsheets smell like you",
+      "persian": "و الان ملحفه‌هایم بوی تو را می‌دهند",
+      "words": [
+        {
+          "text": "And",
+          "start": 69.5,
+          "end": 69.717
+        },
+        {
+          "text": "now",
+          "start": 69.717,
+          "end": 69.934
+        },
+        {
+          "text": "my",
+          "start": 69.934,
+          "end": 70.079
+        },
+        {
+          "text": "bedsheets",
+          "start": 70.079,
+          "end": 70.731
+        },
+        {
+          "text": "smell",
+          "start": 70.731,
+          "end": 71.093
+        },
+        {
+          "text": "like",
+          "start": 71.093,
+          "end": 71.383
+        },
+        {
+          "text": "you",
+          "start": 71.383,
+          "end": 71.6
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "start": 71.8,
+      "end": 74.2,
+      "english": "Every day discovering something brand new",
+      "persian": "هر روز چیز کاملاً تازه‌ای کشف می‌کنم",
+      "words": [
+        {
+          "text": "Every",
+          "start": 71.8,
+          "end": 72.133
+        },
+        {
+          "text": "day",
+          "start": 72.133,
+          "end": 72.333
+        },
+        {
+          "text": "discovering",
+          "start": 72.333,
+          "end": 73.067
+        },
+        {
+          "text": "something",
+          "start": 73.067,
+          "end": 73.667
+        },
+        {
+          "text": "brand",
+          "start": 73.667,
+          "end": 74
+        },
+        {
+          "text": "new",
+          "start": 74,
+          "end": 74.2
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "start": 74.4,
+      "end": 76.2,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 74.4,
+          "end": 74.58
+        },
+        {
+          "text": "in",
+          "start": 74.58,
+          "end": 74.76
+        },
+        {
+          "text": "love",
+          "start": 74.76,
+          "end": 75.12
+        },
+        {
+          "text": "with",
+          "start": 75.12,
+          "end": 75.48
+        },
+        {
+          "text": "your",
+          "start": 75.48,
+          "end": 75.84
+        },
+        {
+          "text": "body",
+          "start": 75.84,
+          "end": 76.2
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "start": 76.4,
+      "end": 79.2,
+      "english": "Oh I oh I oh I oh I",
+      "persian": "اوه من، اوه من، اوه من، اوه من",
+      "words": [
+        {
+          "text": "Oh",
+          "start": 76.4,
+          "end": 76.867
+        },
+        {
+          "text": "I",
+          "start": 76.867,
+          "end": 77.1
+        },
+        {
+          "text": "oh",
+          "start": 77.1,
+          "end": 77.567
+        },
+        {
+          "text": "I",
+          "start": 77.567,
+          "end": 77.8
+        },
+        {
+          "text": "oh",
+          "start": 77.8,
+          "end": 78.267
+        },
+        {
+          "text": "I",
+          "start": 78.267,
+          "end": 78.5
+        },
+        {
+          "text": "oh",
+          "start": 78.5,
+          "end": 78.967
+        },
+        {
+          "text": "I",
+          "start": 78.967,
+          "end": 79.2
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "start": 79.4,
+      "end": 81,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 79.4,
+          "end": 79.56
+        },
+        {
+          "text": "in",
+          "start": 79.56,
+          "end": 79.72
+        },
+        {
+          "text": "love",
+          "start": 79.72,
+          "end": 80.04
+        },
+        {
+          "text": "with",
+          "start": 80.04,
+          "end": 80.36
+        },
+        {
+          "text": "your",
+          "start": 80.36,
+          "end": 80.68
+        },
+        {
+          "text": "body",
+          "start": 80.68,
+          "end": 81
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "start": 81.2,
+      "end": 84,
+      "english": "Oh I oh I oh I oh I",
+      "persian": "اوه من، اوه من، اوه من، اوه من",
+      "words": [
+        {
+          "text": "Oh",
+          "start": 81.2,
+          "end": 81.667
+        },
+        {
+          "text": "I",
+          "start": 81.667,
+          "end": 81.9
+        },
+        {
+          "text": "oh",
+          "start": 81.9,
+          "end": 82.367
+        },
+        {
+          "text": "I",
+          "start": 82.367,
+          "end": 82.6
+        },
+        {
+          "text": "oh",
+          "start": 82.6,
+          "end": 83.067
+        },
+        {
+          "text": "I",
+          "start": 83.067,
+          "end": 83.3
+        },
+        {
+          "text": "oh",
+          "start": 83.3,
+          "end": 83.767
+        },
+        {
+          "text": "I",
+          "start": 83.767,
+          "end": 84
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "start": 84.2,
+      "end": 86,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 84.2,
+          "end": 84.38
+        },
+        {
+          "text": "in",
+          "start": 84.38,
+          "end": 84.56
+        },
+        {
+          "text": "love",
+          "start": 84.56,
+          "end": 84.92
+        },
+        {
+          "text": "with",
+          "start": 84.92,
+          "end": 85.28
+        },
+        {
+          "text": "your",
+          "start": 85.28,
+          "end": 85.64
+        },
+        {
+          "text": "body",
+          "start": 85.64,
+          "end": 86
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "start": 86.2,
+      "end": 89.3,
+      "english": "Oh I oh I oh I oh I",
+      "persian": "اوه من، اوه من، اوه من، اوه من",
+      "words": [
+        {
+          "text": "Oh",
+          "start": 86.2,
+          "end": 86.717
+        },
+        {
+          "text": "I",
+          "start": 86.717,
+          "end": 86.975
+        },
+        {
+          "text": "oh",
+          "start": 86.975,
+          "end": 87.492
+        },
+        {
+          "text": "I",
+          "start": 87.492,
+          "end": 87.75
+        },
+        {
+          "text": "oh",
+          "start": 87.75,
+          "end": 88.267
+        },
+        {
+          "text": "I",
+          "start": 88.267,
+          "end": 88.525
+        },
+        {
+          "text": "oh",
+          "start": 88.525,
+          "end": 89.042
+        },
+        {
+          "text": "I",
+          "start": 89.042,
+          "end": 89.3
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "start": 89.5,
+      "end": 91.2,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 89.5,
+          "end": 89.67
+        },
+        {
+          "text": "in",
+          "start": 89.67,
+          "end": 89.84
+        },
+        {
+          "text": "love",
+          "start": 89.84,
+          "end": 90.18
+        },
+        {
+          "text": "with",
+          "start": 90.18,
+          "end": 90.52
+        },
+        {
+          "text": "your",
+          "start": 90.52,
+          "end": 90.86
+        },
+        {
+          "text": "body",
+          "start": 90.86,
+          "end": 91.2
+        }
+      ]
+    },
+    {
+      "id": "line-33",
+      "start": 91.4,
+      "end": 94.5,
+      "english": "Every day discovering something brand new",
+      "persian": "هر روز چیز کاملاً تازه‌ای کشف می‌کنم",
+      "words": [
+        {
+          "text": "Every",
+          "start": 91.4,
+          "end": 91.831
+        },
+        {
+          "text": "day",
+          "start": 91.831,
+          "end": 92.089
+        },
+        {
+          "text": "discovering",
+          "start": 92.089,
+          "end": 93.036
+        },
+        {
+          "text": "something",
+          "start": 93.036,
+          "end": 93.811
+        },
+        {
+          "text": "brand",
+          "start": 93.811,
+          "end": 94.242
+        },
+        {
+          "text": "new",
+          "start": 94.242,
+          "end": 94.5
+        }
+      ]
+    },
+    {
+      "id": "line-34",
+      "start": 94.7,
+      "end": 96.2,
+      "english": "I'm in love with the shape of you",
+      "persian": "من عاشق فرم بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 94.7,
+          "end": 94.82
+        },
+        {
+          "text": "in",
+          "start": 94.82,
+          "end": 94.94
+        },
+        {
+          "text": "love",
+          "start": 94.94,
+          "end": 95.18
+        },
+        {
+          "text": "with",
+          "start": 95.18,
+          "end": 95.42
+        },
+        {
+          "text": "the",
+          "start": 95.42,
+          "end": 95.6
+        },
+        {
+          "text": "shape",
+          "start": 95.6,
+          "end": 95.9
+        },
+        {
+          "text": "of",
+          "start": 95.9,
+          "end": 96.02
+        },
+        {
+          "text": "you",
+          "start": 96.02,
+          "end": 96.2
+        }
+      ]
+    },
+    {
+      "id": "line-35",
+      "start": 96.4,
+      "end": 97.9,
+      "english": "One week in we let the story begin",
+      "persian": "یک هفته گذشت، گذاشتیم داستان شروع شود",
+      "words": [
+        {
+          "text": "One",
+          "start": 96.4,
+          "end": 96.567
+        },
+        {
+          "text": "week",
+          "start": 96.567,
+          "end": 96.789
+        },
+        {
+          "text": "in",
+          "start": 96.789,
+          "end": 96.9
+        },
+        {
+          "text": "we",
+          "start": 96.9,
+          "end": 97.011
+        },
+        {
+          "text": "let",
+          "start": 97.011,
+          "end": 97.178
+        },
+        {
+          "text": "the",
+          "start": 97.178,
+          "end": 97.344
+        },
+        {
+          "text": "story",
+          "start": 97.344,
+          "end": 97.622
+        },
+        {
+          "text": "begin",
+          "start": 97.622,
+          "end": 97.9
+        }
+      ]
+    },
+    {
+      "id": "line-36",
+      "start": 98.1,
+      "end": 100.6,
+      "english": "We're going out on our first date",
+      "persian": "داریم برای اولین قرارمان بیرون می‌رویم",
+      "words": [
+        {
+          "text": "We're",
+          "start": 98.1,
+          "end": 98.485
+        },
+        {
+          "text": "going",
+          "start": 98.485,
+          "end": 98.965
+        },
+        {
+          "text": "out",
+          "start": 98.965,
+          "end": 99.254
+        },
+        {
+          "text": "on",
+          "start": 99.254,
+          "end": 99.446
+        },
+        {
+          "text": "our",
+          "start": 99.446,
+          "end": 99.735
+        },
+        {
+          "text": "first",
+          "start": 99.735,
+          "end": 100.215
+        },
+        {
+          "text": "date",
+          "start": 100.215,
+          "end": 100.6
+        }
+      ]
+    },
+    {
+      "id": "line-37",
+      "start": 100.8,
+      "end": 102,
+      "english": "You and me are thrifty",
+      "persian": "من و تو صرفه‌جو هستیم",
+      "words": [
+        {
+          "text": "You",
+          "start": 100.8,
+          "end": 101
+        },
+        {
+          "text": "and",
+          "start": 101,
+          "end": 101.2
+        },
+        {
+          "text": "me",
+          "start": 101.2,
+          "end": 101.333
+        },
+        {
+          "text": "are",
+          "start": 101.333,
+          "end": 101.533
+        },
+        {
+          "text": "thrifty",
+          "start": 101.533,
+          "end": 102
+        }
+      ]
+    },
+    {
+      "id": "line-38",
+      "start": 102.2,
+      "end": 103.2,
+      "english": "So go all you can eat",
+      "persian": "پس می‌رویم رستوران بوفه آزاد",
+      "words": [
+        {
+          "text": "So",
+          "start": 102.2,
+          "end": 102.325
+        },
+        {
+          "text": "go",
+          "start": 102.325,
+          "end": 102.45
+        },
+        {
+          "text": "all",
+          "start": 102.45,
+          "end": 102.638
+        },
+        {
+          "text": "you",
+          "start": 102.638,
+          "end": 102.825
+        },
+        {
+          "text": "can",
+          "start": 102.825,
+          "end": 103.013
+        },
+        {
+          "text": "eat",
+          "start": 103.013,
+          "end": 103.2
+        }
+      ]
+    },
+    {
+      "id": "line-39",
+      "start": 103.3,
+      "end": 105.7,
+      "english": "Fill up your bag and I fill up a plate",
+      "persian": "تو کیفت را پر کن و من بشقابم را پر می‌کنم",
+      "words": [
+        {
+          "text": "Fill",
+          "start": 103.3,
+          "end": 103.631
+        },
+        {
+          "text": "up",
+          "start": 103.631,
+          "end": 103.797
+        },
+        {
+          "text": "your",
+          "start": 103.797,
+          "end": 104.128
+        },
+        {
+          "text": "bag",
+          "start": 104.128,
+          "end": 104.376
+        },
+        {
+          "text": "and",
+          "start": 104.376,
+          "end": 104.624
+        },
+        {
+          "text": "I",
+          "start": 104.624,
+          "end": 104.707
+        },
+        {
+          "text": "fill",
+          "start": 104.707,
+          "end": 105.038
+        },
+        {
+          "text": "up",
+          "start": 105.038,
+          "end": 105.203
+        },
+        {
+          "text": "a",
+          "start": 105.203,
+          "end": 105.286
+        },
+        {
+          "text": "plate",
+          "start": 105.286,
+          "end": 105.7
+        }
+      ]
+    },
+    {
+      "id": "line-40",
+      "start": 105.9,
+      "end": 108.1,
+      "english": "We talk for hours and hours about the sweet and the sour",
+      "persian": "ساعت‌ها درباره شیرینی‌ها و تلخی‌ها حرف می‌زنیم",
+      "words": [
+        {
+          "text": "We",
+          "start": 105.9,
+          "end": 105.998
+        },
+        {
+          "text": "talk",
+          "start": 105.998,
+          "end": 106.193
+        },
+        {
+          "text": "for",
+          "start": 106.193,
+          "end": 106.34
+        },
+        {
+          "text": "hours",
+          "start": 106.34,
+          "end": 106.584
+        },
+        {
+          "text": "and",
+          "start": 106.584,
+          "end": 106.731
+        },
+        {
+          "text": "hours",
+          "start": 106.731,
+          "end": 106.976
+        },
+        {
+          "text": "about",
+          "start": 106.976,
+          "end": 107.22
+        },
+        {
+          "text": "the",
+          "start": 107.22,
+          "end": 107.367
+        },
+        {
+          "text": "sweet",
+          "start": 107.367,
+          "end": 107.611
+        },
+        {
+          "text": "and",
+          "start": 107.611,
+          "end": 107.758
+        },
+        {
+          "text": "the",
+          "start": 107.758,
+          "end": 107.904
+        },
+        {
+          "text": "sour",
+          "start": 107.904,
+          "end": 108.1
+        }
+      ]
+    },
+    {
+      "id": "line-41",
+      "start": 108.3,
+      "end": 110.7,
+      "english": "And how your family is doing okay",
+      "persian": "و اینکه حال خانواده‌ات چطور است",
+      "words": [
+        {
+          "text": "And",
+          "start": 108.3,
+          "end": 108.567
+        },
+        {
+          "text": "how",
+          "start": 108.567,
+          "end": 108.833
+        },
+        {
+          "text": "your",
+          "start": 108.833,
+          "end": 109.189
+        },
+        {
+          "text": "family",
+          "start": 109.189,
+          "end": 109.722
+        },
+        {
+          "text": "is",
+          "start": 109.722,
+          "end": 109.9
+        },
+        {
+          "text": "doing",
+          "start": 109.9,
+          "end": 110.344
+        },
+        {
+          "text": "okay",
+          "start": 110.344,
+          "end": 110.7
+        }
+      ]
+    },
+    {
+      "id": "line-42",
+      "start": 110.9,
+      "end": 113.3,
+      "english": "Leave and get in a taxi, then kiss in the backseat",
+      "persian": "آنجا را ترک می‌کنیم و سوار تاکسی می‌شویم، بعد در صندلی عقب هم را می‌بوسیم",
+      "words": [
+        {
+          "text": "Leave",
+          "start": 110.9,
+          "end": 111.208
+        },
+        {
+          "text": "and",
+          "start": 111.208,
+          "end": 111.392
+        },
+        {
+          "text": "get",
+          "start": 111.392,
+          "end": 111.577
+        },
+        {
+          "text": "in",
+          "start": 111.577,
+          "end": 111.7
+        },
+        {
+          "text": "a",
+          "start": 111.7,
+          "end": 111.762
+        },
+        {
+          "text": "taxi,",
+          "start": 111.762,
+          "end": 112.008
+        },
+        {
+          "text": "then",
+          "start": 112.008,
+          "end": 112.254
+        },
+        {
+          "text": "kiss",
+          "start": 112.254,
+          "end": 112.5
+        },
+        {
+          "text": "in",
+          "start": 112.5,
+          "end": 112.623
+        },
+        {
+          "text": "the",
+          "start": 112.623,
+          "end": 112.808
+        },
+        {
+          "text": "backseat",
+          "start": 112.808,
+          "end": 113.3
+        }
+      ]
+    },
+    {
+      "id": "line-43",
+      "start": 113.5,
+      "end": 115.2,
+      "english": "Tell the driver make the radio play",
+      "persian": "به راننده می‌گوییم رادیو را روشن کند",
+      "words": [
+        {
+          "text": "Tell",
+          "start": 113.5,
+          "end": 113.734
+        },
+        {
+          "text": "the",
+          "start": 113.734,
+          "end": 113.91
+        },
+        {
+          "text": "driver",
+          "start": 113.91,
+          "end": 114.262
+        },
+        {
+          "text": "make",
+          "start": 114.262,
+          "end": 114.497
+        },
+        {
+          "text": "the",
+          "start": 114.497,
+          "end": 114.672
+        },
+        {
+          "text": "radio",
+          "start": 114.672,
+          "end": 114.966
+        },
+        {
+          "text": "play",
+          "start": 114.966,
+          "end": 115.2
+        }
+      ]
+    },
+    {
+      "id": "line-44",
+      "start": 115.4,
+      "end": 116.4,
+      "english": "And I'm singing like",
+      "persian": "و من این‌طور می‌خوانم",
+      "words": [
+        {
+          "text": "And",
+          "start": 115.4,
+          "end": 115.588
+        },
+        {
+          "text": "I'm",
+          "start": 115.588,
+          "end": 115.713
+        },
+        {
+          "text": "singing",
+          "start": 115.713,
+          "end": 116.15
+        },
+        {
+          "text": "like",
+          "start": 116.15,
+          "end": 116.4
+        }
+      ]
+    },
+    {
+      "id": "line-45",
+      "start": 116.6,
+      "end": 118.3,
+      "english": "Girl, you know I want your love",
+      "persian": "دختر، تو می‌دانی که عشقت را می‌خواهم",
+      "words": [
+        {
+          "text": "Girl,",
+          "start": 116.6,
+          "end": 116.883
+        },
+        {
+          "text": "you",
+          "start": 116.883,
+          "end": 117.096
+        },
+        {
+          "text": "know",
+          "start": 117.096,
+          "end": 117.379
+        },
+        {
+          "text": "I",
+          "start": 117.379,
+          "end": 117.45
+        },
+        {
+          "text": "want",
+          "start": 117.45,
+          "end": 117.733
+        },
+        {
+          "text": "your",
+          "start": 117.733,
+          "end": 118.017
+        },
+        {
+          "text": "love",
+          "start": 118.017,
+          "end": 118.3
+        }
+      ]
+    },
+    {
+      "id": "line-46",
+      "start": 118.5,
+      "end": 121.4,
+      "english": "Your love was handmade for somebody like me",
+      "persian": "عشق تو دست‌ساز برای کسی مثل من بود",
+      "words": [
+        {
+          "text": "Your",
+          "start": 118.5,
+          "end": 118.822
+        },
+        {
+          "text": "love",
+          "start": 118.822,
+          "end": 119.144
+        },
+        {
+          "text": "was",
+          "start": 119.144,
+          "end": 119.386
+        },
+        {
+          "text": "handmade",
+          "start": 119.386,
+          "end": 120.031
+        },
+        {
+          "text": "for",
+          "start": 120.031,
+          "end": 120.272
+        },
+        {
+          "text": "somebody",
+          "start": 120.272,
+          "end": 120.917
+        },
+        {
+          "text": "like",
+          "start": 120.917,
+          "end": 121.239
+        },
+        {
+          "text": "me",
+          "start": 121.239,
+          "end": 121.4
+        }
+      ]
+    },
+    {
+      "id": "line-47",
+      "start": 121.6,
+      "end": 123.1,
+      "english": "Come on now, follow my lead",
+      "persian": "بیا جلو، دنبال من بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 121.6,
+          "end": 121.886
+        },
+        {
+          "text": "on",
+          "start": 121.886,
+          "end": 122.029
+        },
+        {
+          "text": "now,",
+          "start": 122.029,
+          "end": 122.243
+        },
+        {
+          "text": "follow",
+          "start": 122.243,
+          "end": 122.671
+        },
+        {
+          "text": "my",
+          "start": 122.671,
+          "end": 122.814
+        },
+        {
+          "text": "lead",
+          "start": 122.814,
+          "end": 123.1
+        }
+      ]
+    },
+    {
+      "id": "line-48",
+      "start": 123.3,
+      "end": 125.6,
+      "english": "I may be crazy, don't mind me",
+      "persian": "شاید دیوانه باشم، به من توجه نکن",
+      "words": [
+        {
+          "text": "I",
+          "start": 123.3,
+          "end": 123.41
+        },
+        {
+          "text": "may",
+          "start": 123.41,
+          "end": 123.738
+        },
+        {
+          "text": "be",
+          "start": 123.738,
+          "end": 123.957
+        },
+        {
+          "text": "crazy,",
+          "start": 123.957,
+          "end": 124.505
+        },
+        {
+          "text": "don't",
+          "start": 124.505,
+          "end": 124.943
+        },
+        {
+          "text": "mind",
+          "start": 124.943,
+          "end": 125.381
+        },
+        {
+          "text": "me",
+          "start": 125.381,
+          "end": 125.6
+        }
+      ]
+    },
+    {
+      "id": "line-49",
+      "start": 125.8,
+      "end": 128.3,
+      "english": "Say, boy, let's not talk too much",
+      "persian": "بگو، پسر، بیا زیاد حرف نزنیم",
+      "words": [
+        {
+          "text": "Say,",
+          "start": 125.8,
+          "end": 126.112
+        },
+        {
+          "text": "boy,",
+          "start": 126.112,
+          "end": 126.425
+        },
+        {
+          "text": "let's",
+          "start": 126.425,
+          "end": 126.842
+        },
+        {
+          "text": "not",
+          "start": 126.842,
+          "end": 127.154
+        },
+        {
+          "text": "talk",
+          "start": 127.154,
+          "end": 127.571
+        },
+        {
+          "text": "too",
+          "start": 127.571,
+          "end": 127.883
+        },
+        {
+          "text": "much",
+          "start": 127.883,
+          "end": 128.3
+        }
+      ]
+    },
+    {
+      "id": "line-50",
+      "start": 128.5,
+      "end": 131.4,
+      "english": "Grab on my waist and put that body on me",
+      "persian": "کمرم را بگیر و تنت را به من بچسبان",
+      "words": [
+        {
+          "text": "Grab",
+          "start": 128.5,
+          "end": 128.874
+        },
+        {
+          "text": "on",
+          "start": 128.874,
+          "end": 129.061
+        },
+        {
+          "text": "my",
+          "start": 129.061,
+          "end": 129.248
+        },
+        {
+          "text": "waist",
+          "start": 129.248,
+          "end": 129.716
+        },
+        {
+          "text": "and",
+          "start": 129.716,
+          "end": 129.997
+        },
+        {
+          "text": "put",
+          "start": 129.997,
+          "end": 130.277
+        },
+        {
+          "text": "that",
+          "start": 130.277,
+          "end": 130.652
+        },
+        {
+          "text": "body",
+          "start": 130.652,
+          "end": 131.026
+        },
+        {
+          "text": "on",
+          "start": 131.026,
+          "end": 131.213
+        },
+        {
+          "text": "me",
+          "start": 131.213,
+          "end": 131.4
+        }
+      ]
+    },
+    {
+      "id": "line-51",
+      "start": 131.6,
+      "end": 133.2,
+      "english": "Come on now, follow my lead",
+      "persian": "بیا جلو، دنبال من بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 131.6,
+          "end": 131.905
+        },
+        {
+          "text": "on",
+          "start": 131.905,
+          "end": 132.057
+        },
+        {
+          "text": "now,",
+          "start": 132.057,
+          "end": 132.286
+        },
+        {
+          "text": "follow",
+          "start": 132.286,
+          "end": 132.743
+        },
+        {
+          "text": "my",
+          "start": 132.743,
+          "end": 132.895
+        },
+        {
+          "text": "lead",
+          "start": 132.895,
+          "end": 133.2
+        }
+      ]
+    },
+    {
+      "id": "line-52",
+      "start": 133.4,
+      "end": 137,
+      "english": "Come, come on now, follow my lead",
+      "persian": "بیا، الان بیا، دنبال من بیا",
+      "words": [
+        {
+          "text": "Come,",
+          "start": 133.4,
+          "end": 133.976
+        },
+        {
+          "text": "come",
+          "start": 133.976,
+          "end": 134.552
+        },
+        {
+          "text": "on",
+          "start": 134.552,
+          "end": 134.84
+        },
+        {
+          "text": "now,",
+          "start": 134.84,
+          "end": 135.272
+        },
+        {
+          "text": "follow",
+          "start": 135.272,
+          "end": 136.136
+        },
+        {
+          "text": "my",
+          "start": 136.136,
+          "end": 136.424
+        },
+        {
+          "text": "lead",
+          "start": 136.424,
+          "end": 137
+        }
+      ]
+    },
+    {
+      "id": "line-53",
+      "start": 137.2,
+      "end": 139.4,
+      "english": "I'm in love with the shape of you",
+      "persian": "من عاشق فرم بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 137.2,
+          "end": 137.376
+        },
+        {
+          "text": "in",
+          "start": 137.376,
+          "end": 137.552
+        },
+        {
+          "text": "love",
+          "start": 137.552,
+          "end": 137.904
+        },
+        {
+          "text": "with",
+          "start": 137.904,
+          "end": 138.256
+        },
+        {
+          "text": "the",
+          "start": 138.256,
+          "end": 138.52
+        },
+        {
+          "text": "shape",
+          "start": 138.52,
+          "end": 138.96
+        },
+        {
+          "text": "of",
+          "start": 138.96,
+          "end": 139.136
+        },
+        {
+          "text": "you",
+          "start": 139.136,
+          "end": 139.4
+        }
+      ]
+    },
+    {
+      "id": "line-54",
+      "start": 139.6,
+      "end": 141.8,
+      "english": "We push and pull like a magnet do",
+      "persian": "مثل آهنربا هم را جذب و دفع می‌کنیم",
+      "words": [
+        {
+          "text": "We",
+          "start": 139.6,
+          "end": 139.769
+        },
+        {
+          "text": "push",
+          "start": 139.769,
+          "end": 140.108
+        },
+        {
+          "text": "and",
+          "start": 140.108,
+          "end": 140.362
+        },
+        {
+          "text": "pull",
+          "start": 140.362,
+          "end": 140.7
+        },
+        {
+          "text": "like",
+          "start": 140.7,
+          "end": 141.038
+        },
+        {
+          "text": "a",
+          "start": 141.038,
+          "end": 141.123
+        },
+        {
+          "text": "magnet",
+          "start": 141.123,
+          "end": 141.631
+        },
+        {
+          "text": "do",
+          "start": 141.631,
+          "end": 141.8
+        }
+      ]
+    },
+    {
+      "id": "line-55",
+      "start": 142,
+      "end": 144.3,
+      "english": "Although my heart is falling too",
+      "persian": "هرچند قلبم هم دارد عاشق می‌شود",
+      "words": [
+        {
+          "text": "Although",
+          "start": 142,
+          "end": 142.681
+        },
+        {
+          "text": "my",
+          "start": 142.681,
+          "end": 142.852
+        },
+        {
+          "text": "heart",
+          "start": 142.852,
+          "end": 143.278
+        },
+        {
+          "text": "is",
+          "start": 143.278,
+          "end": 143.448
+        },
+        {
+          "text": "falling",
+          "start": 143.448,
+          "end": 144.044
+        },
+        {
+          "text": "too",
+          "start": 144.044,
+          "end": 144.3
+        }
+      ]
+    },
+    {
+      "id": "line-56",
+      "start": 144.5,
+      "end": 146.7,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 144.5,
+          "end": 144.72
+        },
+        {
+          "text": "in",
+          "start": 144.72,
+          "end": 144.94
+        },
+        {
+          "text": "love",
+          "start": 144.94,
+          "end": 145.38
+        },
+        {
+          "text": "with",
+          "start": 145.38,
+          "end": 145.82
+        },
+        {
+          "text": "your",
+          "start": 145.82,
+          "end": 146.26
+        },
+        {
+          "text": "body",
+          "start": 146.26,
+          "end": 146.7
+        }
+      ]
+    },
+    {
+      "id": "line-57",
+      "start": 146.9,
+      "end": 149.2,
+      "english": "And last night you were in my room",
+      "persian": "و دیشب تو در اتاق من بودی",
+      "words": [
+        {
+          "text": "And",
+          "start": 146.9,
+          "end": 147.156
+        },
+        {
+          "text": "last",
+          "start": 147.156,
+          "end": 147.496
+        },
+        {
+          "text": "night",
+          "start": 147.496,
+          "end": 147.922
+        },
+        {
+          "text": "you",
+          "start": 147.922,
+          "end": 148.178
+        },
+        {
+          "text": "were",
+          "start": 148.178,
+          "end": 148.519
+        },
+        {
+          "text": "in",
+          "start": 148.519,
+          "end": 148.689
+        },
+        {
+          "text": "my",
+          "start": 148.689,
+          "end": 148.859
+        },
+        {
+          "text": "room",
+          "start": 148.859,
+          "end": 149.2
+        }
+      ]
+    },
+    {
+      "id": "line-58",
+      "start": 149.4,
+      "end": 151.6,
+      "english": "And now my bedsheets smell like you",
+      "persian": "و الان ملحفه‌هایم بوی تو را می‌دهند",
+      "words": [
+        {
+          "text": "And",
+          "start": 149.4,
+          "end": 149.628
+        },
+        {
+          "text": "now",
+          "start": 149.628,
+          "end": 149.855
+        },
+        {
+          "text": "my",
+          "start": 149.855,
+          "end": 150.007
+        },
+        {
+          "text": "bedsheets",
+          "start": 150.007,
+          "end": 150.69
+        },
+        {
+          "text": "smell",
+          "start": 150.69,
+          "end": 151.069
+        },
+        {
+          "text": "like",
+          "start": 151.069,
+          "end": 151.372
+        },
+        {
+          "text": "you",
+          "start": 151.372,
+          "end": 151.6
+        }
+      ]
+    },
+    {
+      "id": "line-59",
+      "start": 151.8,
+      "end": 154.2,
+      "english": "Every day discovering something brand new",
+      "persian": "هر روز چیز کاملاً تازه‌ای کشف می‌کنم",
+      "words": [
+        {
+          "text": "Every",
+          "start": 151.8,
+          "end": 152.133
+        },
+        {
+          "text": "day",
+          "start": 152.133,
+          "end": 152.333
+        },
+        {
+          "text": "discovering",
+          "start": 152.333,
+          "end": 153.067
+        },
+        {
+          "text": "something",
+          "start": 153.067,
+          "end": 153.667
+        },
+        {
+          "text": "brand",
+          "start": 153.667,
+          "end": 154
+        },
+        {
+          "text": "new",
+          "start": 154,
+          "end": 154.2
+        }
+      ]
+    },
+    {
+      "id": "line-60",
+      "start": 154.4,
+      "end": 156.2,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 154.4,
+          "end": 154.58
+        },
+        {
+          "text": "in",
+          "start": 154.58,
+          "end": 154.76
+        },
+        {
+          "text": "love",
+          "start": 154.76,
+          "end": 155.12
+        },
+        {
+          "text": "with",
+          "start": 155.12,
+          "end": 155.48
+        },
+        {
+          "text": "your",
+          "start": 155.48,
+          "end": 155.84
+        },
+        {
+          "text": "body",
+          "start": 155.84,
+          "end": 156.2
+        }
+      ]
+    },
+    {
+      "id": "line-61",
+      "start": 156.4,
+      "end": 158.9,
+      "english": "Oh I oh I oh I oh I",
+      "persian": "اوه من، اوه من، اوه من، اوه من",
+      "words": [
+        {
+          "text": "Oh",
+          "start": 156.4,
+          "end": 156.817
+        },
+        {
+          "text": "I",
+          "start": 156.817,
+          "end": 157.025
+        },
+        {
+          "text": "oh",
+          "start": 157.025,
+          "end": 157.442
+        },
+        {
+          "text": "I",
+          "start": 157.442,
+          "end": 157.65
+        },
+        {
+          "text": "oh",
+          "start": 157.65,
+          "end": 158.067
+        },
+        {
+          "text": "I",
+          "start": 158.067,
+          "end": 158.275
+        },
+        {
+          "text": "oh",
+          "start": 158.275,
+          "end": 158.692
+        },
+        {
+          "text": "I",
+          "start": 158.692,
+          "end": 158.9
+        }
+      ]
+    },
+    {
+      "id": "line-62",
+      "start": 159.1,
+      "end": 160.9,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 159.1,
+          "end": 159.28
+        },
+        {
+          "text": "in",
+          "start": 159.28,
+          "end": 159.46
+        },
+        {
+          "text": "love",
+          "start": 159.46,
+          "end": 159.82
+        },
+        {
+          "text": "with",
+          "start": 159.82,
+          "end": 160.18
+        },
+        {
+          "text": "your",
+          "start": 160.18,
+          "end": 160.54
+        },
+        {
+          "text": "body",
+          "start": 160.54,
+          "end": 160.9
+        }
+      ]
+    },
+    {
+      "id": "line-63",
+      "start": 161.1,
+      "end": 164.2,
+      "english": "Oh I oh I oh I oh I",
+      "persian": "اوه من، اوه من، اوه من، اوه من",
+      "words": [
+        {
+          "text": "Oh",
+          "start": 161.1,
+          "end": 161.617
+        },
+        {
+          "text": "I",
+          "start": 161.617,
+          "end": 161.875
+        },
+        {
+          "text": "oh",
+          "start": 161.875,
+          "end": 162.392
+        },
+        {
+          "text": "I",
+          "start": 162.392,
+          "end": 162.65
+        },
+        {
+          "text": "oh",
+          "start": 162.65,
+          "end": 163.167
+        },
+        {
+          "text": "I",
+          "start": 163.167,
+          "end": 163.425
+        },
+        {
+          "text": "oh",
+          "start": 163.425,
+          "end": 163.942
+        },
+        {
+          "text": "I",
+          "start": 163.942,
+          "end": 164.2
+        }
+      ]
+    },
+    {
+      "id": "line-64",
+      "start": 164.4,
+      "end": 165.9,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 164.4,
+          "end": 164.55
+        },
+        {
+          "text": "in",
+          "start": 164.55,
+          "end": 164.7
+        },
+        {
+          "text": "love",
+          "start": 164.7,
+          "end": 165
+        },
+        {
+          "text": "with",
+          "start": 165,
+          "end": 165.3
+        },
+        {
+          "text": "your",
+          "start": 165.3,
+          "end": 165.6
+        },
+        {
+          "text": "body",
+          "start": 165.6,
+          "end": 165.9
+        }
+      ]
+    },
+    {
+      "id": "line-65",
+      "start": 166.1,
+      "end": 169.2,
+      "english": "Oh I oh I oh I oh I",
+      "persian": "اوه من، اوه من، اوه من، اوه من",
+      "words": [
+        {
+          "text": "Oh",
+          "start": 166.1,
+          "end": 166.617
+        },
+        {
+          "text": "I",
+          "start": 166.617,
+          "end": 166.875
+        },
+        {
+          "text": "oh",
+          "start": 166.875,
+          "end": 167.392
+        },
+        {
+          "text": "I",
+          "start": 167.392,
+          "end": 167.65
+        },
+        {
+          "text": "oh",
+          "start": 167.65,
+          "end": 168.167
+        },
+        {
+          "text": "I",
+          "start": 168.167,
+          "end": 168.425
+        },
+        {
+          "text": "oh",
+          "start": 168.425,
+          "end": 168.942
+        },
+        {
+          "text": "I",
+          "start": 168.942,
+          "end": 169.2
+        }
+      ]
+    },
+    {
+      "id": "line-66",
+      "start": 169.4,
+      "end": 171.5,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 169.4,
+          "end": 169.61
+        },
+        {
+          "text": "in",
+          "start": 169.61,
+          "end": 169.82
+        },
+        {
+          "text": "love",
+          "start": 169.82,
+          "end": 170.24
+        },
+        {
+          "text": "with",
+          "start": 170.24,
+          "end": 170.66
+        },
+        {
+          "text": "your",
+          "start": 170.66,
+          "end": 171.08
+        },
+        {
+          "text": "body",
+          "start": 171.08,
+          "end": 171.5
+        }
+      ]
+    },
+    {
+      "id": "line-67",
+      "start": 171.7,
+      "end": 174.2,
+      "english": "Every day discovering something brand new",
+      "persian": "هر روز چیز کاملاً تازه‌ای کشف می‌کنم",
+      "words": [
+        {
+          "text": "Every",
+          "start": 171.7,
+          "end": 172.047
+        },
+        {
+          "text": "day",
+          "start": 172.047,
+          "end": 172.256
+        },
+        {
+          "text": "discovering",
+          "start": 172.256,
+          "end": 173.019
+        },
+        {
+          "text": "something",
+          "start": 173.019,
+          "end": 173.644
+        },
+        {
+          "text": "brand",
+          "start": 173.644,
+          "end": 173.992
+        },
+        {
+          "text": "new",
+          "start": 173.992,
+          "end": 174.2
+        }
+      ]
+    },
+    {
+      "id": "line-68",
+      "start": 174.4,
+      "end": 176.3,
+      "english": "I'm in love with the shape of you",
+      "persian": "من عاشق فرم بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 174.4,
+          "end": 174.552
+        },
+        {
+          "text": "in",
+          "start": 174.552,
+          "end": 174.704
+        },
+        {
+          "text": "love",
+          "start": 174.704,
+          "end": 175.008
+        },
+        {
+          "text": "with",
+          "start": 175.008,
+          "end": 175.312
+        },
+        {
+          "text": "the",
+          "start": 175.312,
+          "end": 175.54
+        },
+        {
+          "text": "shape",
+          "start": 175.54,
+          "end": 175.92
+        },
+        {
+          "text": "of",
+          "start": 175.92,
+          "end": 176.072
+        },
+        {
+          "text": "you",
+          "start": 176.072,
+          "end": 176.3
+        }
+      ]
+    },
+    {
+      "id": "line-69",
+      "start": 176.5,
+      "end": 178.7,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 176.5,
+          "end": 176.94
+        },
+        {
+          "text": "on,",
+          "start": 176.94,
+          "end": 177.16
+        },
+        {
+          "text": "be",
+          "start": 177.16,
+          "end": 177.38
+        },
+        {
+          "text": "my",
+          "start": 177.38,
+          "end": 177.6
+        },
+        {
+          "text": "baby,",
+          "start": 177.6,
+          "end": 178.04
+        },
+        {
+          "text": "come",
+          "start": 178.04,
+          "end": 178.48
+        },
+        {
+          "text": "on",
+          "start": 178.48,
+          "end": 178.7
+        }
+      ]
+    },
+    {
+      "id": "line-70",
+      "start": 178.9,
+      "end": 181.2,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 178.9,
+          "end": 179.36
+        },
+        {
+          "text": "on,",
+          "start": 179.36,
+          "end": 179.59
+        },
+        {
+          "text": "be",
+          "start": 179.59,
+          "end": 179.82
+        },
+        {
+          "text": "my",
+          "start": 179.82,
+          "end": 180.05
+        },
+        {
+          "text": "baby,",
+          "start": 180.05,
+          "end": 180.51
+        },
+        {
+          "text": "come",
+          "start": 180.51,
+          "end": 180.97
+        },
+        {
+          "text": "on",
+          "start": 180.97,
+          "end": 181.2
+        }
+      ]
+    },
+    {
+      "id": "line-71",
+      "start": 181.4,
+      "end": 183.6,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 181.4,
+          "end": 181.84
+        },
+        {
+          "text": "on,",
+          "start": 181.84,
+          "end": 182.06
+        },
+        {
+          "text": "be",
+          "start": 182.06,
+          "end": 182.28
+        },
+        {
+          "text": "my",
+          "start": 182.28,
+          "end": 182.5
+        },
+        {
+          "text": "baby,",
+          "start": 182.5,
+          "end": 182.94
+        },
+        {
+          "text": "come",
+          "start": 182.94,
+          "end": 183.38
+        },
+        {
+          "text": "on",
+          "start": 183.38,
+          "end": 183.6
+        }
+      ]
+    },
+    {
+      "id": "line-72",
+      "start": 183.8,
+      "end": 186.2,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 183.8,
+          "end": 184.28
+        },
+        {
+          "text": "on,",
+          "start": 184.28,
+          "end": 184.52
+        },
+        {
+          "text": "be",
+          "start": 184.52,
+          "end": 184.76
+        },
+        {
+          "text": "my",
+          "start": 184.76,
+          "end": 185
+        },
+        {
+          "text": "baby,",
+          "start": 185,
+          "end": 185.48
+        },
+        {
+          "text": "come",
+          "start": 185.48,
+          "end": 185.96
+        },
+        {
+          "text": "on",
+          "start": 185.96,
+          "end": 186.2
+        }
+      ]
+    },
+    {
+      "id": "line-73",
+      "start": 186.4,
+      "end": 188.7,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 186.4,
+          "end": 186.86
+        },
+        {
+          "text": "on,",
+          "start": 186.86,
+          "end": 187.09
+        },
+        {
+          "text": "be",
+          "start": 187.09,
+          "end": 187.32
+        },
+        {
+          "text": "my",
+          "start": 187.32,
+          "end": 187.55
+        },
+        {
+          "text": "baby,",
+          "start": 187.55,
+          "end": 188.01
+        },
+        {
+          "text": "come",
+          "start": 188.01,
+          "end": 188.47
+        },
+        {
+          "text": "on",
+          "start": 188.47,
+          "end": 188.7
+        }
+      ]
+    },
+    {
+      "id": "line-74",
+      "start": 188.9,
+      "end": 191.2,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 188.9,
+          "end": 189.36
+        },
+        {
+          "text": "on,",
+          "start": 189.36,
+          "end": 189.59
+        },
+        {
+          "text": "be",
+          "start": 189.59,
+          "end": 189.82
+        },
+        {
+          "text": "my",
+          "start": 189.82,
+          "end": 190.05
+        },
+        {
+          "text": "baby,",
+          "start": 190.05,
+          "end": 190.51
+        },
+        {
+          "text": "come",
+          "start": 190.51,
+          "end": 190.97
+        },
+        {
+          "text": "on",
+          "start": 190.97,
+          "end": 191.2
+        }
+      ]
+    },
+    {
+      "id": "line-75",
+      "start": 191.4,
+      "end": 193.7,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 191.4,
+          "end": 191.86
+        },
+        {
+          "text": "on,",
+          "start": 191.86,
+          "end": 192.09
+        },
+        {
+          "text": "be",
+          "start": 192.09,
+          "end": 192.32
+        },
+        {
+          "text": "my",
+          "start": 192.32,
+          "end": 192.55
+        },
+        {
+          "text": "baby,",
+          "start": 192.55,
+          "end": 193.01
+        },
+        {
+          "text": "come",
+          "start": 193.01,
+          "end": 193.47
+        },
+        {
+          "text": "on",
+          "start": 193.47,
+          "end": 193.7
+        }
+      ]
+    },
+    {
+      "id": "line-76",
+      "start": 193.9,
+      "end": 197.1,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 193.9,
+          "end": 194.54
+        },
+        {
+          "text": "on,",
+          "start": 194.54,
+          "end": 194.86
+        },
+        {
+          "text": "be",
+          "start": 194.86,
+          "end": 195.18
+        },
+        {
+          "text": "my",
+          "start": 195.18,
+          "end": 195.5
+        },
+        {
+          "text": "baby,",
+          "start": 195.5,
+          "end": 196.14
+        },
+        {
+          "text": "come",
+          "start": 196.14,
+          "end": 196.78
+        },
+        {
+          "text": "on",
+          "start": 196.78,
+          "end": 197.1
+        }
+      ]
+    },
+    {
+      "id": "line-77",
+      "start": 197.3,
+      "end": 199.3,
+      "english": "I'm in love with the shape of you",
+      "persian": "من عاشق فرم بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 197.3,
+          "end": 197.46
+        },
+        {
+          "text": "in",
+          "start": 197.46,
+          "end": 197.62
+        },
+        {
+          "text": "love",
+          "start": 197.62,
+          "end": 197.94
+        },
+        {
+          "text": "with",
+          "start": 197.94,
+          "end": 198.26
+        },
+        {
+          "text": "the",
+          "start": 198.26,
+          "end": 198.5
+        },
+        {
+          "text": "shape",
+          "start": 198.5,
+          "end": 198.9
+        },
+        {
+          "text": "of",
+          "start": 198.9,
+          "end": 199.06
+        },
+        {
+          "text": "you",
+          "start": 199.06,
+          "end": 199.3
+        }
+      ]
+    },
+    {
+      "id": "line-78",
+      "start": 199.5,
+      "end": 201.7,
+      "english": "We push and pull like a magnet do",
+      "persian": "مثل آهنربا هم را جذب و دفع می‌کنیم",
+      "words": [
+        {
+          "text": "We",
+          "start": 199.5,
+          "end": 199.669
+        },
+        {
+          "text": "push",
+          "start": 199.669,
+          "end": 200.008
+        },
+        {
+          "text": "and",
+          "start": 200.008,
+          "end": 200.262
+        },
+        {
+          "text": "pull",
+          "start": 200.262,
+          "end": 200.6
+        },
+        {
+          "text": "like",
+          "start": 200.6,
+          "end": 200.938
+        },
+        {
+          "text": "a",
+          "start": 200.938,
+          "end": 201.023
+        },
+        {
+          "text": "magnet",
+          "start": 201.023,
+          "end": 201.531
+        },
+        {
+          "text": "do",
+          "start": 201.531,
+          "end": 201.7
+        }
+      ]
+    },
+    {
+      "id": "line-79",
+      "start": 201.9,
+      "end": 204.2,
+      "english": "Although my heart is falling too",
+      "persian": "هرچند قلبم هم دارد عاشق می‌شود",
+      "words": [
+        {
+          "text": "Although",
+          "start": 201.9,
+          "end": 202.581
+        },
+        {
+          "text": "my",
+          "start": 202.581,
+          "end": 202.752
+        },
+        {
+          "text": "heart",
+          "start": 202.752,
+          "end": 203.178
+        },
+        {
+          "text": "is",
+          "start": 203.178,
+          "end": 203.348
+        },
+        {
+          "text": "falling",
+          "start": 203.348,
+          "end": 203.944
+        },
+        {
+          "text": "too",
+          "start": 203.944,
+          "end": 204.2
+        }
+      ]
+    },
+    {
+      "id": "line-80",
+      "start": 204.4,
+      "end": 206.8,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 204.4,
+          "end": 204.64
+        },
+        {
+          "text": "in",
+          "start": 204.64,
+          "end": 204.88
+        },
+        {
+          "text": "love",
+          "start": 204.88,
+          "end": 205.36
+        },
+        {
+          "text": "with",
+          "start": 205.36,
+          "end": 205.84
+        },
+        {
+          "text": "your",
+          "start": 205.84,
+          "end": 206.32
+        },
+        {
+          "text": "body",
+          "start": 206.32,
+          "end": 206.8
+        }
+      ]
+    },
+    {
+      "id": "line-81",
+      "start": 207,
+      "end": 209.3,
+      "english": "Last night you were in my room",
+      "persian": "دیشب تو در اتاق من بودی",
+      "words": [
+        {
+          "text": "Last",
+          "start": 207,
+          "end": 207.383
+        },
+        {
+          "text": "night",
+          "start": 207.383,
+          "end": 207.863
+        },
+        {
+          "text": "you",
+          "start": 207.863,
+          "end": 208.15
+        },
+        {
+          "text": "were",
+          "start": 208.15,
+          "end": 208.533
+        },
+        {
+          "text": "in",
+          "start": 208.533,
+          "end": 208.725
+        },
+        {
+          "text": "my",
+          "start": 208.725,
+          "end": 208.917
+        },
+        {
+          "text": "room",
+          "start": 208.917,
+          "end": 209.3
+        }
+      ]
+    },
+    {
+      "id": "line-82",
+      "start": 209.5,
+      "end": 211.2,
+      "english": "And now my bedsheets smell like you",
+      "persian": "و الان ملحفه‌هایم بوی تو را می‌دهند",
+      "words": [
+        {
+          "text": "And",
+          "start": 209.5,
+          "end": 209.676
+        },
+        {
+          "text": "now",
+          "start": 209.676,
+          "end": 209.852
+        },
+        {
+          "text": "my",
+          "start": 209.852,
+          "end": 209.969
+        },
+        {
+          "text": "bedsheets",
+          "start": 209.969,
+          "end": 210.497
+        },
+        {
+          "text": "smell",
+          "start": 210.497,
+          "end": 210.79
+        },
+        {
+          "text": "like",
+          "start": 210.79,
+          "end": 211.024
+        },
+        {
+          "text": "you",
+          "start": 211.024,
+          "end": 211.2
+        }
+      ]
+    },
+    {
+      "id": "line-83",
+      "start": 211.4,
+      "end": 214.2,
+      "english": "Every day discovering something brand new",
+      "persian": "هر روز چیز کاملاً تازه‌ای کشف می‌کنم",
+      "words": [
+        {
+          "text": "Every",
+          "start": 211.4,
+          "end": 211.789
+        },
+        {
+          "text": "day",
+          "start": 211.789,
+          "end": 212.022
+        },
+        {
+          "text": "discovering",
+          "start": 212.022,
+          "end": 212.878
+        },
+        {
+          "text": "something",
+          "start": 212.878,
+          "end": 213.578
+        },
+        {
+          "text": "brand",
+          "start": 213.578,
+          "end": 213.967
+        },
+        {
+          "text": "new",
+          "start": 213.967,
+          "end": 214.2
+        }
+      ]
+    },
+    {
+      "id": "line-84",
+      "start": 214.4,
+      "end": 216.3,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 214.4,
+          "end": 214.59
+        },
+        {
+          "text": "in",
+          "start": 214.59,
+          "end": 214.78
+        },
+        {
+          "text": "love",
+          "start": 214.78,
+          "end": 215.16
+        },
+        {
+          "text": "with",
+          "start": 215.16,
+          "end": 215.54
+        },
+        {
+          "text": "your",
+          "start": 215.54,
+          "end": 215.92
+        },
+        {
+          "text": "body",
+          "start": 215.92,
+          "end": 216.3
+        }
+      ]
+    },
+    {
+      "id": "line-85",
+      "start": 216.5,
+      "end": 218.9,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 216.5,
+          "end": 216.98
+        },
+        {
+          "text": "on,",
+          "start": 216.98,
+          "end": 217.22
+        },
+        {
+          "text": "be",
+          "start": 217.22,
+          "end": 217.46
+        },
+        {
+          "text": "my",
+          "start": 217.46,
+          "end": 217.7
+        },
+        {
+          "text": "baby,",
+          "start": 217.7,
+          "end": 218.18
+        },
+        {
+          "text": "come",
+          "start": 218.18,
+          "end": 218.66
+        },
+        {
+          "text": "on",
+          "start": 218.66,
+          "end": 218.9
+        }
+      ]
+    },
+    {
+      "id": "line-86",
+      "start": 219.1,
+      "end": 220.1,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 219.1,
+          "end": 219.3
+        },
+        {
+          "text": "on,",
+          "start": 219.3,
+          "end": 219.4
+        },
+        {
+          "text": "be",
+          "start": 219.4,
+          "end": 219.5
+        },
+        {
+          "text": "my",
+          "start": 219.5,
+          "end": 219.6
+        },
+        {
+          "text": "baby,",
+          "start": 219.6,
+          "end": 219.8
+        },
+        {
+          "text": "come",
+          "start": 219.8,
+          "end": 220
+        },
+        {
+          "text": "on",
+          "start": 220,
+          "end": 220.1
+        }
+      ]
+    },
+    {
+      "id": "line-87",
+      "start": 219.7,
+      "end": 221.1,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 219.7,
+          "end": 219.84
+        },
+        {
+          "text": "in",
+          "start": 219.84,
+          "end": 219.98
+        },
+        {
+          "text": "love",
+          "start": 219.98,
+          "end": 220.26
+        },
+        {
+          "text": "with",
+          "start": 220.26,
+          "end": 220.54
+        },
+        {
+          "text": "your",
+          "start": 220.54,
+          "end": 220.82
+        },
+        {
+          "text": "body",
+          "start": 220.82,
+          "end": 221.1
+        }
+      ]
+    },
+    {
+      "id": "line-88",
+      "start": 221.3,
+      "end": 223.6,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 221.3,
+          "end": 221.76
+        },
+        {
+          "text": "on,",
+          "start": 221.76,
+          "end": 221.99
+        },
+        {
+          "text": "be",
+          "start": 221.99,
+          "end": 222.22
+        },
+        {
+          "text": "my",
+          "start": 222.22,
+          "end": 222.45
+        },
+        {
+          "text": "baby,",
+          "start": 222.45,
+          "end": 222.91
+        },
+        {
+          "text": "come",
+          "start": 222.91,
+          "end": 223.37
+        },
+        {
+          "text": "on",
+          "start": 223.37,
+          "end": 223.6
+        }
+      ]
+    },
+    {
+      "id": "line-89",
+      "start": 223.8,
+      "end": 224.8,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 223.8,
+          "end": 224
+        },
+        {
+          "text": "on,",
+          "start": 224,
+          "end": 224.1
+        },
+        {
+          "text": "be",
+          "start": 224.1,
+          "end": 224.2
+        },
+        {
+          "text": "my",
+          "start": 224.2,
+          "end": 224.3
+        },
+        {
+          "text": "baby,",
+          "start": 224.3,
+          "end": 224.5
+        },
+        {
+          "text": "come",
+          "start": 224.5,
+          "end": 224.7
+        },
+        {
+          "text": "on",
+          "start": 224.7,
+          "end": 224.8
+        }
+      ]
+    },
+    {
+      "id": "line-90",
+      "start": 224.7,
+      "end": 226.3,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 224.7,
+          "end": 224.86
+        },
+        {
+          "text": "in",
+          "start": 224.86,
+          "end": 225.02
+        },
+        {
+          "text": "love",
+          "start": 225.02,
+          "end": 225.34
+        },
+        {
+          "text": "with",
+          "start": 225.34,
+          "end": 225.66
+        },
+        {
+          "text": "your",
+          "start": 225.66,
+          "end": 225.98
+        },
+        {
+          "text": "body",
+          "start": 225.98,
+          "end": 226.3
+        }
+      ]
+    },
+    {
+      "id": "line-91",
+      "start": 226.5,
+      "end": 228.7,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 226.5,
+          "end": 226.94
+        },
+        {
+          "text": "on,",
+          "start": 226.94,
+          "end": 227.16
+        },
+        {
+          "text": "be",
+          "start": 227.16,
+          "end": 227.38
+        },
+        {
+          "text": "my",
+          "start": 227.38,
+          "end": 227.6
+        },
+        {
+          "text": "baby,",
+          "start": 227.6,
+          "end": 228.04
+        },
+        {
+          "text": "come",
+          "start": 228.04,
+          "end": 228.48
+        },
+        {
+          "text": "on",
+          "start": 228.48,
+          "end": 228.7
+        }
+      ]
+    },
+    {
+      "id": "line-92",
+      "start": 228.9,
+      "end": 229.9,
+      "english": "Come on, be my baby, come on",
+      "persian": "بیا، عزیز من باش، بیا",
+      "words": [
+        {
+          "text": "Come",
+          "start": 228.9,
+          "end": 229.1
+        },
+        {
+          "text": "on,",
+          "start": 229.1,
+          "end": 229.2
+        },
+        {
+          "text": "be",
+          "start": 229.2,
+          "end": 229.3
+        },
+        {
+          "text": "my",
+          "start": 229.3,
+          "end": 229.4
+        },
+        {
+          "text": "baby,",
+          "start": 229.4,
+          "end": 229.6
+        },
+        {
+          "text": "come",
+          "start": 229.6,
+          "end": 229.8
+        },
+        {
+          "text": "on",
+          "start": 229.8,
+          "end": 229.9
+        }
+      ]
+    },
+    {
+      "id": "line-93",
+      "start": 229.8,
+      "end": 231.2,
+      "english": "I'm in love with your body",
+      "persian": "من عاشق بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 229.8,
+          "end": 229.94
+        },
+        {
+          "text": "in",
+          "start": 229.94,
+          "end": 230.08
+        },
+        {
+          "text": "love",
+          "start": 230.08,
+          "end": 230.36
+        },
+        {
+          "text": "with",
+          "start": 230.36,
+          "end": 230.64
+        },
+        {
+          "text": "your",
+          "start": 230.64,
+          "end": 230.92
+        },
+        {
+          "text": "body",
+          "start": 230.92,
+          "end": 231.2
+        }
+      ]
+    },
+    {
+      "id": "line-94",
+      "start": 231.4,
+      "end": 234.3,
+      "english": "Every day discovering something brand new",
+      "persian": "هر روز چیز کاملاً تازه‌ای کشف می‌کنم",
+      "words": [
+        {
+          "text": "Every",
+          "start": 231.4,
+          "end": 231.803
+        },
+        {
+          "text": "day",
+          "start": 231.803,
+          "end": 232.044
+        },
+        {
+          "text": "discovering",
+          "start": 232.044,
+          "end": 232.931
+        },
+        {
+          "text": "something",
+          "start": 232.931,
+          "end": 233.656
+        },
+        {
+          "text": "brand",
+          "start": 233.656,
+          "end": 234.058
+        },
+        {
+          "text": "new",
+          "start": 234.058,
+          "end": 234.3
+        }
+      ]
+    },
+    {
+      "id": "line-95",
+      "start": 234.5,
+      "end": 239.5,
+      "english": "I'm in love with the shape of you",
+      "persian": "من عاشق فرم بدن تو هستم",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 234.5,
+          "end": 234.9
+        },
+        {
+          "text": "in",
+          "start": 234.9,
+          "end": 235.3
+        },
+        {
+          "text": "love",
+          "start": 235.3,
+          "end": 236.1
+        },
+        {
+          "text": "with",
+          "start": 236.1,
+          "end": 236.9
+        },
+        {
+          "text": "the",
+          "start": 236.9,
+          "end": 237.5
+        },
+        {
+          "text": "shape",
+          "start": 237.5,
+          "end": 238.5
+        },
+        {
+          "text": "of",
+          "start": 238.5,
+          "end": 238.9
+        },
+        {
+          "text": "you",
+          "start": 238.9,
+          "end": 239.5
+        }
+      ]
+    }
+  ]
+}

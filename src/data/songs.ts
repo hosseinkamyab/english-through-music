@@ -1,4 +1,5 @@
 import type { Song } from '../types/song';
+import shapeOfYouTimings from './shape-of-you-timings.json';
 
 export const CURATED_SONGS: Song[] = [
   {
@@ -200,11 +201,18 @@ export const CURATED_SONGS: Song[] = [
     title: 'Shape of You (Embed & Local Lyrics Test)',
     artist: 'Ed Sheeran',
     youtubeId: 'JGwWNGJdvx8',
+    arvanPlayerUrl:
+      'https://player.arvancloud.ir/index.html?config=https://englishwithmusic.arvanvod.ir/v3aNEx7kYO/LN95L45xMy/origin_config.json',
+    arvanConfigUrl:
+      'https://englishwithmusic.arvanvod.ir/v3aNEx7kYO/LN95L45xMy/origin_config.json',
+    arvanHlsUrl:
+      'https://englishwithmusic.arvanvod.ir/v3aNEx7kYO/LN95L45xMy/h_,240_400,360_800,480_1500,720_1619,1080_1619,k.mp4.list/master.m3u8',
+    defaultOffsetSeconds: 0,
     level: 'Intermediate',
     isPublicDomainOrAuthorized: false,
     licenseNote:
-      'Official YouTube video test slot. Copyrighted lyrics are not bundled in Git; paste your own local authorized lyrics JSON in the player to test sync privately.',
-    lines: [],
-    dictionary: {},
+      'Lyrics and word timings loaded from the local Shape of You timings file.',
+    lines: shapeOfYouTimings.lines,
+    dictionary: shapeOfYouTimings.dictionary,
   },
 ];
