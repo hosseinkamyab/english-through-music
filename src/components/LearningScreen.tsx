@@ -34,12 +34,18 @@ export function LearningScreen({ song, onBack }: LearningScreenProps) {
   const [rawTime, setRawTime] = useState(0);
   const [offsetSeconds, setOffsetSeconds] = useState<number>(() => {
     const saved = loadSyncOffsetForSong(song.id);
+    if (song.id === 'behet-ghol-midam' && (saved === -6 || saved === -12)) return 0;
     if (song.id === 'shape-of-you-test' && (saved === -6 || saved === -12)) return 0;
+    if (
+      song.id === 'the-fate-of-ophelia' &&
+      (saved === -7 || saved === -14)
+    ) return 0;
     return saved ?? song.defaultOffsetSeconds ?? 0;
   });
   const [isPlaying, setIsPlaying] = useState(false);
   const [playerController, setPlayerController] =
     useState<PlayerController | null>(null);
+  const pendingSeekRef = useRef<number | null>(null);
   const [isFullscreenMode, setIsFullscreenMode] = useState(false);
 
   // Fallback demo timer if YouTube is blocked/disabled during local testing
@@ -55,6 +61,18 @@ export function LearningScreen({ song, onBack }: LearningScreenProps) {
 
   const fullscreenStageRef = useRef<HTMLDivElement | null>(null);
 
+  const handlePlayerControllerReady = useCallback(
+    (controller: PlayerController | null) => {
+      setPlayerController(controller);
+      if (!controller || pendingSeekRef.current === null) return;
+
+      const pendingSeek = pendingSeekRef.current;
+      pendingSeekRef.current = null;
+      controller.seekTo(pendingSeek);
+    },
+    []
+  );
+
   const activeLines = localPayload?.lines ?? song.lines;
   const activeDictionary = useMemo(
     () => ({ ...song.dictionary, ...(localPayload?.dictionary ?? {}) }),
@@ -62,10 +80,10 @@ export function LearningScreen({ song, onBack }: LearningScreenProps) {
   );
 
   useEffect(() => {
+    pendingSeekRef.current = null;
     setRawTime(0);
     setIsPlaying(false);
     setPlayerSource(song.arvanConfigUrl ? 'arvan' : 'youtube');
-    setPlayerController(null);
     setDemoTimerMode(false);
     setDemoPlaying(false);
     const storedLyrics = loadLocalLyricsForSong(song.id);
@@ -74,11 +92,17 @@ export function LearningScreen({ song, onBack }: LearningScreenProps) {
     const resetOldShapeOffset =
       song.id === 'shape-of-you-test' &&
       (savedOffset === -6 || savedOffset === -12);
-    if (resetOldShapeOffset) {
+    const resetOldOpheliaOffset =
+      song.id === 'the-fate-of-ophelia' &&
+      (savedOffset === -7 || savedOffset === -14);
+    const resetOldBehetOffset =
+      song.id === 'behet-ghol-midam' &&
+      (savedOffset === -6 || savedOffset === -12);
+    if (resetOldShapeOffset || resetOldOpheliaOffset || resetOldBehetOffset) {
       saveSyncOffsetForSong(song.id, 0);
     }
     setOffsetSeconds(
-      (resetOldShapeOffset ? 0 : savedOffset) ??
+      (resetOldShapeOffset || resetOldOpheliaOffset || resetOldBehetOffset ? 0 : savedOffset) ??
         storedLyrics?.offsetSeconds ??
         song.defaultOffsetSeconds ??
         0
@@ -170,6 +194,7 @@ export function LearningScreen({ song, onBack }: LearningScreenProps) {
   }, [demoTimerMode, isPlaying, playerController]);
 
   const handlePlayerSourceChange = (source: 'youtube' | 'arvan') => {
+    pendingSeekRef.current = null;
     setRawTime(0);
     setIsPlaying(false);
     setPlayerController(null);
@@ -179,18 +204,19 @@ export function LearningScreen({ song, onBack }: LearningScreenProps) {
   const handleSeekToLyricTime = useCallback(
     (lyricSeconds: number) => {
       const targetVideoTime = Math.max(0, lyricSeconds - offsetSeconds);
+      setRawTime(targetVideoTime);
       if (demoTimerMode) {
-        setRawTime(targetVideoTime);
+        pendingSeekRef.current = null;
         return;
       }
       if (playerController) {
+        pendingSeekRef.current = null;
         playerController.seekTo(targetVideoTime);
-        if (isPlaying) {
-          playerController.play();
-        }
+      } else {
+        pendingSeekRef.current = targetVideoTime;
       }
     },
-    [demoTimerMode, isPlaying, offsetSeconds, playerController]
+    [demoTimerMode, offsetSeconds, playerController]
   );
 
   const handleLoadLocal = (payload: LocalLyricsPayload) => {
@@ -281,22 +307,25 @@ export function LearningScreen({ song, onBack }: LearningScreenProps) {
                     <ArvanPlayer
                       configUrl={song.arvanConfigUrl}
                       playerUrl={song.arvanPlayerUrl}
-                      hlsUrl={song.arvanHlsUrl}
                       isFullscreen={isFullscreenMode}
                       isPlaying={currentPlayingState}
                       onTogglePlay={handleTogglePlay}
                       onTimeUpdate={setRawTime}
                       onPlayingChange={setIsPlaying}
-                      onControllerReady={setPlayerController}
-                      onTryYouTube={() => handlePlayerSourceChange('youtube')}
+                      onControllerReady={handlePlayerControllerReady}
+                      onTryYouTube={
+                        song.youtubeId
+                          ? () => handlePlayerSourceChange('youtube')
+                          : undefined
+                      }
                     />
-                  ) : (
+                  ) : song.youtubeId ? (
                     <YouTubePlayer
                       youtubeId={song.youtubeId}
                       isFullscreen={isFullscreenMode}
                       onTimeUpdate={setRawTime}
                       onPlayingChange={setIsPlaying}
-                      onControllerReady={setPlayerController}
+                      onControllerReady={handlePlayerControllerReady}
                       hasLyrics={activeLines.length > 0}
                       onFallbackToDemoTimer={() => {
                         setDemoTimerMode(true);
@@ -304,6 +333,10 @@ export function LearningScreen({ song, onBack }: LearningScreenProps) {
                         setRawTime(activeLines[0]?.start ?? 0);
                       }}
                     />
+                  ) : (
+                    <div className="learning-video-frame flex items-center justify-center rounded-2xl bg-slate-950 p-6 text-center text-sm text-slate-300">
+                      No YouTube video is configured for this song.
+                    </div>
                   )
                 ) : (
                   <div className="rounded-2xl bg-slate-900 border border-amber-400/30 p-4 flex items-center justify-between gap-3">
@@ -338,6 +371,11 @@ export function LearningScreen({ song, onBack }: LearningScreenProps) {
                   <LyricsView
                     lines={activeLines}
                     dictionary={activeDictionary}
+                    primaryLyricsLabel={song.primaryLyricsLabel}
+                    translationLabel={song.translationLabel}
+                    translationDirection={song.translationDirection}
+                    pronounceWords={song.pronounceWords}
+                    lyricControlsLanguage={song.lyricControlsLanguage}
                     currentTime={effectiveTime}
                     showEnglish={showEnglish}
                     showPersian={showPersian}
@@ -414,6 +452,11 @@ export function LearningScreen({ song, onBack }: LearningScreenProps) {
               <LyricsView
                 lines={activeLines}
                 dictionary={activeDictionary}
+                primaryLyricsLabel={song.primaryLyricsLabel}
+                translationLabel={song.translationLabel}
+                translationDirection={song.translationDirection}
+                pronounceWords={song.pronounceWords}
+                lyricControlsLanguage={song.lyricControlsLanguage}
                 currentTime={effectiveTime}
                 showEnglish={showEnglish}
                 showPersian={showPersian}

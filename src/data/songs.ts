@@ -1,5 +1,7 @@
 import type { Song } from '../types/song';
 import shapeOfYouTimings from './shape-of-you-timings.json';
+import fateOfOpheliaTimings from './fate-of-ophelia-timings.json';
+import behetGholMidamTimings from './behet-ghol-midam-timings.json';
 
 export const CURATED_SONGS: Song[] = [
   {
@@ -214,5 +216,46 @@ export const CURATED_SONGS: Song[] = [
       'Lyrics and word timings loaded from the local Shape of You timings file.',
     lines: shapeOfYouTimings.lines,
     dictionary: shapeOfYouTimings.dictionary,
+  },
+  {
+    id: 'the-fate-of-ophelia',
+    title: 'The Fate of Ophelia',
+    artist: 'Taylor Swift',
+    arvanPlayerUrl:
+      'https://player.arvancloud.ir/index.html?config=https://englishwithmusic.arvanvod.ir/v3aNEx7kYO/YXO5805x1E/origin_config.json',
+    arvanConfigUrl:
+      'https://englishwithmusic.arvanvod.ir/v3aNEx7kYO/YXO5805x1E/origin_config.json',
+    arvanHlsUrl:
+      'https://englishwithmusic.arvanvod.ir/v3aNEx7kYO/YXO5805x1E/h_,240_400,360_800,480_1500,720_2500,1080_2952,k.mp4.list/master.m3u8',
+    level: 'Intermediate',
+    isPublicDomainOrAuthorized: false,
+    licenseNote:
+      'Lyrics and word timings are loaded from the local Ophelia timings file; video is streamed from ArvanCloud.',
+    defaultOffsetSeconds: 0,
+    lines: fateOfOpheliaTimings.lines,
+    dictionary: fateOfOpheliaTimings.dictionary,
+  },
+  {
+    id: 'behet-ghol-midam',
+    title: 'Behet Ghol Midam',
+    artist: 'Mohsen Yeganeh',
+    arvanPlayerUrl:
+      'https://player.arvancloud.ir/index.html?config=https://englishwithmusic.arvanvod.ir/v3aNEx7kYO/xOrLm5L08G/origin_config.json',
+    arvanConfigUrl:
+      'https://englishwithmusic.arvanvod.ir/v3aNEx7kYO/xOrLm5L08G/origin_config.json',
+    arvanHlsUrl:
+      'https://englishwithmusic.arvanvod.ir/v3aNEx7kYO/xOrLm5L08G/h_,240_400,360_800,480_1500,720_2500,1080_2856,k.mp4.list/master.m3u8',
+    defaultOffsetSeconds: 0,
+    primaryLyricsLabel: 'FA Latin',
+    translationLabel: 'EN',
+    translationDirection: 'ltr',
+    pronounceWords: false,
+    lyricControlsLanguage: 'en',
+    level: 'Intermediate',
+    isPublicDomainOrAuthorized: false,
+    licenseNote:
+      'Romanized Persian lyrics, English translations, and word timings are loaded from the local Behet Ghol Midam timings file; video is streamed from ArvanCloud.',
+    lines: behetGholMidamTimings.lines,
+    dictionary: behetGholMidamTimings.dictionary,
   },
 ];

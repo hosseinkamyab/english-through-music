@@ -1,0 +1,3007 @@
+{
+  "dictionary": {
+    "i": "من",
+    "heard": "شنیدم",
+    "you": "تو",
+    "calling": "صدا می‌زنی؛ صدا کردن",
+    "on": "روی؛ از طریق",
+    "the": "حرف تعریف؛ معمولاً در فارسی ترجمه نمی‌شود",
+    "megaphone": "بلندگو",
+    "wanna": "می‌خواهی (محاوره‌ای)",
+    "see": "دیدن",
+    "me": "من؛ مرا",
+    "all": "همه؛ کاملاً",
+    "alone": "تنها",
+    "as": "همان‌طور که",
+    "legend": "افسانه",
+    "has": "دارد",
+    "it": "آن",
+    "are": "هستی؛ هستند",
+    "quite": "واقعاً؛ بسیار",
+    "pyro": "آتش‌افروز",
+    "light": "روشن کردن",
+    "match": "کبریت",
+    "to": "به؛ برای",
+    "watch": "تماشا کردن",
+    "blow": "منفجر شدن؛ ترکیدن",
+    "and": "و",
+    "if": "اگر",
+    "you'd": "اگر تو ... / تو ... می‌کردی",
+    "never": "هرگز",
+    "come": "آمدن",
+    "for": "برای",
+    "might've": "شاید ... می‌شدم (might have)",
+    "drowned": "غرق‌شده؛ غرق شدن",
+    "in": "در",
+    "melancholy": "اندوه؛ افسردگی",
+    "swore": "سوگند خوردم",
+    "my": "مال من؛ ـم",
+    "loyalty": "وفاداری",
+    "myself": "خودم",
+    "right": "درست؛ بلافاصله",
+    "before": "پیش از؛ قبل از",
+    "lit": "روشن کردی",
+    "sky": "آسمان",
+    "up": "بالا؛ در اینجا برای تأکید",
+    "that": "آن",
+    "time": "زمان؛ مدت",
+    "sat": "نشستم؛ نشسته بودم",
+    "tower": "برج",
+    "were": "بودی؛ بودند",
+    "just": "فقط",
+    "honing": "پرورش دادن؛ صیقل دادن",
+    "your": "مال تو؛ ـت",
+    "powers": "قدرت‌ها",
+    "now": "حالا",
+    "can": "توانستن؛ می‌توانم",
+    "late": "دیر",
+    "one": "یک",
+    "night": "شب",
+    "dug": "کندی؛ بیرون آوردی",
+    "out": "بیرون",
+    "of": "از",
+    "grave": "گور؛ قبر",
+    "saved": "نجات دادی",
+    "heart": "قلب",
+    "from": "از",
+    "fate": "سرنوشت",
+    "ophelia": "اوفلیا (نام شخصیت)",
+    "keep": "نگه داشتن؛ حفظ کردن",
+    "hundred": "صد",
+    "land": "زمین؛ سرزمین",
+    "sea": "دریا",
+    "pledge": "عهد؛ سوگند",
+    "allegiance": "وفاداری",
+    "hands": "دست‌ها",
+    "team": "تیم",
+    "vibes": "حال‌وهوا؛ انرژی",
+    "don't": "نمی؛ نکن",
+    "care": "اهمیت دادن",
+    "where": "کجا",
+    "hell": "جهنم؛ در اینجا برای تأکید",
+    "been": "بوده‌ای؛ بوده",
+    "'cause": "چون (محاوره‌ای)",
+    "you're": "تو هستی",
+    "mine": "مال من",
+    "it's": "این است؛ قرار است",
+    "'bout": "درباره؛ قرار است (محاوره‌ای about)",
+    "be": "بودن",
+    "sleepless": "بی‌خواب",
+    "you've": "تو ... کرده‌ای؛ تو بوده‌ای",
+    "dreaming": "رؤیا دیدن",
+    "eldest": "بزرگ‌ترین؛ ارشد",
+    "daughter": "دختر",
+    "nobleman": "نجیب‌زاده",
+    "lived": "زندگی کرد",
+    "fantasy": "خیال؛ خیال‌پردازی",
+    "but": "اما",
+    "love": "عشق",
+    "was": "بود",
+    "a": "یک",
+    "cold": "سرد",
+    "bed": "تخت؛ بستر",
+    "full": "پر",
+    "scorpions": "عقرب‌ها",
+    "venom": "زهر",
+    "stole": "دزدید؛ ربود",
+    "her": "او؛ ـش",
+    "sanity": "عقل؛ سلامت روان",
+    "lingered": "ماندم؛ درنگ کردم",
+    "purgatory": "برزخ",
+    "wrap": "پیچیدن؛ حلقه زدن",
+    "around": "دور؛ اطراف",
+    "like": "مثل؛ مانند",
+    "chain": "زنجیر",
+    "crown": "تاج",
+    "vine": "پیچک",
+    "pulling": "کشیدن",
+    "into": "به درون",
+    "fire": "آتش",
+    "'tis": "این است (صورت کهن it is)",
+    "locked": "قفل‌شده",
+    "inside": "درون؛ داخل",
+    "memory": "خاطره؛ حافظه",
+    "only": "فقط؛ تنها",
+    "possess": "در اختیار داشتن",
+    "key": "کلید",
+    "no": "نه؛ هیچ",
+    "longer": "دیگر؛ طولانی‌تر",
+    "drowning": "غرق شدن",
+    "deceived": "فریب‌خورده",
+    "because": "چون؛ به‌خاطر اینکه",
+    "came": "آمدی"
+  },
+  "lines": [
+    {
+      "id": "line-1",
+      "start": 17.99,
+      "end": 20,
+      "english": "I heard you calling",
+      "persian": "صدایت را شنیدم که مرا صدا می‌زدی",
+      "words": [
+        {
+          "text": "I",
+          "start": 17.99,
+          "end": 18.116
+        },
+        {
+          "text": "heard",
+          "start": 18.116,
+          "end": 18.744
+        },
+        {
+          "text": "you",
+          "start": 18.744,
+          "end": 19.121
+        },
+        {
+          "text": "calling",
+          "start": 19.121,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "start": 20.2,
+      "end": 21.71,
+      "english": "On the megaphone",
+      "persian": "از طریق بلندگو",
+      "words": [
+        {
+          "text": "On",
+          "start": 20.2,
+          "end": 20.416
+        },
+        {
+          "text": "the",
+          "start": 20.416,
+          "end": 20.739
+        },
+        {
+          "text": "megaphone",
+          "start": 20.739,
+          "end": 21.71
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "start": 21.91,
+      "end": 27.42,
+      "english": "You wanna see me all alone",
+      "persian": "می‌خواهی مرا کاملاً تنها ببینی",
+      "words": [
+        {
+          "text": "You",
+          "start": 21.91,
+          "end": 22.697
+        },
+        {
+          "text": "wanna",
+          "start": 22.697,
+          "end": 24.009
+        },
+        {
+          "text": "see",
+          "start": 24.009,
+          "end": 24.796
+        },
+        {
+          "text": "me",
+          "start": 24.796,
+          "end": 25.321
+        },
+        {
+          "text": "all",
+          "start": 25.321,
+          "end": 26.108
+        },
+        {
+          "text": "alone",
+          "start": 26.108,
+          "end": 27.42
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "start": 27.62,
+      "end": 29.42,
+      "english": "As legend has it you",
+      "persian": "همان‌طور که افسانه می‌گوید، تو",
+      "words": [
+        {
+          "text": "As",
+          "start": 27.62,
+          "end": 27.845
+        },
+        {
+          "text": "legend",
+          "start": 27.845,
+          "end": 28.52
+        },
+        {
+          "text": "has",
+          "start": 28.52,
+          "end": 28.858
+        },
+        {
+          "text": "it",
+          "start": 28.858,
+          "end": 29.083
+        },
+        {
+          "text": "you",
+          "start": 29.083,
+          "end": 29.42
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "start": 29.62,
+      "end": 31.3,
+      "english": "Are quite the pyro",
+      "persian": "عجب آتش‌افروزی هستی",
+      "words": [
+        {
+          "text": "Are",
+          "start": 29.62,
+          "end": 29.956
+        },
+        {
+          "text": "quite",
+          "start": 29.956,
+          "end": 30.516
+        },
+        {
+          "text": "the",
+          "start": 30.516,
+          "end": 30.852
+        },
+        {
+          "text": "pyro",
+          "start": 30.852,
+          "end": 31.3
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "start": 31.5,
+      "end": 35.29,
+      "english": "You light the match to watch it blow",
+      "persian": "کبریت را روشن می‌کنی تا انفجارش را تماشا کنی",
+      "words": [
+        {
+          "text": "You",
+          "start": 31.5,
+          "end": 31.892
+        },
+        {
+          "text": "light",
+          "start": 31.892,
+          "end": 32.546
+        },
+        {
+          "text": "the",
+          "start": 32.546,
+          "end": 32.938
+        },
+        {
+          "text": "match",
+          "start": 32.938,
+          "end": 33.591
+        },
+        {
+          "text": "to",
+          "start": 33.591,
+          "end": 33.852
+        },
+        {
+          "text": "watch",
+          "start": 33.852,
+          "end": 34.506
+        },
+        {
+          "text": "it",
+          "start": 34.506,
+          "end": 34.767
+        },
+        {
+          "text": "blow",
+          "start": 34.767,
+          "end": 35.29
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "start": 35.49,
+      "end": 39.06,
+      "english": "And if you'd never come for me",
+      "persian": "و اگر هرگز به سراغم نمی‌آمدی",
+      "words": [
+        {
+          "text": "And",
+          "start": 35.49,
+          "end": 35.956
+        },
+        {
+          "text": "if",
+          "start": 35.956,
+          "end": 36.266
+        },
+        {
+          "text": "you'd",
+          "start": 36.266,
+          "end": 36.887
+        },
+        {
+          "text": "never",
+          "start": 36.887,
+          "end": 37.663
+        },
+        {
+          "text": "come",
+          "start": 37.663,
+          "end": 38.284
+        },
+        {
+          "text": "for",
+          "start": 38.284,
+          "end": 38.75
+        },
+        {
+          "text": "me",
+          "start": 38.75,
+          "end": 39.06
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "start": 39.26,
+      "end": 42.97,
+      "english": "I might've drowned in the melancholy",
+      "persian": "شاید در اندوه غرق می‌شدم",
+      "words": [
+        {
+          "text": "I",
+          "start": 39.26,
+          "end": 39.384
+        },
+        {
+          "text": "might've",
+          "start": 39.384,
+          "end": 40.249
+        },
+        {
+          "text": "drowned",
+          "start": 40.249,
+          "end": 41.115
+        },
+        {
+          "text": "in",
+          "start": 41.115,
+          "end": 41.362
+        },
+        {
+          "text": "the",
+          "start": 41.362,
+          "end": 41.733
+        },
+        {
+          "text": "melancholy",
+          "start": 41.733,
+          "end": 42.97
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "start": 43.17,
+      "end": 47.64,
+      "english": "I swore my loyalty to me, myself and I",
+      "persian": "به خودم، به خودِ خودم و فقط خودم وفاداری سوگند خوردم",
+      "words": [
+        {
+          "text": "I",
+          "start": 43.17,
+          "end": 43.324
+        },
+        {
+          "text": "swore",
+          "start": 43.324,
+          "end": 44.095
+        },
+        {
+          "text": "my",
+          "start": 44.095,
+          "end": 44.403
+        },
+        {
+          "text": "loyalty",
+          "start": 44.403,
+          "end": 45.482
+        },
+        {
+          "text": "to",
+          "start": 45.482,
+          "end": 45.79
+        },
+        {
+          "text": "me,",
+          "start": 45.79,
+          "end": 46.099
+        },
+        {
+          "text": "myself",
+          "start": 46.099,
+          "end": 47.023
+        },
+        {
+          "text": "and",
+          "start": 47.023,
+          "end": 47.486
+        },
+        {
+          "text": "I",
+          "start": 47.486,
+          "end": 47.64
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "start": 47.84,
+      "end": 53.41,
+      "english": "Right before you lit my sky up",
+      "persian": "درست پیش از آنکه آسمانم را روشن کنی",
+      "words": [
+        {
+          "text": "Right",
+          "start": 47.84,
+          "end": 49
+        },
+        {
+          "text": "before",
+          "start": 49,
+          "end": 50.393
+        },
+        {
+          "text": "you",
+          "start": 50.393,
+          "end": 51.089
+        },
+        {
+          "text": "lit",
+          "start": 51.089,
+          "end": 51.785
+        },
+        {
+          "text": "my",
+          "start": 51.785,
+          "end": 52.25
+        },
+        {
+          "text": "sky",
+          "start": 52.25,
+          "end": 52.946
+        },
+        {
+          "text": "up",
+          "start": 52.946,
+          "end": 53.41
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "start": 53.61,
+      "end": 54.67,
+      "english": "All that time",
+      "persian": "تمام آن مدت",
+      "words": [
+        {
+          "text": "All",
+          "start": 53.61,
+          "end": 53.899
+        },
+        {
+          "text": "that",
+          "start": 53.899,
+          "end": 54.285
+        },
+        {
+          "text": "time",
+          "start": 54.285,
+          "end": 54.67
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "start": 54.87,
+      "end": 56.51,
+      "english": "I sat alone in my tower",
+      "persian": "در برج خود تنها نشسته بودم",
+      "words": [
+        {
+          "text": "I",
+          "start": 54.87,
+          "end": 54.961
+        },
+        {
+          "text": "sat",
+          "start": 54.961,
+          "end": 55.234
+        },
+        {
+          "text": "alone",
+          "start": 55.234,
+          "end": 55.69
+        },
+        {
+          "text": "in",
+          "start": 55.69,
+          "end": 55.872
+        },
+        {
+          "text": "my",
+          "start": 55.872,
+          "end": 56.054
+        },
+        {
+          "text": "tower",
+          "start": 56.054,
+          "end": 56.51
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "start": 56.71,
+      "end": 58.42,
+      "english": "You were just honing your powers",
+      "persian": "تو داشتی قدرت‌هایت را پرورش می‌دادی",
+      "words": [
+        {
+          "text": "You",
+          "start": 56.71,
+          "end": 56.9
+        },
+        {
+          "text": "were",
+          "start": 56.9,
+          "end": 57.153
+        },
+        {
+          "text": "just",
+          "start": 57.153,
+          "end": 57.407
+        },
+        {
+          "text": "honing",
+          "start": 57.407,
+          "end": 57.787
+        },
+        {
+          "text": "your",
+          "start": 57.787,
+          "end": 58.04
+        },
+        {
+          "text": "powers",
+          "start": 58.04,
+          "end": 58.42
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "start": 58.62,
+      "end": 63.04,
+      "english": "Now I can see it all (see it all)",
+      "persian": "حالا همه‌چیز را می‌بینم (همه‌اش را می‌بینم)",
+      "words": [
+        {
+          "text": "Now",
+          "start": 58.62,
+          "end": 59.197
+        },
+        {
+          "text": "I",
+          "start": 59.197,
+          "end": 59.389
+        },
+        {
+          "text": "can",
+          "start": 59.389,
+          "end": 59.965
+        },
+        {
+          "text": "see",
+          "start": 59.965,
+          "end": 60.542
+        },
+        {
+          "text": "it",
+          "start": 60.542,
+          "end": 60.926
+        },
+        {
+          "text": "all",
+          "start": 60.926,
+          "end": 61.503
+        },
+        {
+          "text": "(see",
+          "start": 61.503,
+          "end": 62.079
+        },
+        {
+          "text": "it",
+          "start": 62.079,
+          "end": 62.463
+        },
+        {
+          "text": "all)",
+          "start": 62.463,
+          "end": 63.04
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "start": 63.24,
+      "end": 64.34,
+      "english": "Late one night",
+      "persian": "یک شبِ دیرهنگام",
+      "words": [
+        {
+          "text": "Late",
+          "start": 63.24,
+          "end": 63.607
+        },
+        {
+          "text": "one",
+          "start": 63.607,
+          "end": 63.882
+        },
+        {
+          "text": "night",
+          "start": 63.882,
+          "end": 64.34
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "start": 64.54,
+      "end": 66.41,
+      "english": "You dug me out of my grave and",
+      "persian": "مرا از گورم بیرون آوردی و",
+      "words": [
+        {
+          "text": "You",
+          "start": 64.54,
+          "end": 64.784
+        },
+        {
+          "text": "dug",
+          "start": 64.784,
+          "end": 65.028
+        },
+        {
+          "text": "me",
+          "start": 65.028,
+          "end": 65.19
+        },
+        {
+          "text": "out",
+          "start": 65.19,
+          "end": 65.434
+        },
+        {
+          "text": "of",
+          "start": 65.434,
+          "end": 65.597
+        },
+        {
+          "text": "my",
+          "start": 65.597,
+          "end": 65.76
+        },
+        {
+          "text": "grave",
+          "start": 65.76,
+          "end": 66.166
+        },
+        {
+          "text": "and",
+          "start": 66.166,
+          "end": 66.41
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "start": 66.61,
+      "end": 68.45,
+      "english": "Saved my heart from the fate of",
+      "persian": "قلبم را از سرنوشتِ",
+      "words": [
+        {
+          "text": "Saved",
+          "start": 66.61,
+          "end": 66.978
+        },
+        {
+          "text": "my",
+          "start": 66.978,
+          "end": 67.125
+        },
+        {
+          "text": "heart",
+          "start": 67.125,
+          "end": 67.493
+        },
+        {
+          "text": "from",
+          "start": 67.493,
+          "end": 67.788
+        },
+        {
+          "text": "the",
+          "start": 67.788,
+          "end": 68.008
+        },
+        {
+          "text": "fate",
+          "start": 68.008,
+          "end": 68.303
+        },
+        {
+          "text": "of",
+          "start": 68.303,
+          "end": 68.45
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "start": 68.65,
+      "end": 72.08,
+      "english": "Ophelia",
+      "persian": "اوفلیا نجات دادی",
+      "words": [
+        {
+          "text": "Ophelia",
+          "start": 68.65,
+          "end": 72.08
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "start": 72.28,
+      "end": 73.33,
+      "english": "Keep it one hundred",
+      "persian": "کاملاً روراست باش",
+      "words": [
+        {
+          "text": "Keep",
+          "start": 72.28,
+          "end": 72.543
+        },
+        {
+          "text": "it",
+          "start": 72.543,
+          "end": 72.674
+        },
+        {
+          "text": "one",
+          "start": 72.674,
+          "end": 72.871
+        },
+        {
+          "text": "hundred",
+          "start": 72.871,
+          "end": 73.33
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "start": 73.53,
+      "end": 76.16,
+      "english": "On the land, the sea, the sky",
+      "persian": "روی زمین، دریا و آسمان",
+      "words": [
+        {
+          "text": "On",
+          "start": 73.53,
+          "end": 73.78
+        },
+        {
+          "text": "the",
+          "start": 73.78,
+          "end": 74.156
+        },
+        {
+          "text": "land,",
+          "start": 74.156,
+          "end": 74.657
+        },
+        {
+          "text": "the",
+          "start": 74.657,
+          "end": 75.033
+        },
+        {
+          "text": "sea,",
+          "start": 75.033,
+          "end": 75.409
+        },
+        {
+          "text": "the",
+          "start": 75.409,
+          "end": 75.784
+        },
+        {
+          "text": "sky",
+          "start": 75.784,
+          "end": 76.16
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "start": 76.36,
+      "end": 78.25,
+      "english": "Pledge allegiance to your hands",
+      "persian": "به دستانت سوگند وفاداری می‌خورم",
+      "words": [
+        {
+          "text": "Pledge",
+          "start": 76.36,
+          "end": 76.78
+        },
+        {
+          "text": "allegiance",
+          "start": 76.78,
+          "end": 77.48
+        },
+        {
+          "text": "to",
+          "start": 77.48,
+          "end": 77.62
+        },
+        {
+          "text": "your",
+          "start": 77.62,
+          "end": 77.9
+        },
+        {
+          "text": "hands",
+          "start": 77.9,
+          "end": 78.25
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "start": 78.45,
+      "end": 80.09,
+      "english": "Your team, your vibes",
+      "persian": "تیمت، حال‌وهوایت",
+      "words": [
+        {
+          "text": "Your",
+          "start": 78.45,
+          "end": 78.836
+        },
+        {
+          "text": "team,",
+          "start": 78.836,
+          "end": 79.222
+        },
+        {
+          "text": "your",
+          "start": 79.222,
+          "end": 79.608
+        },
+        {
+          "text": "vibes",
+          "start": 79.608,
+          "end": 80.09
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "start": 80.29,
+      "end": 82.12,
+      "english": "Don't care where the hell you been",
+      "persian": "مهم نیست لعنتی کجا بوده‌ای",
+      "words": [
+        {
+          "text": "Don't",
+          "start": 80.29,
+          "end": 80.561
+        },
+        {
+          "text": "care",
+          "start": 80.561,
+          "end": 80.832
+        },
+        {
+          "text": "where",
+          "start": 80.832,
+          "end": 81.171
+        },
+        {
+          "text": "the",
+          "start": 81.171,
+          "end": 81.374
+        },
+        {
+          "text": "hell",
+          "start": 81.374,
+          "end": 81.646
+        },
+        {
+          "text": "you",
+          "start": 81.646,
+          "end": 81.849
+        },
+        {
+          "text": "been",
+          "start": 81.849,
+          "end": 82.12
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "start": 82.32,
+      "end": 83.66,
+      "english": "'Cause now you're mine",
+      "persian": "چون حالا مال منی",
+      "words": [
+        {
+          "text": "'Cause",
+          "start": 82.32,
+          "end": 82.714
+        },
+        {
+          "text": "now",
+          "start": 82.714,
+          "end": 82.951
+        },
+        {
+          "text": "you're",
+          "start": 82.951,
+          "end": 83.345
+        },
+        {
+          "text": "mine",
+          "start": 83.345,
+          "end": 83.66
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "start": 83.86,
+      "end": 85.87,
+      "english": "It's 'bout to be the sleepless night",
+      "persian": "قرار است همان شبِ بی‌خوابی باشد",
+      "words": [
+        {
+          "text": "It's",
+          "start": 83.86,
+          "end": 84.075
+        },
+        {
+          "text": "'bout",
+          "start": 84.075,
+          "end": 84.362
+        },
+        {
+          "text": "to",
+          "start": 84.362,
+          "end": 84.506
+        },
+        {
+          "text": "be",
+          "start": 84.506,
+          "end": 84.65
+        },
+        {
+          "text": "the",
+          "start": 84.65,
+          "end": 84.865
+        },
+        {
+          "text": "sleepless",
+          "start": 84.865,
+          "end": 85.511
+        },
+        {
+          "text": "night",
+          "start": 85.511,
+          "end": 85.87
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "start": 86.07,
+      "end": 88.95,
+      "english": "You've been dreaming of",
+      "persian": "که رؤیایش را می‌دیدی",
+      "words": [
+        {
+          "text": "You've",
+          "start": 86.07,
+          "end": 86.828
+        },
+        {
+          "text": "been",
+          "start": 86.828,
+          "end": 87.434
+        },
+        {
+          "text": "dreaming",
+          "start": 87.434,
+          "end": 88.647
+        },
+        {
+          "text": "of",
+          "start": 88.647,
+          "end": 88.95
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "start": 89.15,
+      "end": 93.26,
+      "english": "The fate of Ophelia",
+      "persian": "سرنوشت اوفلیا",
+      "words": [
+        {
+          "text": "The",
+          "start": 89.15,
+          "end": 89.921
+        },
+        {
+          "text": "fate",
+          "start": 89.921,
+          "end": 90.948
+        },
+        {
+          "text": "of",
+          "start": 90.948,
+          "end": 91.462
+        },
+        {
+          "text": "Ophelia",
+          "start": 91.462,
+          "end": 93.26
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "start": 93.46,
+      "end": 97,
+      "english": "The eldest daughter of a nobleman",
+      "persian": "دختر ارشدِ مردی نجیب‌زاده",
+      "words": [
+        {
+          "text": "The",
+          "start": 93.46,
+          "end": 93.839
+        },
+        {
+          "text": "eldest",
+          "start": 93.839,
+          "end": 94.598
+        },
+        {
+          "text": "daughter",
+          "start": 94.598,
+          "end": 95.609
+        },
+        {
+          "text": "of",
+          "start": 95.609,
+          "end": 95.862
+        },
+        {
+          "text": "a",
+          "start": 95.862,
+          "end": 95.989
+        },
+        {
+          "text": "nobleman",
+          "start": 95.989,
+          "end": 97
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "start": 97.2,
+      "end": 102.17,
+      "english": "Ophelia lived in fantasy",
+      "persian": "اوفلیا در خیال زندگی می‌کرد",
+      "words": [
+        {
+          "text": "Ophelia",
+          "start": 97.2,
+          "end": 98.857
+        },
+        {
+          "text": "lived",
+          "start": 98.857,
+          "end": 100.04
+        },
+        {
+          "text": "in",
+          "start": 100.04,
+          "end": 100.513
+        },
+        {
+          "text": "fantasy",
+          "start": 100.513,
+          "end": 102.17
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "start": 102.37,
+      "end": 106.63,
+      "english": "But love was a cold bed full of scorpions",
+      "persian": "اما عشق بستری سرد و پر از عقرب بود",
+      "words": [
+        {
+          "text": "But",
+          "start": 102.37,
+          "end": 102.757
+        },
+        {
+          "text": "love",
+          "start": 102.757,
+          "end": 103.274
+        },
+        {
+          "text": "was",
+          "start": 103.274,
+          "end": 103.661
+        },
+        {
+          "text": "a",
+          "start": 103.661,
+          "end": 103.79
+        },
+        {
+          "text": "cold",
+          "start": 103.79,
+          "end": 104.306
+        },
+        {
+          "text": "bed",
+          "start": 104.306,
+          "end": 104.694
+        },
+        {
+          "text": "full",
+          "start": 104.694,
+          "end": 105.21
+        },
+        {
+          "text": "of",
+          "start": 105.21,
+          "end": 105.468
+        },
+        {
+          "text": "scorpions",
+          "start": 105.468,
+          "end": 106.63
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "start": 106.83,
+      "end": 110.7,
+      "english": "The venom stole her sanity",
+      "persian": "زهر عقلش را ربود",
+      "words": [
+        {
+          "text": "The",
+          "start": 106.83,
+          "end": 107.358
+        },
+        {
+          "text": "venom",
+          "start": 107.358,
+          "end": 108.237
+        },
+        {
+          "text": "stole",
+          "start": 108.237,
+          "end": 109.117
+        },
+        {
+          "text": "her",
+          "start": 109.117,
+          "end": 109.645
+        },
+        {
+          "text": "sanity",
+          "start": 109.645,
+          "end": 110.7
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "start": 110.9,
+      "end": 114.57,
+      "english": "And if you'd never come for me",
+      "persian": "و اگر هرگز به سراغم نمی‌آمدی",
+      "words": [
+        {
+          "text": "And",
+          "start": 110.9,
+          "end": 111.379
+        },
+        {
+          "text": "if",
+          "start": 111.379,
+          "end": 111.698
+        },
+        {
+          "text": "you'd",
+          "start": 111.698,
+          "end": 112.336
+        },
+        {
+          "text": "never",
+          "start": 112.336,
+          "end": 113.134
+        },
+        {
+          "text": "come",
+          "start": 113.134,
+          "end": 113.772
+        },
+        {
+          "text": "for",
+          "start": 113.772,
+          "end": 114.251
+        },
+        {
+          "text": "me",
+          "start": 114.251,
+          "end": 114.57
+        }
+      ]
+    },
+    {
+      "id": "line-33",
+      "start": 114.77,
+      "end": 118.35,
+      "english": "I might've lingered in purgatory",
+      "persian": "شاید در برزخ سرگردان می‌ماندم",
+      "words": [
+        {
+          "text": "I",
+          "start": 114.77,
+          "end": 114.903
+        },
+        {
+          "text": "might've",
+          "start": 114.903,
+          "end": 115.831
+        },
+        {
+          "text": "lingered",
+          "start": 115.831,
+          "end": 116.891
+        },
+        {
+          "text": "in",
+          "start": 116.891,
+          "end": 117.157
+        },
+        {
+          "text": "purgatory",
+          "start": 117.157,
+          "end": 118.35
+        }
+      ]
+    },
+    {
+      "id": "line-34",
+      "start": 118.55,
+      "end": 123.12,
+      "english": "You wrap around me like a chain, a crown, a vine",
+      "persian": "مثل زنجیر، تاج و پیچک دورم می‌پیچی",
+      "words": [
+        {
+          "text": "You",
+          "start": 118.55,
+          "end": 118.931
+        },
+        {
+          "text": "wrap",
+          "start": 118.931,
+          "end": 119.439
+        },
+        {
+          "text": "around",
+          "start": 119.439,
+          "end": 120.2
+        },
+        {
+          "text": "me",
+          "start": 120.2,
+          "end": 120.454
+        },
+        {
+          "text": "like",
+          "start": 120.454,
+          "end": 120.962
+        },
+        {
+          "text": "a",
+          "start": 120.962,
+          "end": 121.089
+        },
+        {
+          "text": "chain,",
+          "start": 121.089,
+          "end": 121.724
+        },
+        {
+          "text": "a",
+          "start": 121.724,
+          "end": 121.851
+        },
+        {
+          "text": "crown,",
+          "start": 121.851,
+          "end": 122.485
+        },
+        {
+          "text": "a",
+          "start": 122.485,
+          "end": 122.612
+        },
+        {
+          "text": "vine",
+          "start": 122.612,
+          "end": 123.12
+        }
+      ]
+    },
+    {
+      "id": "line-35",
+      "start": 123.32,
+      "end": 128.7,
+      "english": "Pulling me into the fire",
+      "persian": "و مرا به درون آتش می‌کشی",
+      "words": [
+        {
+          "text": "Pulling",
+          "start": 123.32,
+          "end": 125.203
+        },
+        {
+          "text": "me",
+          "start": 125.203,
+          "end": 125.741
+        },
+        {
+          "text": "into",
+          "start": 125.741,
+          "end": 126.817
+        },
+        {
+          "text": "the",
+          "start": 126.817,
+          "end": 127.624
+        },
+        {
+          "text": "fire",
+          "start": 127.624,
+          "end": 128.7
+        }
+      ]
+    },
+    {
+      "id": "line-36",
+      "start": 128.9,
+      "end": 130.15,
+      "english": "All that time",
+      "persian": "تمام آن مدت",
+      "words": [
+        {
+          "text": "All",
+          "start": 128.9,
+          "end": 129.241
+        },
+        {
+          "text": "that",
+          "start": 129.241,
+          "end": 129.695
+        },
+        {
+          "text": "time",
+          "start": 129.695,
+          "end": 130.15
+        }
+      ]
+    },
+    {
+      "id": "line-37",
+      "start": 130.35,
+      "end": 132.01,
+      "english": "I sat alone in my tower",
+      "persian": "در برج خود تنها نشسته بودم",
+      "words": [
+        {
+          "text": "I",
+          "start": 130.35,
+          "end": 130.442
+        },
+        {
+          "text": "sat",
+          "start": 130.442,
+          "end": 130.719
+        },
+        {
+          "text": "alone",
+          "start": 130.719,
+          "end": 131.18
+        },
+        {
+          "text": "in",
+          "start": 131.18,
+          "end": 131.364
+        },
+        {
+          "text": "my",
+          "start": 131.364,
+          "end": 131.549
+        },
+        {
+          "text": "tower",
+          "start": 131.549,
+          "end": 132.01
+        }
+      ]
+    },
+    {
+      "id": "line-38",
+      "start": 132.21,
+      "end": 134.17,
+      "english": "You were just honing your powers",
+      "persian": "تو داشتی قدرت‌هایت را پرورش می‌دادی",
+      "words": [
+        {
+          "text": "You",
+          "start": 132.21,
+          "end": 132.428
+        },
+        {
+          "text": "were",
+          "start": 132.428,
+          "end": 132.718
+        },
+        {
+          "text": "just",
+          "start": 132.718,
+          "end": 133.009
+        },
+        {
+          "text": "honing",
+          "start": 133.009,
+          "end": 133.444
+        },
+        {
+          "text": "your",
+          "start": 133.444,
+          "end": 133.734
+        },
+        {
+          "text": "powers",
+          "start": 133.734,
+          "end": 134.17
+        }
+      ]
+    },
+    {
+      "id": "line-39",
+      "start": 134.37,
+      "end": 138.51,
+      "english": "Now I can see it all (see it all)",
+      "persian": "حالا همه‌چیز را می‌بینم (همه‌اش را می‌بینم)",
+      "words": [
+        {
+          "text": "Now",
+          "start": 134.37,
+          "end": 134.91
+        },
+        {
+          "text": "I",
+          "start": 134.91,
+          "end": 135.09
+        },
+        {
+          "text": "can",
+          "start": 135.09,
+          "end": 135.63
+        },
+        {
+          "text": "see",
+          "start": 135.63,
+          "end": 136.17
+        },
+        {
+          "text": "it",
+          "start": 136.17,
+          "end": 136.53
+        },
+        {
+          "text": "all",
+          "start": 136.53,
+          "end": 137.07
+        },
+        {
+          "text": "(see",
+          "start": 137.07,
+          "end": 137.61
+        },
+        {
+          "text": "it",
+          "start": 137.61,
+          "end": 137.97
+        },
+        {
+          "text": "all)",
+          "start": 137.97,
+          "end": 138.51
+        }
+      ]
+    },
+    {
+      "id": "line-40",
+      "start": 138.71,
+      "end": 139.86,
+      "english": "Late one night",
+      "persian": "یک شبِ دیرهنگام",
+      "words": [
+        {
+          "text": "Late",
+          "start": 138.71,
+          "end": 139.093
+        },
+        {
+          "text": "one",
+          "start": 139.093,
+          "end": 139.381
+        },
+        {
+          "text": "night",
+          "start": 139.381,
+          "end": 139.86
+        }
+      ]
+    },
+    {
+      "id": "line-41",
+      "start": 140.06,
+      "end": 141.99,
+      "english": "You dug me out of my grave and",
+      "persian": "مرا از گورم بیرون آوردی و",
+      "words": [
+        {
+          "text": "You",
+          "start": 140.06,
+          "end": 140.312
+        },
+        {
+          "text": "dug",
+          "start": 140.312,
+          "end": 140.563
+        },
+        {
+          "text": "me",
+          "start": 140.563,
+          "end": 140.731
+        },
+        {
+          "text": "out",
+          "start": 140.731,
+          "end": 140.983
+        },
+        {
+          "text": "of",
+          "start": 140.983,
+          "end": 141.151
+        },
+        {
+          "text": "my",
+          "start": 141.151,
+          "end": 141.319
+        },
+        {
+          "text": "grave",
+          "start": 141.319,
+          "end": 141.738
+        },
+        {
+          "text": "and",
+          "start": 141.738,
+          "end": 141.99
+        }
+      ]
+    },
+    {
+      "id": "line-42",
+      "start": 142.19,
+      "end": 143.89,
+      "english": "Saved my heart from the fate of",
+      "persian": "قلبم را از سرنوشتِ",
+      "words": [
+        {
+          "text": "Saved",
+          "start": 142.19,
+          "end": 142.53
+        },
+        {
+          "text": "my",
+          "start": 142.53,
+          "end": 142.666
+        },
+        {
+          "text": "heart",
+          "start": 142.666,
+          "end": 143.006
+        },
+        {
+          "text": "from",
+          "start": 143.006,
+          "end": 143.278
+        },
+        {
+          "text": "the",
+          "start": 143.278,
+          "end": 143.482
+        },
+        {
+          "text": "fate",
+          "start": 143.482,
+          "end": 143.754
+        },
+        {
+          "text": "of",
+          "start": 143.754,
+          "end": 143.89
+        }
+      ]
+    },
+    {
+      "id": "line-43",
+      "start": 144.09,
+      "end": 147.47,
+      "english": "Ophelia",
+      "persian": "اوفلیا نجات دادی",
+      "words": [
+        {
+          "text": "Ophelia",
+          "start": 144.09,
+          "end": 147.47
+        }
+      ]
+    },
+    {
+      "id": "line-44",
+      "start": 147.67,
+      "end": 148.6,
+      "english": "Keep it one hundred",
+      "persian": "کاملاً روراست باش",
+      "words": [
+        {
+          "text": "Keep",
+          "start": 147.67,
+          "end": 147.902
+        },
+        {
+          "text": "it",
+          "start": 147.902,
+          "end": 148.019
+        },
+        {
+          "text": "one",
+          "start": 148.019,
+          "end": 148.193
+        },
+        {
+          "text": "hundred",
+          "start": 148.193,
+          "end": 148.6
+        }
+      ]
+    },
+    {
+      "id": "line-45",
+      "start": 148.8,
+      "end": 151.74,
+      "english": "On the land, the sea, the sky",
+      "persian": "روی زمین، دریا و آسمان",
+      "words": [
+        {
+          "text": "On",
+          "start": 148.8,
+          "end": 149.08
+        },
+        {
+          "text": "the",
+          "start": 149.08,
+          "end": 149.5
+        },
+        {
+          "text": "land,",
+          "start": 149.5,
+          "end": 150.06
+        },
+        {
+          "text": "the",
+          "start": 150.06,
+          "end": 150.48
+        },
+        {
+          "text": "sea,",
+          "start": 150.48,
+          "end": 150.9
+        },
+        {
+          "text": "the",
+          "start": 150.9,
+          "end": 151.32
+        },
+        {
+          "text": "sky",
+          "start": 151.32,
+          "end": 151.74
+        }
+      ]
+    },
+    {
+      "id": "line-46",
+      "start": 151.94,
+      "end": 153.61,
+      "english": "Pledge allegiance to your hands",
+      "persian": "به دستانت سوگند وفاداری می‌خورم",
+      "words": [
+        {
+          "text": "Pledge",
+          "start": 151.94,
+          "end": 152.311
+        },
+        {
+          "text": "allegiance",
+          "start": 152.311,
+          "end": 152.93
+        },
+        {
+          "text": "to",
+          "start": 152.93,
+          "end": 153.053
+        },
+        {
+          "text": "your",
+          "start": 153.053,
+          "end": 153.301
+        },
+        {
+          "text": "hands",
+          "start": 153.301,
+          "end": 153.61
+        }
+      ]
+    },
+    {
+      "id": "line-47",
+      "start": 153.81,
+      "end": 155.61,
+      "english": "Your team, your vibes",
+      "persian": "تیمت، حال‌وهوایت",
+      "words": [
+        {
+          "text": "Your",
+          "start": 153.81,
+          "end": 154.234
+        },
+        {
+          "text": "team,",
+          "start": 154.234,
+          "end": 154.657
+        },
+        {
+          "text": "your",
+          "start": 154.657,
+          "end": 155.081
+        },
+        {
+          "text": "vibes",
+          "start": 155.081,
+          "end": 155.61
+        }
+      ]
+    },
+    {
+      "id": "line-48",
+      "start": 155.81,
+      "end": 157.79,
+      "english": "Don't care where the hell you been",
+      "persian": "مهم نیست لعنتی کجا بوده‌ای",
+      "words": [
+        {
+          "text": "Don't",
+          "start": 155.81,
+          "end": 156.103
+        },
+        {
+          "text": "care",
+          "start": 156.103,
+          "end": 156.397
+        },
+        {
+          "text": "where",
+          "start": 156.397,
+          "end": 156.763
+        },
+        {
+          "text": "the",
+          "start": 156.763,
+          "end": 156.983
+        },
+        {
+          "text": "hell",
+          "start": 156.983,
+          "end": 157.277
+        },
+        {
+          "text": "you",
+          "start": 157.277,
+          "end": 157.497
+        },
+        {
+          "text": "been",
+          "start": 157.497,
+          "end": 157.79
+        }
+      ]
+    },
+    {
+      "id": "line-49",
+      "start": 157.99,
+      "end": 159.21,
+      "english": "'Cause now you're mine",
+      "persian": "چون حالا مال منی",
+      "words": [
+        {
+          "text": "'Cause",
+          "start": 157.99,
+          "end": 158.349
+        },
+        {
+          "text": "now",
+          "start": 158.349,
+          "end": 158.564
+        },
+        {
+          "text": "you're",
+          "start": 158.564,
+          "end": 158.923
+        },
+        {
+          "text": "mine",
+          "start": 158.923,
+          "end": 159.21
+        }
+      ]
+    },
+    {
+      "id": "line-50",
+      "start": 159.41,
+      "end": 161.15,
+      "english": "It's 'bout to be the sleepless night",
+      "persian": "قرار است همان شبِ بی‌خوابی باشد",
+      "words": [
+        {
+          "text": "It's",
+          "start": 159.41,
+          "end": 159.596
+        },
+        {
+          "text": "'bout",
+          "start": 159.596,
+          "end": 159.845
+        },
+        {
+          "text": "to",
+          "start": 159.845,
+          "end": 159.969
+        },
+        {
+          "text": "be",
+          "start": 159.969,
+          "end": 160.094
+        },
+        {
+          "text": "the",
+          "start": 160.094,
+          "end": 160.28
+        },
+        {
+          "text": "sleepless",
+          "start": 160.28,
+          "end": 160.839
+        },
+        {
+          "text": "night",
+          "start": 160.839,
+          "end": 161.15
+        }
+      ]
+    },
+    {
+      "id": "line-51",
+      "start": 161.35,
+      "end": 164.35,
+      "english": "You've been dreaming of",
+      "persian": "که رؤیایش را می‌دیدی",
+      "words": [
+        {
+          "text": "You've",
+          "start": 161.35,
+          "end": 162.139
+        },
+        {
+          "text": "been",
+          "start": 162.139,
+          "end": 162.771
+        },
+        {
+          "text": "dreaming",
+          "start": 162.771,
+          "end": 164.034
+        },
+        {
+          "text": "of",
+          "start": 164.034,
+          "end": 164.35
+        }
+      ]
+    },
+    {
+      "id": "line-52",
+      "start": 164.55,
+      "end": 166.16,
+      "english": "The fate of Ophelia",
+      "persian": "سرنوشت اوفلیا",
+      "words": [
+        {
+          "text": "The",
+          "start": 164.55,
+          "end": 164.852
+        },
+        {
+          "text": "fate",
+          "start": 164.852,
+          "end": 165.254
+        },
+        {
+          "text": "of",
+          "start": 165.254,
+          "end": 165.456
+        },
+        {
+          "text": "Ophelia",
+          "start": 165.456,
+          "end": 166.16
+        }
+      ]
+    },
+    {
+      "id": "line-53",
+      "start": 166.36,
+      "end": 168.35,
+      "english": "'Tis locked inside my memory",
+      "persian": "در خاطره‌ام قفل شده",
+      "words": [
+        {
+          "text": "'Tis",
+          "start": 166.36,
+          "end": 166.62
+        },
+        {
+          "text": "locked",
+          "start": 166.62,
+          "end": 167.139
+        },
+        {
+          "text": "inside",
+          "start": 167.139,
+          "end": 167.658
+        },
+        {
+          "text": "my",
+          "start": 167.658,
+          "end": 167.831
+        },
+        {
+          "text": "memory",
+          "start": 167.831,
+          "end": 168.35
+        }
+      ]
+    },
+    {
+      "id": "line-54",
+      "start": 168.55,
+      "end": 170.18,
+      "english": "And only you possess the key",
+      "persian": "و فقط تو کلیدش را داری",
+      "words": [
+        {
+          "text": "And",
+          "start": 168.55,
+          "end": 168.763
+        },
+        {
+          "text": "only",
+          "start": 168.763,
+          "end": 169.046
+        },
+        {
+          "text": "you",
+          "start": 169.046,
+          "end": 169.259
+        },
+        {
+          "text": "possess",
+          "start": 169.259,
+          "end": 169.755
+        },
+        {
+          "text": "the",
+          "start": 169.755,
+          "end": 169.967
+        },
+        {
+          "text": "key",
+          "start": 169.967,
+          "end": 170.18
+        }
+      ]
+    },
+    {
+      "id": "line-55",
+      "start": 170.38,
+      "end": 172.42,
+      "english": "No longer drowning and deceived",
+      "persian": "دیگر نه غرقم و نه فریب‌خورده",
+      "words": [
+        {
+          "text": "No",
+          "start": 170.38,
+          "end": 170.531
+        },
+        {
+          "text": "longer",
+          "start": 170.531,
+          "end": 170.984
+        },
+        {
+          "text": "drowning",
+          "start": 170.984,
+          "end": 171.589
+        },
+        {
+          "text": "and",
+          "start": 171.589,
+          "end": 171.816
+        },
+        {
+          "text": "deceived",
+          "start": 171.816,
+          "end": 172.42
+        }
+      ]
+    },
+    {
+      "id": "line-56",
+      "start": 172.62,
+      "end": 174.22,
+      "english": "All because you came for me",
+      "persian": "همه‌اش چون به سراغم آمدی",
+      "words": [
+        {
+          "text": "All",
+          "start": 172.62,
+          "end": 172.838
+        },
+        {
+          "text": "because",
+          "start": 172.838,
+          "end": 173.347
+        },
+        {
+          "text": "you",
+          "start": 173.347,
+          "end": 173.565
+        },
+        {
+          "text": "came",
+          "start": 173.565,
+          "end": 173.856
+        },
+        {
+          "text": "for",
+          "start": 173.856,
+          "end": 174.075
+        },
+        {
+          "text": "me",
+          "start": 174.075,
+          "end": 174.22
+        }
+      ]
+    },
+    {
+      "id": "line-57",
+      "start": 174.42,
+      "end": 176.13,
+      "english": "Locked inside my memory",
+      "persian": "در خاطره‌ام قفل شده",
+      "words": [
+        {
+          "text": "Locked",
+          "start": 174.42,
+          "end": 174.933
+        },
+        {
+          "text": "inside",
+          "start": 174.933,
+          "end": 175.446
+        },
+        {
+          "text": "my",
+          "start": 175.446,
+          "end": 175.617
+        },
+        {
+          "text": "memory",
+          "start": 175.617,
+          "end": 176.13
+        }
+      ]
+    },
+    {
+      "id": "line-58",
+      "start": 176.33,
+      "end": 178.08,
+      "english": "And only you possess the key",
+      "persian": "و فقط تو کلیدش را داری",
+      "words": [
+        {
+          "text": "And",
+          "start": 176.33,
+          "end": 176.558
+        },
+        {
+          "text": "only",
+          "start": 176.558,
+          "end": 176.863
+        },
+        {
+          "text": "you",
+          "start": 176.863,
+          "end": 177.091
+        },
+        {
+          "text": "possess",
+          "start": 177.091,
+          "end": 177.623
+        },
+        {
+          "text": "the",
+          "start": 177.623,
+          "end": 177.852
+        },
+        {
+          "text": "key",
+          "start": 177.852,
+          "end": 178.08
+        }
+      ]
+    },
+    {
+      "id": "line-59",
+      "start": 178.28,
+      "end": 180.03,
+      "english": "No longer drowning and deceived",
+      "persian": "دیگر نه غرقم و نه فریب‌خورده",
+      "words": [
+        {
+          "text": "No",
+          "start": 178.28,
+          "end": 178.41
+        },
+        {
+          "text": "longer",
+          "start": 178.41,
+          "end": 178.799
+        },
+        {
+          "text": "drowning",
+          "start": 178.799,
+          "end": 179.317
+        },
+        {
+          "text": "and",
+          "start": 179.317,
+          "end": 179.511
+        },
+        {
+          "text": "deceived",
+          "start": 179.511,
+          "end": 180.03
+        }
+      ]
+    },
+    {
+      "id": "line-60",
+      "start": 180.23,
+      "end": 185,
+      "english": "All because you came for me",
+      "persian": "همه‌اش چون به سراغم آمدی",
+      "words": [
+        {
+          "text": "All",
+          "start": 180.23,
+          "end": 180.88
+        },
+        {
+          "text": "because",
+          "start": 180.88,
+          "end": 182.398
+        },
+        {
+          "text": "you",
+          "start": 182.398,
+          "end": 183.049
+        },
+        {
+          "text": "came",
+          "start": 183.049,
+          "end": 183.916
+        },
+        {
+          "text": "for",
+          "start": 183.916,
+          "end": 184.566
+        },
+        {
+          "text": "me",
+          "start": 184.566,
+          "end": 185
+        }
+      ]
+    },
+    {
+      "id": "line-61",
+      "start": 185.2,
+      "end": 186.32,
+      "english": "All that time",
+      "persian": "تمام آن مدت",
+      "words": [
+        {
+          "text": "All",
+          "start": 185.2,
+          "end": 185.505
+        },
+        {
+          "text": "that",
+          "start": 185.505,
+          "end": 185.913
+        },
+        {
+          "text": "time",
+          "start": 185.913,
+          "end": 186.32
+        }
+      ]
+    },
+    {
+      "id": "line-62",
+      "start": 186.52,
+      "end": 188.03,
+      "english": "I sat alone in my tower",
+      "persian": "در برج خود تنها نشسته بودم",
+      "words": [
+        {
+          "text": "I",
+          "start": 186.52,
+          "end": 186.604
+        },
+        {
+          "text": "sat",
+          "start": 186.604,
+          "end": 186.856
+        },
+        {
+          "text": "alone",
+          "start": 186.856,
+          "end": 187.275
+        },
+        {
+          "text": "in",
+          "start": 187.275,
+          "end": 187.443
+        },
+        {
+          "text": "my",
+          "start": 187.443,
+          "end": 187.611
+        },
+        {
+          "text": "tower",
+          "start": 187.611,
+          "end": 188.03
+        }
+      ]
+    },
+    {
+      "id": "line-63",
+      "start": 188.23,
+      "end": 190.08,
+      "english": "You were just honing your powers",
+      "persian": "تو داشتی قدرت‌هایت را پرورش می‌دادی",
+      "words": [
+        {
+          "text": "You",
+          "start": 188.23,
+          "end": 188.436
+        },
+        {
+          "text": "were",
+          "start": 188.436,
+          "end": 188.71
+        },
+        {
+          "text": "just",
+          "start": 188.71,
+          "end": 188.984
+        },
+        {
+          "text": "honing",
+          "start": 188.984,
+          "end": 189.395
+        },
+        {
+          "text": "your",
+          "start": 189.395,
+          "end": 189.669
+        },
+        {
+          "text": "powers",
+          "start": 189.669,
+          "end": 190.08
+        }
+      ]
+    },
+    {
+      "id": "line-64",
+      "start": 190.28,
+      "end": 194.57,
+      "english": "Now I can see it all (I can see it all)",
+      "persian": "حالا همه‌چیز را می‌بینم (همه‌اش را می‌بینم)",
+      "words": [
+        {
+          "text": "Now",
+          "start": 190.28,
+          "end": 190.757
+        },
+        {
+          "text": "I",
+          "start": 190.757,
+          "end": 190.916
+        },
+        {
+          "text": "can",
+          "start": 190.916,
+          "end": 191.392
+        },
+        {
+          "text": "see",
+          "start": 191.392,
+          "end": 191.869
+        },
+        {
+          "text": "it",
+          "start": 191.869,
+          "end": 192.187
+        },
+        {
+          "text": "all",
+          "start": 192.187,
+          "end": 192.663
+        },
+        {
+          "text": "(I",
+          "start": 192.663,
+          "end": 192.822
+        },
+        {
+          "text": "can",
+          "start": 192.822,
+          "end": 193.299
+        },
+        {
+          "text": "see",
+          "start": 193.299,
+          "end": 193.776
+        },
+        {
+          "text": "it",
+          "start": 193.776,
+          "end": 194.093
+        },
+        {
+          "text": "all)",
+          "start": 194.093,
+          "end": 194.57
+        }
+      ]
+    },
+    {
+      "id": "line-65",
+      "start": 194.77,
+      "end": 195.95,
+      "english": "Late one night",
+      "persian": "یک شبِ دیرهنگام",
+      "words": [
+        {
+          "text": "Late",
+          "start": 194.77,
+          "end": 195.163
+        },
+        {
+          "text": "one",
+          "start": 195.163,
+          "end": 195.458
+        },
+        {
+          "text": "night",
+          "start": 195.458,
+          "end": 195.95
+        }
+      ]
+    },
+    {
+      "id": "line-66",
+      "start": 196.15,
+      "end": 197.99,
+      "english": "You dug me out of my grave and",
+      "persian": "مرا از گورم بیرون آوردی و",
+      "words": [
+        {
+          "text": "You",
+          "start": 196.15,
+          "end": 196.39
+        },
+        {
+          "text": "dug",
+          "start": 196.39,
+          "end": 196.63
+        },
+        {
+          "text": "me",
+          "start": 196.63,
+          "end": 196.79
+        },
+        {
+          "text": "out",
+          "start": 196.79,
+          "end": 197.03
+        },
+        {
+          "text": "of",
+          "start": 197.03,
+          "end": 197.19
+        },
+        {
+          "text": "my",
+          "start": 197.19,
+          "end": 197.35
+        },
+        {
+          "text": "grave",
+          "start": 197.35,
+          "end": 197.75
+        },
+        {
+          "text": "and",
+          "start": 197.75,
+          "end": 197.99
+        }
+      ]
+    },
+    {
+      "id": "line-67",
+      "start": 198.19,
+      "end": 199.93,
+      "english": "Saved my heart from the fate of",
+      "persian": "قلبم را از سرنوشتِ",
+      "words": [
+        {
+          "text": "Saved",
+          "start": 198.19,
+          "end": 198.538
+        },
+        {
+          "text": "my",
+          "start": 198.538,
+          "end": 198.677
+        },
+        {
+          "text": "heart",
+          "start": 198.677,
+          "end": 199.025
+        },
+        {
+          "text": "from",
+          "start": 199.025,
+          "end": 199.304
+        },
+        {
+          "text": "the",
+          "start": 199.304,
+          "end": 199.512
+        },
+        {
+          "text": "fate",
+          "start": 199.512,
+          "end": 199.791
+        },
+        {
+          "text": "of",
+          "start": 199.791,
+          "end": 199.93
+        }
+      ]
+    },
+    {
+      "id": "line-68",
+      "start": 200.13,
+      "end": 203.67,
+      "english": "Ophelia",
+      "persian": "اوفلیا نجات دادی",
+      "words": [
+        {
+          "text": "Ophelia",
+          "start": 200.13,
+          "end": 203.67
+        }
+      ]
+    },
+    {
+      "id": "line-69",
+      "start": 203.87,
+      "end": 205.06,
+      "english": "Keep it one hundred",
+      "persian": "کاملاً روراست باش",
+      "words": [
+        {
+          "text": "Keep",
+          "start": 203.87,
+          "end": 204.168
+        },
+        {
+          "text": "it",
+          "start": 204.168,
+          "end": 204.316
+        },
+        {
+          "text": "one",
+          "start": 204.316,
+          "end": 204.539
+        },
+        {
+          "text": "hundred",
+          "start": 204.539,
+          "end": 205.06
+        }
+      ]
+    },
+    {
+      "id": "line-70",
+      "start": 205.26,
+      "end": 207.75,
+      "english": "On the land, the sea, the sky",
+      "persian": "روی زمین، دریا و آسمان",
+      "words": [
+        {
+          "text": "On",
+          "start": 205.26,
+          "end": 205.497
+        },
+        {
+          "text": "the",
+          "start": 205.497,
+          "end": 205.853
+        },
+        {
+          "text": "land,",
+          "start": 205.853,
+          "end": 206.327
+        },
+        {
+          "text": "the",
+          "start": 206.327,
+          "end": 206.683
+        },
+        {
+          "text": "sea,",
+          "start": 206.683,
+          "end": 207.039
+        },
+        {
+          "text": "the",
+          "start": 207.039,
+          "end": 207.394
+        },
+        {
+          "text": "sky",
+          "start": 207.394,
+          "end": 207.75
+        }
+      ]
+    },
+    {
+      "id": "line-71",
+      "start": 207.95,
+      "end": 209.93,
+      "english": "Pledge allegiance to your hands",
+      "persian": "به دستانت سوگند وفاداری می‌خورم",
+      "words": [
+        {
+          "text": "Pledge",
+          "start": 207.95,
+          "end": 208.39
+        },
+        {
+          "text": "allegiance",
+          "start": 208.39,
+          "end": 209.123
+        },
+        {
+          "text": "to",
+          "start": 209.123,
+          "end": 209.27
+        },
+        {
+          "text": "your",
+          "start": 209.27,
+          "end": 209.563
+        },
+        {
+          "text": "hands",
+          "start": 209.563,
+          "end": 209.93
+        }
+      ]
+    },
+    {
+      "id": "line-72",
+      "start": 210.13,
+      "end": 211.65,
+      "english": "Your team, your vibes",
+      "persian": "تیمت، حال‌وهوایت",
+      "words": [
+        {
+          "text": "Your",
+          "start": 210.13,
+          "end": 210.488
+        },
+        {
+          "text": "team,",
+          "start": 210.488,
+          "end": 210.845
+        },
+        {
+          "text": "your",
+          "start": 210.845,
+          "end": 211.203
+        },
+        {
+          "text": "vibes",
+          "start": 211.203,
+          "end": 211.65
+        }
+      ]
+    },
+    {
+      "id": "line-73",
+      "start": 211.85,
+      "end": 213.84,
+      "english": "Don't care where the hell you been",
+      "persian": "مهم نیست لعنتی کجا بوده‌ای",
+      "words": [
+        {
+          "text": "Don't",
+          "start": 211.85,
+          "end": 212.145
+        },
+        {
+          "text": "care",
+          "start": 212.145,
+          "end": 212.44
+        },
+        {
+          "text": "where",
+          "start": 212.44,
+          "end": 212.808
+        },
+        {
+          "text": "the",
+          "start": 212.808,
+          "end": 213.029
+        },
+        {
+          "text": "hell",
+          "start": 213.029,
+          "end": 213.324
+        },
+        {
+          "text": "you",
+          "start": 213.324,
+          "end": 213.545
+        },
+        {
+          "text": "been",
+          "start": 213.545,
+          "end": 213.84
+        }
+      ]
+    },
+    {
+      "id": "line-74",
+      "start": 214.04,
+      "end": 215.3,
+      "english": "'Cause now you're mine",
+      "persian": "چون حالا مال منی",
+      "words": [
+        {
+          "text": "'Cause",
+          "start": 214.04,
+          "end": 214.411
+        },
+        {
+          "text": "now",
+          "start": 214.411,
+          "end": 214.633
+        },
+        {
+          "text": "you're",
+          "start": 214.633,
+          "end": 215.004
+        },
+        {
+          "text": "mine",
+          "start": 215.004,
+          "end": 215.3
+        }
+      ]
+    },
+    {
+      "id": "line-75",
+      "start": 215.5,
+      "end": 217.36,
+      "english": "It's 'bout to be the sleepless night",
+      "persian": "قرار است همان شبِ بی‌خوابی باشد",
+      "words": [
+        {
+          "text": "It's",
+          "start": 215.5,
+          "end": 215.699
+        },
+        {
+          "text": "'bout",
+          "start": 215.699,
+          "end": 215.965
+        },
+        {
+          "text": "to",
+          "start": 215.965,
+          "end": 216.098
+        },
+        {
+          "text": "be",
+          "start": 216.098,
+          "end": 216.231
+        },
+        {
+          "text": "the",
+          "start": 216.231,
+          "end": 216.43
+        },
+        {
+          "text": "sleepless",
+          "start": 216.43,
+          "end": 217.028
+        },
+        {
+          "text": "night",
+          "start": 217.028,
+          "end": 217.36
+        }
+      ]
+    },
+    {
+      "id": "line-76",
+      "start": 217.56,
+      "end": 220.27,
+      "english": "You've been dreaming of",
+      "persian": "که رؤیایش را می‌دیدی",
+      "words": [
+        {
+          "text": "You've",
+          "start": 217.56,
+          "end": 218.273
+        },
+        {
+          "text": "been",
+          "start": 218.273,
+          "end": 218.844
+        },
+        {
+          "text": "dreaming",
+          "start": 218.844,
+          "end": 219.985
+        },
+        {
+          "text": "of",
+          "start": 219.985,
+          "end": 220.27
+        }
+      ]
+    },
+    {
+      "id": "line-77",
+      "start": 220.47,
+      "end": 223.81,
+      "english": "The fate of Ophelia",
+      "persian": "سرنوشت اوفلیا",
+      "words": [
+        {
+          "text": "The",
+          "start": 220.47,
+          "end": 221.096
+        },
+        {
+          "text": "fate",
+          "start": 221.096,
+          "end": 221.931
+        },
+        {
+          "text": "of",
+          "start": 221.931,
+          "end": 222.349
+        },
+        {
+          "text": "Ophelia",
+          "start": 222.349,
+          "end": 223.81
+        }
+      ]
+    },
+    {
+      "id": "line-78",
+      "start": 224.01,
+      "end": 227.08,
+      "english": "You saved my heart from the fate of",
+      "persian": "قلبم را از سرنوشتِ",
+      "words": [
+        {
+          "text": "You",
+          "start": 224.01,
+          "end": 224.339
+        },
+        {
+          "text": "saved",
+          "start": 224.339,
+          "end": 224.887
+        },
+        {
+          "text": "my",
+          "start": 224.887,
+          "end": 225.106
+        },
+        {
+          "text": "heart",
+          "start": 225.106,
+          "end": 225.655
+        },
+        {
+          "text": "from",
+          "start": 225.655,
+          "end": 226.093
+        },
+        {
+          "text": "the",
+          "start": 226.093,
+          "end": 226.422
+        },
+        {
+          "text": "fate",
+          "start": 226.422,
+          "end": 226.861
+        },
+        {
+          "text": "of",
+          "start": 226.861,
+          "end": 227.08
+        }
+      ]
+    },
+    {
+      "id": "line-79",
+      "start": 227.28,
+      "end": 229.35,
+      "english": "Ophelia",
+      "persian": "اوفلیا نجات دادی",
+      "words": [
+        {
+          "text": "Ophelia",
+          "start": 227.28,
+          "end": 229.35
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1311 @@
+{
+  "dictionary": {
+    "khodet": "yourself",
+    "mikhay": "want",
+    "beri": "leave",
+    "khatereshi": "become a memory",
+    "amma": "but",
+    "delet": "your heart",
+    "misoze": "aches",
+    "tazakor": "pretend",
+    "mikoni": "you do",
+    "asheghami": "you love me",
+    "in": "this",
+    "baziye": "game",
+    "harooze": "every day",
+    "natars": "do not be afraid",
+    "adam": "everyone",
+    "dame": "when it is time",
+    "raftan": "leaving",
+    "hamash": "always",
+    "delshooreh": "worry",
+    "migire": "gets",
+    "dorooz": "a couple of days",
+    "begzare": "pass",
+    "delshooreha": "worries",
+    "az": "from",
+    "khateret": "your mind",
+    "mire": "goes",
+    "behet": "to you",
+    "ghol": "promise",
+    "midam": "I give",
+    "sakht": "hard",
+    "nist": "is not",
+    "laghal": "at least",
+    "baraye": "for",
+    "to": "you",
+    "rahat": "at ease",
+    "bash": "be",
+    "dooram": "I am far",
+    "ba": "with",
+    "donyaye": "your world",
+    "hishkas": "no one",
+    "nemiyad": "will come",
+    "jayeto": "your place",
+    "daram": "I have",
+    "man": "I / me",
+    "vase": "for",
+    "fardaye": "future",
+    "esgh": "love",
+    "harchizi": "everything",
+    "keh": "that",
+    "mishnasamo": "I know",
+    "gerefti": "you took",
+    "baghi": "remaining",
+    "mondeye": "has remained",
+    "ehsasamo": "my feelings",
+    "o": "and",
+    "bashio": "be",
+    "yadet": "your memory",
+    "bere": "go",
+    "mayi": "that we",
+    "vojood": "existence",
+    "dare": "exists",
+    "amadeye": "ready",
+    "raftanio": "to leave",
+    "tarset": "your fear",
+    "nemizare": "does not let",
+    "aslan": "at all",
+    "boro": "go",
+    "biman": "without me",
+    "hishki": "no one",
+    "bejoz": "except",
+    "mano": "me",
+    "yadesh": "remembers",
+    "fekr": "thought",
+    "kardi": "did",
+    "ki": "who",
+    "khabar": "news",
+    "havasesh": "attention"
+  },
+  "lines": [
+    {
+      "id": "line-1",
+      "start": 31.69,
+      "end": 36.84,
+      "english": "Khodet mikhay beri, khatereshi, amma delet misoze",
+      "persian": "You want to leave, to become a memory, but your heart aches.",
+      "words": [
+        {
+          "text": "Khodet",
+          "start": 31.69,
+          "end": 32.44
+        },
+        {
+          "text": "mikhay",
+          "start": 32.44,
+          "end": 33.2
+        },
+        {
+          "text": "beri,",
+          "start": 33.2,
+          "end": 33.7
+        },
+        {
+          "text": "khatereshi,",
+          "start": 33.7,
+          "end": 34.96
+        },
+        {
+          "text": "amma",
+          "start": 34.96,
+          "end": 35.46
+        },
+        {
+          "text": "delet",
+          "start": 35.46,
+          "end": 36.09
+        },
+        {
+          "text": "misoze",
+          "start": 36.09,
+          "end": 36.84
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "start": 37.04,
+      "end": 41.95,
+      "english": "Tazakor mikoni, asheghami, in baziye harooze",
+      "persian": "You pretend that you love me; this same game happens every day.",
+      "words": [
+        {
+          "text": "Tazakor",
+          "start": 37.04,
+          "end": 37.97
+        },
+        {
+          "text": "mikoni,",
+          "start": 37.97,
+          "end": 38.77
+        },
+        {
+          "text": "asheghami,",
+          "start": 38.77,
+          "end": 39.96
+        },
+        {
+          "text": "in",
+          "start": 39.96,
+          "end": 40.23
+        },
+        {
+          "text": "baziye",
+          "start": 40.23,
+          "end": 41.02
+        },
+        {
+          "text": "harooze",
+          "start": 41.02,
+          "end": 41.95
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "start": 42.15,
+      "end": 46.94,
+      "english": "Natars, adam dame raftan hamash delshooreh migire",
+      "persian": "Do not be afraid; everyone gets anxious when it is time to leave.",
+      "words": [
+        {
+          "text": "Natars,",
+          "start": 42.15,
+          "end": 42.83
+        },
+        {
+          "text": "adam",
+          "start": 42.83,
+          "end": 43.29
+        },
+        {
+          "text": "dame",
+          "start": 43.29,
+          "end": 43.75
+        },
+        {
+          "text": "raftan",
+          "start": 43.75,
+          "end": 44.43
+        },
+        {
+          "text": "hamash",
+          "start": 44.43,
+          "end": 45.12
+        },
+        {
+          "text": "delshooreh",
+          "start": 45.12,
+          "end": 46.26
+        },
+        {
+          "text": "migire",
+          "start": 46.26,
+          "end": 46.94
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "start": 47.14,
+      "end": 51.48,
+      "english": "Dorooz begzare, in delshooreha az khateret mire",
+      "persian": "Let a couple of days pass; these worries will leave your mind.",
+      "words": [
+        {
+          "text": "Dorooz",
+          "start": 47.14,
+          "end": 47.79
+        },
+        {
+          "text": "begzare,",
+          "start": 47.79,
+          "end": 48.55
+        },
+        {
+          "text": "in",
+          "start": 48.55,
+          "end": 48.77
+        },
+        {
+          "text": "delshooreha",
+          "start": 48.77,
+          "end": 49.96
+        },
+        {
+          "text": "az",
+          "start": 49.96,
+          "end": 50.18
+        },
+        {
+          "text": "khateret",
+          "start": 50.18,
+          "end": 51.05
+        },
+        {
+          "text": "mire",
+          "start": 51.05,
+          "end": 51.48
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "start": 51.68,
+      "end": 55.43,
+      "english": "Behet ghol midam, sakht nist",
+      "persian": "I promise you, it is not hard.",
+      "words": [
+        {
+          "text": "Behet",
+          "start": 51.68,
+          "end": 52.49
+        },
+        {
+          "text": "ghol",
+          "start": 52.49,
+          "end": 53.15
+        },
+        {
+          "text": "midam,",
+          "start": 53.15,
+          "end": 53.96
+        },
+        {
+          "text": "sakht",
+          "start": 53.96,
+          "end": 54.78
+        },
+        {
+          "text": "nist",
+          "start": 54.78,
+          "end": 55.43
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "start": 55.63,
+      "end": 57.53,
+      "english": "Laghal baraye to",
+      "persian": "At least for you.",
+      "words": [
+        {
+          "text": "Laghal",
+          "start": 55.63,
+          "end": 56.44
+        },
+        {
+          "text": "baraye",
+          "start": 56.44,
+          "end": 57.26
+        },
+        {
+          "text": "to",
+          "start": 57.26,
+          "end": 57.53
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "start": 57.73,
+      "end": 62.04,
+      "english": "Rahat bash, dooram az to ba donyaye to",
+      "persian": "Be at ease; I am far from you and your world.",
+      "words": [
+        {
+          "text": "Rahat",
+          "start": 57.73,
+          "end": 58.45
+        },
+        {
+          "text": "bash,",
+          "start": 58.45,
+          "end": 59.02
+        },
+        {
+          "text": "dooram",
+          "start": 59.02,
+          "end": 59.88
+        },
+        {
+          "text": "az",
+          "start": 59.88,
+          "end": 60.17
+        },
+        {
+          "text": "to",
+          "start": 60.17,
+          "end": 60.46
+        },
+        {
+          "text": "ba",
+          "start": 60.46,
+          "end": 60.75
+        },
+        {
+          "text": "donyaye",
+          "start": 60.75,
+          "end": 61.75
+        },
+        {
+          "text": "to",
+          "start": 61.75,
+          "end": 62.04
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "start": 62.24,
+      "end": 67.3,
+      "english": "Rahat bash, hishkas nemiyad jayeto",
+      "persian": "Be at ease; no one will take your place.",
+      "words": [
+        {
+          "text": "Rahat",
+          "start": 62.24,
+          "end": 63.11
+        },
+        {
+          "text": "bash,",
+          "start": 63.11,
+          "end": 63.81
+        },
+        {
+          "text": "hishkas",
+          "start": 63.81,
+          "end": 65.03
+        },
+        {
+          "text": "nemiyad",
+          "start": 65.03,
+          "end": 66.25
+        },
+        {
+          "text": "jayeto",
+          "start": 66.25,
+          "end": 67.3
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "start": 67.5,
+      "end": 71.99,
+      "english": "Delshooreh daram, man vase fardaye to",
+      "persian": "I worry about your future.",
+      "words": [
+        {
+          "text": "Delshooreh",
+          "start": 67.5,
+          "end": 68.95
+        },
+        {
+          "text": "daram,",
+          "start": 68.95,
+          "end": 69.67
+        },
+        {
+          "text": "man",
+          "start": 69.67,
+          "end": 70.11
+        },
+        {
+          "text": "vase",
+          "start": 70.11,
+          "end": 70.69
+        },
+        {
+          "text": "fardaye",
+          "start": 70.69,
+          "end": 71.7
+        },
+        {
+          "text": "to",
+          "start": 71.7,
+          "end": 71.99
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "start": 72.19,
+      "end": 75.38,
+      "english": "Behet ghol midam, sakht nist",
+      "persian": "I promise you, it is not hard.",
+      "words": [
+        {
+          "text": "Behet",
+          "start": 72.19,
+          "end": 72.88
+        },
+        {
+          "text": "ghol",
+          "start": 72.88,
+          "end": 73.44
+        },
+        {
+          "text": "midam,",
+          "start": 73.44,
+          "end": 74.13
+        },
+        {
+          "text": "sakht",
+          "start": 74.13,
+          "end": 74.83
+        },
+        {
+          "text": "nist",
+          "start": 74.83,
+          "end": 75.38
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "start": 75.58,
+      "end": 77.72,
+      "english": "Laghal baraye to",
+      "persian": "At least for you.",
+      "words": [
+        {
+          "text": "Laghal",
+          "start": 75.58,
+          "end": 76.5
+        },
+        {
+          "text": "baraye",
+          "start": 76.5,
+          "end": 77.41
+        },
+        {
+          "text": "to",
+          "start": 77.41,
+          "end": 77.72
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "start": 77.92,
+      "end": 82.23,
+      "english": "Rahat bash, dooram az to ba donyaye to",
+      "persian": "Be at ease; I am far from you and your world.",
+      "words": [
+        {
+          "text": "Rahat",
+          "start": 77.92,
+          "end": 78.64
+        },
+        {
+          "text": "bash,",
+          "start": 78.64,
+          "end": 79.21
+        },
+        {
+          "text": "dooram",
+          "start": 79.21,
+          "end": 80.08
+        },
+        {
+          "text": "az",
+          "start": 80.08,
+          "end": 80.36
+        },
+        {
+          "text": "to",
+          "start": 80.36,
+          "end": 80.65
+        },
+        {
+          "text": "ba",
+          "start": 80.65,
+          "end": 80.94
+        },
+        {
+          "text": "donyaye",
+          "start": 80.94,
+          "end": 81.94
+        },
+        {
+          "text": "to",
+          "start": 81.94,
+          "end": 82.23
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "start": 82.43,
+      "end": 87.23,
+      "english": "Rahat bash, hishkas nemiyad jayeto",
+      "persian": "Be at ease; no one will take your place.",
+      "words": [
+        {
+          "text": "Rahat",
+          "start": 82.43,
+          "end": 83.26
+        },
+        {
+          "text": "bash,",
+          "start": 83.26,
+          "end": 83.92
+        },
+        {
+          "text": "hishkas",
+          "start": 83.92,
+          "end": 85.08
+        },
+        {
+          "text": "nemiyad",
+          "start": 85.08,
+          "end": 86.24
+        },
+        {
+          "text": "jayeto",
+          "start": 86.24,
+          "end": 87.23
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "start": 87.43,
+      "end": 112.22,
+      "english": "Delshooreh daram, man vase fardaye to",
+      "persian": "I worry about your future.",
+      "words": [
+        {
+          "text": "Delshooreh",
+          "start": 87.43,
+          "end": 95.43
+        },
+        {
+          "text": "daram,",
+          "start": 95.43,
+          "end": 99.42
+        },
+        {
+          "text": "man",
+          "start": 99.42,
+          "end": 101.82
+        },
+        {
+          "text": "vase",
+          "start": 101.82,
+          "end": 105.02
+        },
+        {
+          "text": "fardaye",
+          "start": 105.02,
+          "end": 110.62
+        },
+        {
+          "text": "to",
+          "start": 110.62,
+          "end": 112.22
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "start": 112.42,
+      "end": 117.69,
+      "english": "Az esgh harchizi keh mishnasamo az man gerefti to",
+      "persian": "You took away everything I knew about love.",
+      "words": [
+        {
+          "text": "Az",
+          "start": 112.42,
+          "end": 112.68
+        },
+        {
+          "text": "esgh",
+          "start": 112.68,
+          "end": 113.19
+        },
+        {
+          "text": "harchizi",
+          "start": 113.19,
+          "end": 114.22
+        },
+        {
+          "text": "keh",
+          "start": 114.22,
+          "end": 114.61
+        },
+        {
+          "text": "mishnasamo",
+          "start": 114.61,
+          "end": 115.89
+        },
+        {
+          "text": "az",
+          "start": 115.89,
+          "end": 116.15
+        },
+        {
+          "text": "man",
+          "start": 116.15,
+          "end": 116.53
+        },
+        {
+          "text": "gerefti",
+          "start": 116.53,
+          "end": 117.43
+        },
+        {
+          "text": "to",
+          "start": 117.43,
+          "end": 117.69
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "start": 117.89,
+      "end": 122.61,
+      "english": "To baghi mondeye, ehsasamo az man gerefti o",
+      "persian": "You are all that remains; you took my feelings from me too.",
+      "words": [
+        {
+          "text": "To",
+          "start": 117.89,
+          "end": 118.16
+        },
+        {
+          "text": "baghi",
+          "start": 118.16,
+          "end": 118.83
+        },
+        {
+          "text": "mondeye,",
+          "start": 118.83,
+          "end": 119.78
+        },
+        {
+          "text": "ehsasamo",
+          "start": 119.78,
+          "end": 120.86
+        },
+        {
+          "text": "az",
+          "start": 120.86,
+          "end": 121.13
+        },
+        {
+          "text": "man",
+          "start": 121.13,
+          "end": 121.53
+        },
+        {
+          "text": "gerefti",
+          "start": 121.53,
+          "end": 122.47
+        },
+        {
+          "text": "o",
+          "start": 122.47,
+          "end": 122.61
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "start": 122.81,
+      "end": 127.73,
+      "english": "Mikhay man bashio, yadet bere, mayi vojood dare",
+      "persian": "You want to be me and forget that we exist.",
+      "words": [
+        {
+          "text": "Mikhay",
+          "start": 122.81,
+          "end": 123.59
+        },
+        {
+          "text": "man",
+          "start": 123.59,
+          "end": 123.97
+        },
+        {
+          "text": "bashio,",
+          "start": 123.97,
+          "end": 124.75
+        },
+        {
+          "text": "yadet",
+          "start": 124.75,
+          "end": 125.4
+        },
+        {
+          "text": "bere,",
+          "start": 125.4,
+          "end": 125.92
+        },
+        {
+          "text": "mayi",
+          "start": 125.92,
+          "end": 126.44
+        },
+        {
+          "text": "vojood",
+          "start": 126.44,
+          "end": 127.21
+        },
+        {
+          "text": "dare",
+          "start": 127.21,
+          "end": 127.73
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "start": 127.93,
+      "end": 133.27,
+      "english": "Khodet amadeye raftanio tarset nemizare",
+      "persian": "You are ready to leave, but your fear will not let you.",
+      "words": [
+        {
+          "text": "Khodet",
+          "start": 127.93,
+          "end": 128.84
+        },
+        {
+          "text": "amadeye",
+          "start": 128.84,
+          "end": 129.91
+        },
+        {
+          "text": "raftanio",
+          "start": 129.91,
+          "end": 131.13
+        },
+        {
+          "text": "tarset",
+          "start": 131.13,
+          "end": 132.05
+        },
+        {
+          "text": "nemizare",
+          "start": 132.05,
+          "end": 133.27
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "start": 133.47,
+      "end": 138.56,
+      "english": "Aslan natars, rahat boro biman",
+      "persian": "Do not be afraid at all; go on without me.",
+      "words": [
+        {
+          "text": "Aslan",
+          "start": 133.47,
+          "end": 134.49
+        },
+        {
+          "text": "natars,",
+          "start": 134.49,
+          "end": 135.71
+        },
+        {
+          "text": "rahat",
+          "start": 135.71,
+          "end": 136.73
+        },
+        {
+          "text": "boro",
+          "start": 136.73,
+          "end": 137.54
+        },
+        {
+          "text": "biman",
+          "start": 137.54,
+          "end": 138.56
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "start": 138.76,
+      "end": 143.03,
+      "english": "Hishki bejoz to mano yadesh nist",
+      "persian": "No one remembers me except you.",
+      "words": [
+        {
+          "text": "Hishki",
+          "start": 138.76,
+          "end": 139.71
+        },
+        {
+          "text": "bejoz",
+          "start": 139.71,
+          "end": 140.5
+        },
+        {
+          "text": "to",
+          "start": 140.5,
+          "end": 140.82
+        },
+        {
+          "text": "mano",
+          "start": 140.82,
+          "end": 141.45
+        },
+        {
+          "text": "yadesh",
+          "start": 141.45,
+          "end": 142.4
+        },
+        {
+          "text": "nist",
+          "start": 142.4,
+          "end": 143.03
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "start": 143.23,
+      "end": 148.62,
+      "english": "Fekr kardi ki az man khabar dare",
+      "persian": "Who did you think would hear about me?",
+      "words": [
+        {
+          "text": "Fekr",
+          "start": 143.23,
+          "end": 144.06
+        },
+        {
+          "text": "kardi",
+          "start": 144.06,
+          "end": 145.1
+        },
+        {
+          "text": "ki",
+          "start": 145.1,
+          "end": 145.51
+        },
+        {
+          "text": "az",
+          "start": 145.51,
+          "end": 145.93
+        },
+        {
+          "text": "man",
+          "start": 145.93,
+          "end": 146.55
+        },
+        {
+          "text": "khabar",
+          "start": 146.55,
+          "end": 147.79
+        },
+        {
+          "text": "dare",
+          "start": 147.79,
+          "end": 148.62
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "start": 148.82,
+      "end": 152.89,
+      "english": "Rahat boro, hishki havasesh nist",
+      "persian": "Go on; no one is paying attention.",
+      "words": [
+        {
+          "text": "Rahat",
+          "start": 148.82,
+          "end": 149.57
+        },
+        {
+          "text": "boro,",
+          "start": 149.57,
+          "end": 150.18
+        },
+        {
+          "text": "hishki",
+          "start": 150.18,
+          "end": 151.08
+        },
+        {
+          "text": "havasesh",
+          "start": 151.08,
+          "end": 152.29
+        },
+        {
+          "text": "nist",
+          "start": 152.29,
+          "end": 152.89
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "start": 153.09,
+      "end": 156.59,
+      "english": "Behet ghol midam, sakht nist",
+      "persian": "I promise you, it is not hard.",
+      "words": [
+        {
+          "text": "Behet",
+          "start": 153.09,
+          "end": 153.85
+        },
+        {
+          "text": "ghol",
+          "start": 153.85,
+          "end": 154.46
+        },
+        {
+          "text": "midam,",
+          "start": 154.46,
+          "end": 155.22
+        },
+        {
+          "text": "sakht",
+          "start": 155.22,
+          "end": 155.98
+        },
+        {
+          "text": "nist",
+          "start": 155.98,
+          "end": 156.59
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "start": 156.79,
+      "end": 158.4,
+      "english": "Laghal baraye to",
+      "persian": "At least for you.",
+      "words": [
+        {
+          "text": "Laghal",
+          "start": 156.79,
+          "end": 157.48
+        },
+        {
+          "text": "baraye",
+          "start": 157.48,
+          "end": 158.17
+        },
+        {
+          "text": "to",
+          "start": 158.17,
+          "end": 158.4
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "start": 158.6,
+      "end": 163.24,
+      "english": "Rahat bash, dooram az to ba donyaye to",
+      "persian": "Be at ease; I am far from you and your world.",
+      "words": [
+        {
+          "text": "Rahat",
+          "start": 158.6,
+          "end": 159.37
+        },
+        {
+          "text": "bash,",
+          "start": 159.37,
+          "end": 159.99
+        },
+        {
+          "text": "dooram",
+          "start": 159.99,
+          "end": 160.92
+        },
+        {
+          "text": "az",
+          "start": 160.92,
+          "end": 161.23
+        },
+        {
+          "text": "to",
+          "start": 161.23,
+          "end": 161.54
+        },
+        {
+          "text": "ba",
+          "start": 161.54,
+          "end": 161.85
+        },
+        {
+          "text": "donyaye",
+          "start": 161.85,
+          "end": 162.93
+        },
+        {
+          "text": "to",
+          "start": 162.93,
+          "end": 163.24
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "start": 163.44,
+      "end": 168.37,
+      "english": "Rahat bash, hishkas nemiyad jayeto",
+      "persian": "Be at ease; no one will take your place.",
+      "words": [
+        {
+          "text": "Rahat",
+          "start": 163.44,
+          "end": 164.29
+        },
+        {
+          "text": "bash,",
+          "start": 164.29,
+          "end": 164.97
+        },
+        {
+          "text": "hishkas",
+          "start": 164.97,
+          "end": 166.16
+        },
+        {
+          "text": "nemiyad",
+          "start": 166.16,
+          "end": 167.35
+        },
+        {
+          "text": "jayeto",
+          "start": 167.35,
+          "end": 168.37
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "start": 168.57,
+      "end": 173.06,
+      "english": "Delshooreh daram, man vase fardaye to",
+      "persian": "I worry about your future.",
+      "words": [
+        {
+          "text": "Delshooreh",
+          "start": 168.57,
+          "end": 170.02
+        },
+        {
+          "text": "daram,",
+          "start": 170.02,
+          "end": 170.74
+        },
+        {
+          "text": "man",
+          "start": 170.74,
+          "end": 171.18
+        },
+        {
+          "text": "vase",
+          "start": 171.18,
+          "end": 171.76
+        },
+        {
+          "text": "fardaye",
+          "start": 171.76,
+          "end": 172.77
+        },
+        {
+          "text": "to",
+          "start": 172.77,
+          "end": 173.06
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "start": 173.26,
+      "end": 176.79,
+      "english": "Behet ghol midam, sakht nist",
+      "persian": "I promise you, it is not hard.",
+      "words": [
+        {
+          "text": "Behet",
+          "start": 173.26,
+          "end": 174.03
+        },
+        {
+          "text": "ghol",
+          "start": 174.03,
+          "end": 174.64
+        },
+        {
+          "text": "midam,",
+          "start": 174.64,
+          "end": 175.41
+        },
+        {
+          "text": "sakht",
+          "start": 175.41,
+          "end": 176.18
+        },
+        {
+          "text": "nist",
+          "start": 176.18,
+          "end": 176.79
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "start": 176.99,
+      "end": 178.83,
+      "english": "Laghal baraye to",
+      "persian": "At least for you.",
+      "words": [
+        {
+          "text": "Laghal",
+          "start": 176.99,
+          "end": 177.78
+        },
+        {
+          "text": "baraye",
+          "start": 177.78,
+          "end": 178.57
+        },
+        {
+          "text": "to",
+          "start": 178.57,
+          "end": 178.83
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "start": 179.03,
+      "end": 183.69,
+      "english": "Rahat bash, dooram az to ba donyaye to",
+      "persian": "Be at ease; I am far from you and your world.",
+      "words": [
+        {
+          "text": "Rahat",
+          "start": 179.03,
+          "end": 179.81
+        },
+        {
+          "text": "bash,",
+          "start": 179.81,
+          "end": 180.43
+        },
+        {
+          "text": "dooram",
+          "start": 180.43,
+          "end": 181.36
+        },
+        {
+          "text": "az",
+          "start": 181.36,
+          "end": 181.67
+        },
+        {
+          "text": "to",
+          "start": 181.67,
+          "end": 181.98
+        },
+        {
+          "text": "ba",
+          "start": 181.98,
+          "end": 182.29
+        },
+        {
+          "text": "donyaye",
+          "start": 182.29,
+          "end": 183.38
+        },
+        {
+          "text": "to",
+          "start": 183.38,
+          "end": 183.69
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "start": 183.89,
+      "end": 188.68,
+      "english": "Rahat bash, hishkas nemiyad jayeto",
+      "persian": "Be at ease; no one will take your place.",
+      "words": [
+        {
+          "text": "Rahat",
+          "start": 183.89,
+          "end": 184.72
+        },
+        {
+          "text": "bash,",
+          "start": 184.72,
+          "end": 185.38
+        },
+        {
+          "text": "hishkas",
+          "start": 185.38,
+          "end": 186.53
+        },
+        {
+          "text": "nemiyad",
+          "start": 186.53,
+          "end": 187.69
+        },
+        {
+          "text": "jayeto",
+          "start": 187.69,
+          "end": 188.68
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "start": 188.88,
+      "end": 189.87,
+      "english": "Delshooreh daram, man vase fardaye to",
+      "persian": "I worry about your future.",
+      "words": [
+        {
+          "text": "Delshooreh",
+          "start": 188.88,
+          "end": 189.2
+        },
+        {
+          "text": "daram,",
+          "start": 189.2,
+          "end": 189.36
+        },
+        {
+          "text": "man",
+          "start": 189.36,
+          "end": 189.46
+        },
+        {
+          "text": "vase",
+          "start": 189.46,
+          "end": 189.58
+        },
+        {
+          "text": "fardaye",
+          "start": 189.58,
+          "end": 189.81
+        },
+        {
+          "text": "to",
+          "start": 189.81,
+          "end": 189.87
+        }
+      ]
+    }
+  ]
+}

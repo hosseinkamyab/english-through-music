@@ -5,14 +5,13 @@ import type { PlayerController } from './YouTubePlayer';
 interface ArvanPlayerProps {
   configUrl: string;
   playerUrl: string;
-  hlsUrl?: string;
   isFullscreen?: boolean;
   isPlaying: boolean;
   onTogglePlay: () => void;
   onTimeUpdate: (seconds: number) => void;
   onPlayingChange: (isPlaying: boolean) => void;
   onControllerReady: (controller: PlayerController | null) => void;
-  onTryYouTube: () => void;
+  onTryYouTube?: () => void;
 }
 
 export function ArvanPlayer({
@@ -39,8 +38,6 @@ export function ArvanPlayer({
   <style>
     html, body, #r1p_container, #r1p { width:100%; height:100%; margin:0; overflow:hidden; background:#000; }
     #r1p_container { position:relative; }
-    #r1p .vjs-control-bar,
-    #r1p .vjs-top-control-bar { display:none !important; visibility:hidden !important; pointer-events:none !important; }
     #r1p video::-webkit-media-controls,
     #r1p video::-webkit-media-controls-enclosure { display:none !important; }
   </style>
@@ -73,13 +70,77 @@ export function ArvanPlayer({
     let video: HTMLVideoElement | null = null;
     let host: HTMLElement | null = null;
     let documentRef: Document | null = null;
+    let pendingSeekSeconds: number | null = null;
+    let pendingPlay = false;
+    let resumeAfterSeek = false;
+    let seekAttempts = 0;
+
+    const playVideo = () => {
+      if (!video) return;
+      pendingPlay = false;
+      resumeAfterSeek = false;
+      void video.play().catch(() => onPlayingChange(false));
+    };
+
+    const finishPendingSeek = () => {
+      if (!video || pendingSeekSeconds === null) return;
+      pendingSeekSeconds = null;
+      seekAttempts = 0;
+      onTimeUpdate(video.currentTime);
+      if (pendingPlay || resumeAfterSeek) playVideo();
+    };
+
+    function applyPendingSeek() {
+      if (
+        !video ||
+        pendingSeekSeconds === null ||
+        video.readyState < HTMLMediaElement.HAVE_METADATA ||
+        video.seeking
+      ) {
+        return;
+      }
+
+      if (Math.abs(video.currentTime - pendingSeekSeconds) <= 0.25) {
+        finishPendingSeek();
+        return;
+      }
+
+      if (seekAttempts >= 3) {
+        finishPendingSeek();
+        return;
+      }
+
+      try {
+        seekAttempts += 1;
+        video.currentTime = pendingSeekSeconds;
+      } catch {
+        // Keep the seek pending; the next media event will retry it.
+      }
+    }
 
     const reportTime = () => {
-      if (video && Number.isFinite(video.currentTime)) onTimeUpdate(video.currentTime);
+      if (!video || !Number.isFinite(video.currentTime)) return;
+
+      if (pendingSeekSeconds !== null) {
+        if (video.seeking) {
+          return;
+        }
+        applyPendingSeek();
+        if (pendingSeekSeconds !== null) {
+          onTimeUpdate(video.currentTime);
+          return;
+        }
+      }
+
+      onTimeUpdate(video.currentTime);
     };
+
     const handlePlay = () => onPlayingChange(true);
     const handlePause = () => onPlayingChange(false);
-    const handleVideoLoaded = () => setIsLoading(false);
+    const handleVideoLoaded = () => {
+      setIsLoading(false);
+      applyPendingSeek();
+    };
     const handleError = () => {
       if (disposed) return;
       setIsLoading(false);
@@ -87,38 +148,71 @@ export function ArvanPlayer({
       onPlayingChange(false);
       onControllerReady(null);
     };
-    const handleReady = () => {
-      if (disposed) return;
-      setIsLoading(false);
-      connectVideo();
-    };
 
     const connectVideo = () => {
-      if (disposed || video || !host) return;
+      if (disposed || !host) return;
       const media = host.querySelector('video');
-      if (!media) return;
+      if (!media || media === video) return;
+
+      if (video) {
+        video.removeEventListener('timeupdate', reportTime);
+        video.removeEventListener('seeked', reportTime);
+        video.removeEventListener('playing', handlePlay);
+        video.removeEventListener('pause', handlePause);
+        video.removeEventListener('loadeddata', handleVideoLoaded);
+        video.removeEventListener('canplay', handleVideoLoaded);
+      }
+
       video = media;
       video.controls = false;
       video.removeAttribute('controls');
       video.disablePictureInPicture = true;
       video.disableRemotePlayback = true;
       video.addEventListener('timeupdate', reportTime);
+      video.addEventListener('seeked', reportTime);
       video.addEventListener('playing', handlePlay);
       video.addEventListener('pause', handlePause);
       video.addEventListener('loadeddata', handleVideoLoaded);
       video.addEventListener('canplay', handleVideoLoaded);
+      video.addEventListener('loadedmetadata', handleVideoLoaded);
       if (video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
         setIsLoading(false);
       }
-      onControllerReady({
-        play: () => { void video?.play().catch(() => undefined); },
-        pause: () => video?.pause(),
+
+      const controller: PlayerController = {
+        play: () => {
+          if (!video) return;
+          if (pendingSeekSeconds !== null) {
+            pendingPlay = true;
+            applyPendingSeek();
+            return;
+          }
+          playVideo();
+        },
+        pause: () => {
+          pendingPlay = false;
+          resumeAfterSeek = false;
+          video?.pause();
+        },
         seekTo: (seconds) => {
           if (!video) return;
-          video.currentTime = Math.max(0, seconds);
-          onTimeUpdate(Math.max(0, seconds));
+          const target = Math.max(0, seconds);
+          resumeAfterSeek = !video.paused;
+          pendingPlay = false;
+          seekAttempts = 0;
+          pendingSeekSeconds = target;
+          onTimeUpdate(target);
+          if (resumeAfterSeek) video.pause();
+          applyPendingSeek();
         },
-      });
+      };
+      onControllerReady(controller);
+    };
+
+    const handleReady = () => {
+      if (disposed) return;
+      setIsLoading(false);
+      connectVideo();
     };
 
     const setupFrame = () => {
@@ -161,11 +255,16 @@ export function ArvanPlayer({
       host?.removeEventListener('playing', handlePlay);
       host?.removeEventListener('pause', handlePause);
       video?.removeEventListener('timeupdate', reportTime);
+      video?.removeEventListener('seeked', reportTime);
       video?.removeEventListener('playing', handlePlay);
       video?.removeEventListener('pause', handlePause);
       video?.removeEventListener('loadeddata', handleVideoLoaded);
       video?.removeEventListener('canplay', handleVideoLoaded);
+      video?.removeEventListener('loadedmetadata', handleVideoLoaded);
       video?.pause();
+      pendingPlay = false;
+      resumeAfterSeek = false;
+      pendingSeekSeconds = null;
       onPlayingChange(false);
       onControllerReady(null);
     };
@@ -190,6 +289,7 @@ export function ArvanPlayer({
         <button
           type="button"
           onClick={onTogglePlay}
+          style={{ display: 'none' }}
           aria-label={isPlaying ? 'Pause video' : 'Play video'}
           title={isPlaying ? 'Pause video' : 'Play video'}
           className={`absolute left-1/2 top-1/2 z-10 grid h-14 w-14 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-black/55 text-white ring-1 ring-white/35 backdrop-blur-sm transition hover:bg-black/75 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 ${isPlaying && !isPointerOverVideo ? 'opacity-0' : 'opacity-100'}`}
@@ -215,7 +315,9 @@ export function ArvanPlayer({
             <a href={playerUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-xl bg-slate-800 px-3 py-2 text-xs text-white">
               <ExternalLink className="h-3.5 w-3.5" /> Open Arvan Player
             </a>
-            <button type="button" onClick={onTryYouTube} className="rounded-xl bg-amber-400 px-3 py-2 text-xs font-semibold text-slate-950">Switch to YouTube</button>
+            {onTryYouTube && (
+              <button type="button" onClick={onTryYouTube} className="rounded-xl bg-amber-400 px-3 py-2 text-xs font-semibold text-slate-950">Switch to YouTube</button>
+            )}
           </div>
         </div>
       )}

@@ -10,6 +10,8 @@ import {
 import type { Song } from '../types/song';
 import { extractYouTubeVideoId } from '../utils/youtube';
 
+const SHOW_CUSTOM_YOUTUBE_LINK = false;
+
 interface SongSelectionScreenProps {
   songs: Song[];
   onSelectSong: (songId: string) => void;
@@ -58,7 +60,7 @@ export function SongSelectionScreen({
         </div>
       </header>
 
-      <section className="shrink-0 space-y-2" aria-label="Curated songs">
+      <section className="flex min-h-0 flex-1 flex-col justify-center gap-6 w-full" aria-label="Curated songs">
         {songs.map((song) => (
           <button
             key={song.id}
@@ -107,41 +109,43 @@ export function SongSelectionScreen({
         ))}
       </section>
 
-      <section className="min-h-0 rounded-xl bg-slate-900/60 border border-slate-800/80 p-3 space-y-2">
-        <div className="flex items-center gap-2">
-          <Link2 className="w-4 h-4 text-amber-300" />
-          <h2 className="text-sm font-semibold text-slate-100">
-            Test Any YouTube Link
-          </h2>
-        </div>
-        <p className="text-[11px] text-slate-400 leading-snug">
-          Paste a YouTube link to test if its video allows embedding, and
-          optionally load your own local lyrics JSON in the player.
-        </p>
-
-        <form onSubmit={handleOpenLink} className="space-y-2">
-          <input
-            type="text"
-            value={linkInput}
-            onChange={(e) => {
-              setLinkInput(e.target.value);
-              if (linkError) setLinkError(null);
-            }}
-            placeholder="https://www.youtube.com/watch?v=..."
-            className="w-full rounded-xl bg-slate-950 border border-slate-800 focus:border-amber-400 focus:outline-none px-3 py-2 text-sm text-slate-100 placeholder:text-slate-600"
-          />
-          {linkError && (
-            <p className="text-xs text-rose-400 leading-relaxed">{linkError}</p>
-          )}
-          <button
-            type="submit"
-            className="w-full flex items-center justify-center gap-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 px-4 py-2 text-sm font-medium transition cursor-pointer"
-          >
-            <span>Open Video in Learning Screen</span>
-            <ChevronRight className="w-4 h-4" />
-          </button>
-        </form>
-      </section>
+      {SHOW_CUSTOM_YOUTUBE_LINK && (
+        <section className="min-h-0 rounded-xl bg-slate-900/60 border border-slate-800/80 p-3 space-y-2">
+          <div className="flex items-center gap-2">
+            <Link2 className="w-4 h-4 text-amber-300" />
+            <h2 className="text-sm font-semibold text-slate-100">
+              Test Any YouTube Link
+            </h2>
+          </div>
+          <p className="text-[11px] text-slate-400 leading-snug">
+            Paste a YouTube link to test if its video allows embedding, and
+            optionally load your own local lyrics JSON in the player.
+          </p>
+  
+          <form onSubmit={handleOpenLink} className="space-y-2">
+            <input
+              type="text"
+              value={linkInput}
+              onChange={(e) => {
+                setLinkInput(e.target.value);
+                if (linkError) setLinkError(null);
+              }}
+              placeholder="https://www.youtube.com/watch?v=..."
+              className="w-full rounded-xl bg-slate-950 border border-slate-800 focus:border-amber-400 focus:outline-none px-3 py-2 text-sm text-slate-100 placeholder:text-slate-600"
+            />
+            {linkError && (
+              <p className="text-xs text-rose-400 leading-relaxed">{linkError}</p>
+            )}
+            <button
+              type="submit"
+              className="w-full flex items-center justify-center gap-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 px-4 py-2 text-sm font-medium transition cursor-pointer"
+            >
+              <span>Open Video in Learning Screen</span>
+              <ChevronRight className="w-4 h-4" />
+            </button>
+          </form>
+        </section>
+      )}
     </div>
   );
 }

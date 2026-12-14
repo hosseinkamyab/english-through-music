@@ -67,7 +67,7 @@ export function App() {
   if (route.name === 'songs') {
     return (
       <SongSelectionScreen
-        songs={CURATED_SONGS}
+        songs={CURATED_SONGS.filter((song) => song.id !== 'twinkle-twinkle')}
         onSelectSong={(songId) => navigate({ name: 'learn', songId })}
         onOpenCustomYouTube={(youtubeId) =>
           navigate({ name: 'learn', songId: 'custom', customYoutubeId: youtubeId })

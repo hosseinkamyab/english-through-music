@@ -30,10 +30,32 @@ interface LyricsViewProps {
   onTogglePlay: () => void;
   onLineSeek: (seconds: number) => void;
   onExitFullscreen?: () => void;
+  primaryLyricsLabel?: string;
+  translationLabel?: string;
+  translationDirection?: 'ltr' | 'rtl';
+  pronounceWords?: boolean;
+  lyricControlsLanguage?: 'en' | 'fa';
 }
 
 const SWIPE_THRESHOLD_PX = 48;
 const DRAG_ACTIVATION_PX = 12;
+
+function pronounceWord(text: string): void {
+  if (
+    typeof window === 'undefined' ||
+    !('speechSynthesis' in window) ||
+    typeof SpeechSynthesisUtterance === 'undefined'
+  ) {
+    return;
+  }
+
+  const speech = window.speechSynthesis;
+  speech.cancel();
+
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = 'en-US';
+  speech.speak(utterance);
+}
 
 export function LyricsView({
   lines,
@@ -49,6 +71,11 @@ export function LyricsView({
   onTogglePlay,
   onLineSeek,
   onExitFullscreen,
+  primaryLyricsLabel = 'EN',
+  translationLabel,
+  translationDirection = 'rtl',
+  pronounceWords = true,
+  lyricControlsLanguage = 'fa',
 }: LyricsViewProps) {
   const { lineIndex: activeLineIndex, wordIndex: activeWordIndex } =
     findActivePosition(lines, currentTime);
@@ -288,7 +315,7 @@ export function LyricsView({
               ) : (
                 <EyeOff className="w-3 h-3" />
               )}
-              <span>EN</span>
+              <span>{primaryLyricsLabel}</span>
             </button>
 
             <button
@@ -306,7 +333,11 @@ export function LyricsView({
               ) : (
                 <EyeOff className="w-3 h-3" />
               )}
-              <span className="font-persian">فا</span>
+              <span
+                className={translationDirection === 'rtl' ? 'font-persian' : ''}
+              >
+                {translationLabel ?? '\u0641\u0627'}
+              </span>
             </button>
 
             {isOverlay && onExitFullscreen && (
@@ -335,10 +366,10 @@ export function LyricsView({
             </span>
           ) : (
             <span
-              dir="rtl"
-              className="font-persian text-[11px] text-slate-400"
+              dir={lyricControlsLanguage === 'fa' ? 'rtl' : 'ltr'}
+              className={(lyricControlsLanguage === 'fa' ? 'font-persian ' : '') + 'text-[11px] text-slate-400'}
             >
-              روی هر کلمه بزن تا معنیش رو ببینی
+              {lyricControlsLanguage === 'en' ? 'Tap a word to see its meaning.' : "روی هر کلمه بزن تا معنیش رو ببینی"}
             </span>
           )}
         </div>
@@ -347,10 +378,12 @@ export function LyricsView({
         {!showEnglish && !showPersian ? (
           <div className="py-3 text-center space-y-1">
             <p className="text-xs sm:text-sm text-slate-300">
-              English and Persian text are hidden.
+              {lyricControlsLanguage === 'en' ? 'Lyrics and translation are hidden.' : 'English and Persian text are hidden.'}
             </p>
-            <p dir="rtl" className="font-persian text-xs text-slate-400">
-              برای مشاهده متن، گزینه EN یا فا را از بالای کادر روشن کنید.
+            <p dir={lyricControlsLanguage === 'fa' ? 'rtl' : 'ltr'}
+              className={(lyricControlsLanguage === 'fa' ? 'font-persian ' : '') + 'text-xs text-slate-400'}
+            >
+              {lyricControlsLanguage === 'en' ? 'Turn on the lyrics or translation to show the text.' : "برای مشاهده متن، گزینه EN یا فا را از بالای کادر روشن کنید."}
             </p>
           </div>
         ) : (
@@ -374,7 +407,7 @@ export function LyricsView({
                     tappedWord?.lineId === currentLine.id &&
                     tappedWord?.wordIdx === wordIdx;
 
-                  const meaningFa = isTooltipOpen
+                  const meaning = isTooltipOpen
                     ? lookupWordMeaning(word, dictionary)
                     : null;
 
@@ -393,10 +426,16 @@ export function LyricsView({
                           className="absolute bottom-full left-1/2 mb-2.5 z-30 pointer-events-auto rounded-xl bg-slate-900/80 backdrop-blur-md border border-amber-400/40 px-3 py-1.5 shadow-xl shadow-black/50 whitespace-nowrap"
                         >
                           <span
-                            dir="rtl"
-                            className="font-persian block text-sm font-medium text-amber-200"
+                            dir={translationDirection}
+                            className={
+                              (translationDirection === 'rtl' ? 'font-persian ' : '') +
+                              'block text-sm font-medium text-amber-200'
+                            }
                           >
-                            {meaningFa ?? 'معنی ثبت نشده'}
+                            {meaning ??
+                              (translationDirection === 'rtl'
+                                ? '\u0645\u0639\u0646\u06cc \u062b\u0628\u062a \u0646\u0634\u062f\u0647'
+                                : 'Meaning unavailable')}
                           </span>
                           <span
                             style={{
@@ -415,6 +454,7 @@ export function LyricsView({
                             didSwipeRef.current = false;
                             return;
                           }
+                          if (pronounceWords) pronounceWord(word.text);
                           setTappedWord((prev) =>
                             prev?.lineId === currentLine.id &&
                             prev?.wordIdx === wordIdx
@@ -447,8 +487,8 @@ export function LyricsView({
             {/* Persian Translation */}
             {showPersian && currentLine.persian.trim().length > 0 && (
               <p
-                dir="rtl"
-                className={`font-persian text-center leading-relaxed ${
+                dir={translationDirection}
+                className={`${translationDirection === 'rtl' ? 'font-persian ' : ''}text-center leading-relaxed ${
                   isOverlay ? 'text-xs sm:text-base' : 'text-sm sm:text-base'
                 } ${
                   showEnglish
@@ -467,6 +507,7 @@ export function LyricsView({
 
       {/* Bottom Transport Bar: Previous · Play/Pause (same height, wider) · Next */}
       <TransportControls
+        lyricControlsLanguage={lyricControlsLanguage}
         canGoPrev={canGoPrev}
         canGoNext={canGoNext}
         isPlaying={isPlaying}
@@ -494,8 +535,8 @@ export function LyricsView({
           )}
           {!showEnglish && showPersian && nextLine.persian.trim().length > 0 && (
             <span
-              dir="rtl"
-              className="font-persian block text-xs sm:text-sm text-slate-400 truncate"
+              dir={translationDirection}
+              className={(translationDirection === 'rtl' ? 'font-persian ' : '') + 'block text-xs sm:text-sm text-slate-400 truncate'}
             >
               {nextLine.persian}
             </span>
@@ -507,6 +548,7 @@ export function LyricsView({
 }
 
 interface TransportControlsProps {
+  lyricControlsLanguage: 'en' | 'fa';
   canGoPrev: boolean;
   canGoNext: boolean;
   isPlaying: boolean;
@@ -518,6 +560,7 @@ interface TransportControlsProps {
 }
 
 function TransportControls({
+  lyricControlsLanguage,
   canGoPrev,
   canGoNext,
   isPlaying,
@@ -543,7 +586,9 @@ function TransportControls({
           }`}
         >
           <ChevronLeft className="w-4 h-4 text-amber-300" />
-          <span className="font-persian">جمله قبلی</span>
+          <span className={lyricControlsLanguage === 'fa' ? 'font-persian' : ''}>
+            {lyricControlsLanguage === 'en' ? 'Previous sentence' : "جمله قبلی"}
+          </span>
         </button>
 
         <button
@@ -575,7 +620,9 @@ function TransportControls({
               : 'bg-slate-900 hover:bg-slate-800 border-slate-800'
           }`}
         >
-          <span className="font-persian">جمله بعدی</span>
+          <span className={lyricControlsLanguage === 'fa' ? 'font-persian' : ''}>
+            {lyricControlsLanguage === 'en' ? 'Next sentence' : "جمله بعدی"}
+          </span>
           <ChevronRight className="w-4 h-4 text-amber-300" />
         </button>
       </div>
