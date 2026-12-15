@@ -1,72 +1,82 @@
-# English Through Music — Progress Summary & Next Steps
+# English Through Music — Progress and Next Steps
 
-_Last updated: 2026-12-10_
+_Last updated: 2026-12-15_
 
-## 1. What We Have Done So Far
+## Current status
 
-### Product Planning & Architecture Approval
-- Reviewed [`english_through_music_product_brief.md`](./english_through_music_product_brief.md) and verified the local Windows 10 environment (`Node.js v26.13.0`, `npm 11.20.0`, `Git 2.48.1.windows.1`, `Python 3.12.9`).
-- Agreed on a **mobile-first frontend-only Single-Page Application (SPA)** using **React 19 + TypeScript + Vite 6 + Tailwind CSS v4**, the official **YouTube IFrame Player API**, local structured song data, and **GitHub Pages** as the target static host.
+The app is a local React, TypeScript, and Vite project published in the GitHub repository. The latest app changes were pushed to main in commit 69ebd8c (Add Behet and Ophelia song support). The Git working tree was clean after the push.
 
-### Project Setup & Git Tracking
-- Initialized Git and created the Milestone 1 root commit (`dca69c7`).
-- Configured [`vite.config.ts`](./vite.config.ts) with `host: true` (port `5173`) for local Wi-Fi testing and `base: './'` for GitHub Pages compatibility.
-- Configured [`src/App.tsx`](./src/App.tsx) with hash-based navigation (`#/`, `#/songs`, `#/learn/...`) so browser Back/Forward works and GitHub Pages refreshes do not return 404 errors.
-- Configured [`.gitignore`](./.gitignore) to exclude `node_modules/`, `dist/`, `*.tsbuildinfo`, and private local song files (`src/data/localSongs.json`, `src/data/localSongs.ts`).
+The project uses GitHub Pages for the static frontend and ArvanCloud for video hosting. It does not have a backend or user accounts.
 
-### Implemented Screens & Core Features
-1. **Welcome Screen ([`src/components/WelcomeScreen.tsx`](./src/components/WelcomeScreen.tsx))**
-   - Introduces the app in English and Persian (`RTL`) with a clear path into song selection.
-2. **Song Selection Screen ([`src/components/SongSelectionScreen.tsx`](./src/components/SongSelectionScreen.tsx))**
-   - Includes two curated cards in [`src/data/songs.ts`](./src/data/songs.ts):
-     - **Twinkle, Twinkle, Little Star** (`yCjJyiqpAuU`, public-domain 1806 lyrics) with word-level timestamps, Persian translations, and a word dictionary.
-     - **Shape of You (Embed & Local Lyrics Test)** (`JGwWNGJdvx8`, Ed Sheeran) for testing official YouTube embed behavior without committing copyrighted lyrics to Git.
-   - Includes a **Test Any YouTube Link** input powered by `extractYouTubeVideoId` in [`src/utils/youtube.ts`](./src/utils/youtube.ts).
-3. **Learning Screen ([`src/components/LearningScreen.tsx`](./src/components/LearningScreen.tsx))**
-   - **Centered layout:** Video player centered at the top (`max-w-lg`) with playback controls and lyrics directly underneath on both desktop and mobile.
-   - **Official YouTube Player ([`src/components/YouTubePlayer.tsx`](./src/components/YouTubePlayer.tsx)):** Loads `https://www.youtube.com/iframe_api` (`playsinline: 1`), polls `getCurrentTime()` via `requestAnimationFrame`, includes a 350 ms post-seek anti-flicker guard, handles YouTube error codes (`150`/`101` embedding disabled, `100`, `2`, `5`, and network timeouts), and provides an offline **Demo Timer** fallback.
-   - **Independent Toggles & Sync Controls:** Toggle English (`EN`) and Persian (`فا`) independently, plus `-0.5s` / `+0.5s` sync offset adjustments.
-   - **Swipeable Lyric Card ([`src/components/LyricsView.tsx`](./src/components/LyricsView.tsx)):**
-     - Word-by-word highlighting synced to playback (`findActivePosition` and `findDisplayLineIndex` in [`src/utils/lyricsSync.ts`](./src/utils/lyricsSync.ts), with clean handling of VTT boundary timestamps and gaps).
-     - Paired `LTR` English words and `RTL` Persian line translation, plus an **Up next** preview.
-     - **Swipe left** (or click **Previous** / press `←`) moves to the previous line **and rewinds the music** to that line's start time.
-     - **Swipe right** (or click **Next** / press `→`) moves to the next line **and moves the music forward**.
-   - **Tap-to-Translate Dictionary ([`src/components/WordDictionarySheet.tsx`](./src/components/WordDictionarySheet.tsx)):** Tapping any English word opens a bottom sheet/dialog with its Persian meaning.
-   - **Local-Only Lyrics Loader ([`src/components/LocalLyricsPanel.tsx`](./src/components/LocalLyricsPanel.tsx), [`src/utils/localLyrics.ts`](./src/utils/localLyrics.ts)):** Lets you paste custom JSON lyrics and word timings stored only in your browser's `localStorage`.
+## Completed
 
-### Automated Verification
-- **Unit tests (`npm test`):** `3` test files passed (`11` tests passed) across [`src/utils/lyricsSync.test.ts`](./src/utils/lyricsSync.test.ts), [`src/utils/youtube.test.ts`](./src/utils/youtube.test.ts), and [`src/utils/localLyrics.test.ts`](./src/utils/localLyrics.test.ts).
-- **Production build (`npm run build`):** Type-checked (`tsc -b`) and built cleanly into `dist/`.
+### App structure
 
----
+- Welcome, song-selection, and learning screens are implemented.
+- Hash-based routes support the browser Back and Forward buttons.
+- The layout supports desktop and portrait phone screens and is designed not to require page scrolling.
 
-## 2. Current Status & Open Items
+### Songs and video
 
-- **Latest edits uncommitted in Git:** The centered layout + swipeable lyric card update is tested and built locally, and ready to commit after you test it.
-- **Phone Wi-Fi access (Problem #3):** Windows currently classifies the `MIGA 2` Wi-Fi profile as `Public` with no Node.js inbound firewall rule, blocking phone access to `http://192.168.1.8:5173/`.
-- **Twinkle sample timings (Problem #1):** The estimated timestamps for `yCjJyiqpAuU` still need calibration to match the video's actual intro and tempo.
+- Shape of You uses an ArvanCloud-hosted video and local timed lyric data. Its YouTube ID and fallback path remain available in the code.
+- The Fate of Ophelia has an ArvanCloud video entry and local timed lyrics and dictionary data.
+- Behet Ghol Midam has an ArvanCloud video entry and local timed lyrics and dictionary data.
+- ArvanCloud player, configuration, and HLS URLs are stored in src/data/songs.ts. Video files are streamed from the host rather than bundled with the app.
 
----
+### Lyrics and learning controls
 
-## 3. Recommended Next Steps
+- Lyric lines and word timings are stored in JSON files in src/data/.
+- Shape of You and The Fate of Ophelia have English source lyrics and Persian line translations.
+- Behet Ghol Midam keeps the Latin transliteration as the source lyric text and displays English line translations and English word meanings.
+- Behet Ghol Midam has English helper and Previous/Next sentence labels. Word pronunciation is disabled for that song only.
+- Previous and Next sentence controls seek the video to the chosen line. A per-song sync control is saved in browser localStorage.
+- Behet Ghol Midam's timings are adjusted for sync at offset 0. Legacy saved -6 and -12 offsets are reset to 0 when that song loads.
+- A local-only lyrics loader is available on the learning screen.
 
-1. **Test the New Centered Swipe Layout on Desktop**
-   - Run `npm run dev` in `d:\English APP` and open `http://localhost:5173/`.
-   - Confirm the video-above-lyrics layout, word highlighting, and swipe/button/arrow rewind behavior feel right (including whether left = rewind feels natural or if you prefer the opposite swipe direction).
+### Song-selection screen
 
-2. **Connect Your Phone on `MIGA 2` Wi-Fi (Problem #3)**
-   - In Windows 10: **Settings → Network & Internet → Wi-Fi → `MIGA 2` → Network profile** → switch from **Public** to **Private**.
-   - While `npm run dev` is running, open `http://192.168.1.8:5173/` on your phone and allow Node.js (or port `5173`) on **Private** networks in Windows Defender Firewall.
-   - Test touch swiping, mobile typography, RTL Persian display, and tap-to-translate on your phone screen.
+- Twinkle, Twinkle, Little Star remains in the catalog but is hidden from the picker.
+- The Test Any YouTube Link panel is hidden with a switch in src/components/SongSelectionScreen.tsx and can be shown again by setting SHOW_CUSTOM_YOUTUBE_LINK to true.
+- The song title remains at the top; the visible song cards are centered below it with increased spacing.
 
-3. **Improve Lyrics Timing & Import Workflow (Problem #1)**
-   - Replace/calibrate the timestamps for *Twinkle, Twinkle, Little Star* (`yCjJyiqpAuU`).
-   - Add direct **`.vtt` / `.srt` paste or file import** in the Local Lyrics Loader (so you don't have to convert VTT to JSON manually) and optionally a lightweight **Tap-to-Sync** timing helper.
+### GitHub
 
-4. **Commit Updates & Set Up GitHub + GitHub Pages**
-   - Commit the latest changes to Git.
-   - Push the repository to GitHub and configure GitHub Pages deployment (e.g., via a GitHub Actions workflow deploying `dist/`).
+- The repository is connected to GitHub and includes a GitHub Actions workflow for Pages deployment.
+- Latest app commit: 69ebd8c on main.
 
-5. **Prepare Copyright-Safe Content for Public/Future Commercial Use**
-   - Keep copyrighted lyrics out of the public Git repository (use only public-domain, Creative Commons, or creator-authorized songs in `src/data/songs.ts`).
-   - If you ever commercialize the app later, plan to integrate an officially licensed lyrics provider (such as Musixmatch or LyricFind) and verified dictionary data.
+## Important files
+
+- src/App.tsx — hash routing and visible song list
+- src/data/songs.ts — song metadata and ArvanCloud URLs
+- src/data/shape-of-you-timings.json — Shape of You lyrics, timings, and dictionary
+- src/data/fate-of-ophelia-timings.json — The Fate of Ophelia lyrics, timings, and dictionary
+- src/data/behet-ghol-midam-timings.json — Behet Ghol Midam transliteration, English translations, timings, and dictionary
+- src/components/ArvanPlayer.tsx — ArvanCloud playback integration
+- src/components/YouTubePlayer.tsx — YouTube fallback player
+- src/components/LyricsView.tsx — lyric display, word interaction, and sentence controls
+- src/components/LearningScreen.tsx — learning screen, sync state, and player coordination
+- src/components/SongSelectionScreen.tsx — song picker and hidden custom YouTube panel
+- src/utils/localLyrics.ts — browser storage for local lyrics and sync settings
+
+## Run the app locally
+
+From the project directory in PowerShell:
+
+1. npm install (first time only)
+2. npm run dev
+3. Open the local address printed by Vite, usually http://localhost:5173/.
+
+For a phone on the same Wi-Fi, open the Network address printed by Vite. Run npm run build to make a production build, and npm run preview to preview that build.
+
+## Suggested next steps
+
+1. Open the GitHub Pages site and confirm the latest workflow deployment completed successfully.
+2. In Firefox, test playback and lyric synchronization for all three visible songs, including previous/next sentence seeking and portrait fullscreen behavior.
+3. Confirm the Behet Ghol Midam screen displays Sync 0s and that its English translations and dictionary meanings work as intended.
+4. Test the app from a phone on the same Wi-Fi and confirm the no-scroll layout at portrait sizes.
+5. Add another song only after its video host URLs, lyric translations, word meanings, and timings are ready.
+6. Consider accounts or an Android app only after deciding whether server-side accounts, persistent user data, and streaming costs are needed.
+
+## Validation note
+
+No build or browser test was run during the documentation update. The latest code push was verified to reach GitHub, but deployment success should be confirmed in the repository's Actions and Pages settings.

@@ -1,33 +1,53 @@
 # English Through Music
 
-Mobile-first web app to help Persian-speaking learners improve English through music videos, word-by-word synchronized lyrics, Persian translations, and tap-to-translate word meanings.
+A mobile-first learning app for following synchronized song lyrics while watching music videos. The app is a React and TypeScript single-page application built with Vite and Tailwind CSS.
 
-## Local Development (Windows 10 + Phone on Same Wi-Fi)
+## Current experience
 
-1. Install dependencies (first time only):
-   ```powershell
-   npm install
-   ```
-2. Start the development server:
-   ```powershell
-   npm run dev
-   ```
-3. Open on your Windows 10 desktop browser:
-   - `http://localhost:5173/`
-4. Open on your phone (connected to the same Wi-Fi network):
-   - Vite prints a `Network: http://192.168.x.x:5173/` address in the terminal.
-   - Open that `http://192.168.x.x:5173/` URL in your phone's browser.
-   - If your phone cannot connect, allow Node.js / port `5173` in **Windows Defender Firewall** for your **Private** Wi-Fi network.
+The app has three screens:
 
-## Scripts
+1. Welcome screen
+2. Song selection screen
+3. Learning screen with video, synchronized lyrics, translation, and playback controls
 
-- `npm run dev` — Start Vite dev server bound to local Wi-Fi (`--host`)
-- `npm test` — Run unit tests (`vitest`)
-- `npm run build` — Type-check and build production static files into `dist/` (ready for GitHub Pages)
-- `npm run preview` — Preview the production build locally over LAN
+The song picker currently shows Shape of You, The Fate of Ophelia, and Behet Ghol Midam. Twinkle, Twinkle, Little Star remains in the source catalog but is hidden from the picker. The custom Test Any YouTube Link panel is also hidden for now; its visibility is controlled by SHOW_CUSTOM_YOUTUBE_LINK in src/components/SongSelectionScreen.tsx.
 
-## Copyright & Local Lyrics Separation
+## Songs and video sources
 
-- Public curated songs in `src/data/songs.ts` use public-domain / authorized content.
-- The **Shape of You** test slot (`JGwWNGJdvx8`) demonstrates official YouTube embed behavior (including Error 150 handling if embedding is disabled) without bundling copyrighted lyrics in Git.
-- You can paste local-only JSON lyrics inside the **Local-Only Lyrics Loader** on the Learning Screen; that data stays strictly in your browser's `localStorage`.
+- Shape of You — video hosted through ArvanCloud. Its official YouTube ID and fallback code are retained. The lyrics and word timings are in src/data/shape-of-you-timings.json.
+- The Fate of Ophelia — video hosted through ArvanCloud, with local timed lyrics and dictionary data in src/data/fate-of-ophelia-timings.json.
+- Behet Ghol Midam — video hosted through ArvanCloud, with Latin-transliterated Persian lyrics, English line translations, and English word meanings in src/data/behet-ghol-midam-timings.json.
+
+ArvanCloud player, configuration, and HLS URLs are stored with each song in src/data/songs.ts. The app uses ArvanCloud for these video streams; video files are not bundled in the repository.
+
+## Learning controls
+
+- Lyrics highlight word by word as the video plays.
+- Tapping a word shows its dictionary meaning. Word pronunciation is disabled for Behet Ghol Midam and remains enabled by default for other songs.
+- Previous and Next sentence controls seek the video to the selected lyric line.
+- English and translation visibility can be toggled. Behet Ghol Midam labels its source lyrics FA Latin, its translation EN, and uses English helper and sentence-control text.
+- The sync control is adjustable and saved in the current browser for each song. Behet Ghol Midam's lyric timestamps are prepared for a displayed sync value of 0; legacy saved -6 and -12 values are reset to 0.
+- The learning layout adapts to desktop and portrait phone screens and keeps the page within the viewport.
+
+## Local development
+
+On Windows, open PowerShell in the project folder and run:
+
+1. npm install
+2. npm run dev
+3. Open the local URL printed by Vite, usually http://localhost:5173/.
+
+Vite is configured for local network access, so a phone on the same Wi-Fi can use the Network URL printed in the terminal.
+
+Useful scripts:
+
+- npm run dev — start the development server
+- npm run build — type-check and create the static production build in dist/
+- npm run preview — preview the production build
+- npm test — run the Vitest suite
+
+## Deployment
+
+The repository includes a GitHub Actions workflow for GitHub Pages deployment. The app itself is static; music videos stream from ArvanCloud. It does not currently have user accounts, a database, or a backend server.
+
+The YouTube fallback for Shape of You remains in the code. The general-purpose YouTube URL entry panel is hidden from the song picker for now.
